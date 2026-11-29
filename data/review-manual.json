@@ -6672,6 +6672,88 @@
       "reason": "2026-11-29 run: openalex returned HTTP 401 for months 2026-11 and 2026-10; those windows are incompletely covered for OpenAlex and left unmarked in the ledger. Top of the queue is OpenAlex/Crossref venue items; all 194 arXiv-v1 candidates are low-score (<=11) and none mention humanoid/biped/legged in title or abstract.",
       "detected_on": "2026-11-29",
       "items": []
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-11-29 PM run: candidate records (OpenAlex/Crossref/Zenodo abstracts) read and judged out of scope or unverifiable",
+      "detected_on": "2026-11-29",
+      "items": [
+        {
+          "doi": "10.54254/2755-2721/2026.37515",
+          "title": "Bipedal Navigation and Locomotion Control Algorithms for Humanoid Robots",
+          "note": "survey/review, no new method"
+        },
+        {
+          "doi": "10.1007/s00502-026-01460-3",
+          "title": "Transitioning to humanoids: opportunities and challenges",
+          "note": "opinion/overview article"
+        },
+        {
+          "doi": "10.67119/sx6qp420",
+          "title": "Humanoid Robots 2026: A Comprehensive Review of Technical Foundations, Market Dynamics, and Research Challenges",
+          "note": "market/technology review"
+        },
+        {
+          "doi": "10.64751/mmq1kx94",
+          "title": "HUMANOID CONTROL PANEL",
+          "note": "no research content (title only: control panel)"
+        },
+        {
+          "doi": "10.5281/zenodo.22643324",
+          "title": "基于太极势能场与策略调制的搏斗机器人全身控制(V5迭代修正版) Title: Whole‑Body Control of Fighting Robots Based on Taiji Potential Field and Strategy Modulation (V5 Iterative Revised Edition)",
+          "note": "unreviewed Zenodo upload, fighting-robot theory; no verifiable robot experiments"
+        },
+        {
+          "doi": "10.5281/zenodo.21964663",
+          "title": "FWL-ThinkingLM v4.1: A Complete Axiom System Unifying Robot Underlying Logic — FWL Manifold Principle",
+          "note": "unreviewed Zenodo upload, axiom-system theory; no robot experiments"
+        },
+        {
+          "doi": "10.5281/zenodo.21272840",
+          "title": "HCRGD‑Robotics: II — A Geometric‑Energy Coupling Framework for Locomotion Dynamics Control of Humanoid Robots",
+          "note": "unreviewed Zenodo upload, theoretical framework"
+        },
+        {
+          "doi": "10.5281/zenodo.22105365",
+          "title": "Torque-Balanced Procedural Locomotion for Physically Simulated Ragdoll Bipeds in Unity 3D: Architecture, Theoretical Analysis, and an Evaluation Protocol for a Real-Time, Non-Learned Control System",
+          "note": "ragdoll biped in Unity game engine, not a robot"
+        },
+        {
+          "doi": "10.5281/zenodo.23172415",
+          "title": "From Form to Footstep: A Taxonomy for Teaching a Humanoid Robot Chen-Style Taiji, a Two-Brain Control Architecture, and Taiji Walking as a Gait Primitive for Robots and Exoskeletons",
+          "note": "unreviewed Zenodo taxonomy for Taiji teaching, not a learning method paper"
+        },
+        {
+          "doi": "10.1109/intercon71992.2026.11768157",
+          "title": "Development of a Synchronized System for Dynamic Dragon Fruit Sorting Using a Unitree G1 Humanoid Robot with Computer Vision",
+          "note": "fruit-sorting vision pipeline; humanoid only a future integration target"
+        },
+        {
+          "doi": "10.3390/electronics15184161",
+          "title": "Design of Dancing Robot Based on Machine Vision",
+          "note": "machine-vision dancing robot hardware design; low-cost pose imitation system, not humanoid robot learning"
+        },
+        {
+          "doi": "10.1109/reccap69368.2026.11724311",
+          "title": "Squat Motion Control of Bipedal Robot by Direct ZMP Manipulation: A Simulation study on Unitree G1 Humanoid",
+          "note": "classical ZMP squat control, simulation study only"
+        },
+        {
+          "doi": "10.5281/zenodo.23150475",
+          "title": "What the Reward Curve Didn't Show: Silent Failures in DeepMimic-Style Imitation on the Unitree H1",
+          "note": "unreviewed Zenodo report, simulation-only reimplementation notes in MJX; no real robot"
+        },
+        {
+          "doi": "10.5281/zenodo.21886079",
+          "title": "A Whole-Body Control Framework for Humanoid Robots via Inertial Parameter Modulation",
+          "note": "unreviewed Zenodo upload with no abstract; cannot verify"
+        },
+        {
+          "doi": "10.5281/zenodo.21982376",
+          "title": "Kinematic Optimization, Trajectory Retargeting, and Validation Pipelines for Humanoid Robot Motion Generation",
+          "note": "unreviewed Zenodo upload with no abstract; cannot verify"
+        }
+      ]
     }
   ]
 }

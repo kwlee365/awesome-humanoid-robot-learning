@@ -17,7 +17,7 @@
     "new": 762,
     "similar_to_listed": 3,
     "already_listed": 615,
-    "carried_over": 789
+    "carried_over": 765
   },
   "per_channel_raw": {
     "arxiv": 4354,
@@ -4487,8 +4487,8 @@
         "Jianhua Dong",
         "Liu Mingshuo"
       ],
-      "abstract": null,
-      "abstract_source": null,
+      "abstract": "Deep reinforcement learning has become a core technology for addressing complex motion control problems in humanoid robots. To tackle the challenges of low sample efficiency and policy oscillations in autonomous motion control of humanoid robots in unstructured environments, this paper uses the task of passing through a narrow gate as a representative scenario and constructs an end-to-end control framework based on multiple mainstream algorithms, including DQN, SAC, and GAN-SAC. Furthermore, an experience replay mechanism named HQE-PSS, which is improved by a Hybrid Quality Evaluation and Priority Sampling Strategy, is proposed. Through ablation studies conducted in a Webots-based physical simulation environment for gate passing, the proposed mechanism is shown to effectively resolve the learning failure issue of traditional experience replay under imbalanced sample distributions. It not only improves the convergence speed and gate-passing learning policy of the three baseline algorithms but also significantly enhances the environmental adaptability of humanoid robots in scenarios with randomly dynamic gates. Experimental results demonstrate that the proposed mechanism accelerates algorithm convergence and significantly improves task success rates.",
+      "abstract_source": "https://doi.org/10.1109/smc63593.2026.11788252",
       "arxiv_id": null,
       "doi": "10.1109/smc63593.2026.11788252",
       "paper_url": "https://ieeexplore.ieee.org/document/11788252/",
@@ -4521,7 +4521,8 @@
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11788252/"
+        "https://ieeexplore.ieee.org/document/11788252/",
+        "https://doi.org/10.1109/smc63593.2026.11788252"
       ],
       "carried_over_since": "2026-11-25",
       "dedupe": "new",
@@ -4939,8 +4940,8 @@
         "Alexander Reid",
         "Yasser Youssef"
       ],
-      "abstract": null,
-      "abstract_source": null,
+      "abstract": "Color-based object tracking is common on embedded humanoid robots because it is fast and simple, but it becomes unreliable when lighting changes or the target moves far from the camera. This paper presents an adaptive and explainable ball-tracking framework for the TonyPi humanoid robot. The framework combines Contrast Limited Adaptive Histogram Equalization (CLAHE), LAB color segmentation, morphological refinement, circularity-based shape validation, and inter-frame motion stability, and fuses three normalized cues-size, shape, and stability-into a single weighted confidence score that drives the robot's action. Every decision is reported together with the score and a human-readable reason, making failures easy to diagnose. The method was evaluated on the physical robot under four controlled conditions (50 cm and 100 cm distance, in dark and in normal light). Compared with a baseline color detector, the proposed framework produces more stable and realistic size estimates-avoiding the baseline's over-segmentation in bright light and its near-loss of the target at 100 cm-and adapts its behavior (FOLLOW, SLOW_TRACK, or SEARCH) to the measured confidence, degrading gracefully under difficult conditions.",
+      "abstract_source": "https://doi.org/10.1109/miucc70118.2026.11794886",
       "arxiv_id": null,
       "doi": "10.1109/miucc70118.2026.11794886",
       "paper_url": "https://ieeexplore.ieee.org/document/11794886/",
@@ -4973,7 +4974,8 @@
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11794886/"
+        "https://ieeexplore.ieee.org/document/11794886/",
+        "https://doi.org/10.1109/miucc70118.2026.11794886"
       ],
       "carried_over_since": "2026-11-25",
       "dedupe": "new",
@@ -6179,8 +6181,8 @@
         "Md Khurram Monir Rabby",
         "Ali Karimoddini"
       ],
-      "abstract": null,
-      "abstract_source": null,
+      "abstract": "This paper develops comprehensive kinematic and dynamic models of the Baxter humanoid robot, along with experimental validation of the models. Both 7-degree-of-freedom (DoF) and simplified 6-degree-of-freedom forward kinematic models are developed using modified Denavit-Hartenberg (MDH) parameterization. We have then employed Singular Value Decomposition (SVD) for coordinate transformation and constrained optimization for parameter refinement for the models. The developed models are then validated using a high-precision VICON motion capture system, which provides ground truth measurements. Comparing with the actual VICON measurements, the results show an error reduction of 82.9% for the 7-DoF model and 78.8% for the 6-DoF model, with correlation coefficients of 0.979 and 0.971, respectively. The calibrated models reveal differential scale factors of 1.445 (7-DoF) and 4.413 (6-DoF), indicating different calibration characteristics between models. Comparative analysis shows that the 7-DoF model achieves better accuracy (standard deviation of 0.106 m) and greater consistency across all Cartesian axes, whereas the 6-DoF model exhibits higher maximum errors (0.653 m). Nevertheless, this level of error remains acceptable, particularly for applications that prioritize reduced computational complexity. This research provides quantitative benchmarks for Baxter robot model performance, creating a foundation for advanced control strategies for high-precision manipulators of humanoid robots.",
+      "abstract_source": "https://doi.org/10.1109/smc63593.2026.11788666",
       "arxiv_id": null,
       "doi": "10.1109/smc63593.2026.11788666",
       "paper_url": "https://ieeexplore.ieee.org/document/11788666/",
@@ -6213,7 +6215,8 @@
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11788666/"
+        "https://ieeexplore.ieee.org/document/11788666/",
+        "https://doi.org/10.1109/smc63593.2026.11788666"
       ],
       "carried_over_since": "2026-11-25",
       "dedupe": "new",
@@ -13727,8 +13730,8 @@
         "Guodong Zhao",
         "Mingshuo Liu"
       ],
-      "abstract": null,
-      "abstract_source": null,
+      "abstract": "To address the challenge of humanoid robots executing inclined ladder grasping tasks in complex dynamic environments, this paper proposes a Deep Reinforcement Learning approach based on an Attention-driven Spatio-Temporal feature fusion. First, the framework utilizes an Squeeze-and-Excitation CNN to extract the spatial visual features of the environment and models the temporal dependencies of the IMU data based on its time-series characteristics. Subsequently, through a cross-modal multi-head self-attention mechanism, it adaptively weights and interactively fuses the aforementioned heterogeneous single-frame spatial features, dynamic temporal features, and the robot’s own joint angles. Finally, it integrates a Dueling Deep Q-Network to achieve stable policy learning. The proposed method is evaluated in the Webots simulation environment against unimodal baselines (vision-only and joint-only) as well as a simple concatenation-based fusion approach. Experimental results demonstrate that STFusion-Net achieves the highest grasping success rates in both static and dynamic scenarios (99% and 90%, respectively), while exhibiting more stable performance. These results indicate that STFusion-Net can effectively leverage multimodal information, providing robust policy guidance for high-precision motion execution.",
+      "abstract_source": "https://doi.org/10.1109/smc63593.2026.11789164",
       "arxiv_id": null,
       "doi": "10.1109/smc63593.2026.11789164",
       "paper_url": "https://ieeexplore.ieee.org/document/11789164/",
@@ -13763,7 +13766,8 @@
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11789164/"
+        "https://ieeexplore.ieee.org/document/11789164/",
+        "https://doi.org/10.1109/smc63593.2026.11789164"
       ],
       "carried_over_since": "2026-11-25",
       "dedupe": "new",
@@ -14032,8 +14036,8 @@
       "authors": [
         "Anirav Agrawal"
       ],
-      "abstract": null,
-      "abstract_source": null,
+      "abstract": "This paper presents research into alternate structural paradigms for bipedal robots that use a reactional torque about the roll axis created with an actuated inverted pendulum. The motion of this inverted pendulum causes a sideways impulse in the robot, leaving a maximum swing phase for the robot to rotate the swing leg forward. The robot would require only 3 servos for basic walking and 6 for more advanced terrains. Experimental validation of the prototype demonstrates that utilizing hobby-grade servos are stable for this purpose. This method allows for mathematically simple and cost-effective solutions.",
+      "abstract_source": "https://doi.org/10.1109/mrie72192.2026.11795321",
       "arxiv_id": null,
       "doi": "10.1109/mrie72192.2026.11795321",
       "paper_url": "https://ieeexplore.ieee.org/document/11795321/",
@@ -14065,7 +14069,8 @@
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11795321/"
+        "https://ieeexplore.ieee.org/document/11795321/",
+        "https://doi.org/10.1109/mrie72192.2026.11795321"
       ],
       "carried_over_since": "2026-11-25",
       "dedupe": "new",
@@ -14623,8 +14628,8 @@
         "Yaniv Mordecai",
         "Yoram Reich"
       ],
-      "abstract": null,
-      "abstract_source": null,
+      "abstract": "We present a model-driven formal ontological calibration system (MFOCALS) – a framework for calibrating cyber-physical systems (CPS). Calibration ensures that system behavior and self-regulation are accurate, precise, and aligned with expected performance tolerances. Current calibration research focuses on parameter identification procedures, kinematic identification, motor parameter estimation, friction modeling, and optimal experiment design. The literature on integration-stage calibration as a formal engineering process is lacking. Calibration spans three lifecycle stages: planning, integration-stage calibration execution, and in-service recalibration. We present the full lifecycle context, and focus on execution. We introduce a conceptual model for humanoid calibration, relying on the classical CPS ontology (sensors, controllers, actuators, communication, and energy). We focus on actuation as a critical and differentiating feature of the humanoid. The model specifies the actuation calibration process in great detail, assigns stakeholder ownership, and enforces progression through finite-state gating logic. Our framework mitigates the cyber-physical gap through verification of measured component behavior to the calibrated computational model. We trace a representative calibration requirement throughout the process, the quantitative error budget metric and its breakdown. We show that the required error is achievable, and rank factors contributing to system accuracy. Our framework forms the basis for calibration-process optimization and enhancement.",
+      "abstract_source": "https://doi.org/10.1109/smc63593.2026.11788325",
       "arxiv_id": null,
       "doi": "10.1109/smc63593.2026.11788325",
       "paper_url": "https://ieeexplore.ieee.org/document/11788325/",
@@ -14656,7 +14661,8 @@
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11788325/"
+        "https://ieeexplore.ieee.org/document/11788325/",
+        "https://doi.org/10.1109/smc63593.2026.11788325"
       ],
       "carried_over_since": "2026-11-25",
       "dedupe": "new",
