@@ -26,6 +26,16 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.11](https://arxiv.org/abs/2611.39194), ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video
+- [arXiv 2026.11](https://arxiv.org/abs/2611.38630), FMP: Flow-Matching Motion Prior for Humanoid Control
+- [arXiv 2026.11](https://arxiv.org/abs/2611.37854), ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision
+- [arXiv 2026.11](https://arxiv.org/abs/2611.37025), Predicting Body-Part Engagement for Humanoid Loco-Manipulation
+- [arXiv 2026.11](https://arxiv.org/abs/2611.36906), PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces
+- [arXiv 2026.11](https://arxiv.org/abs/2611.36413), POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception
+- [arXiv 2026.11](https://arxiv.org/abs/2611.36260), HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA
+- [arXiv 2026.11](https://arxiv.org/abs/2611.35954), DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction
+- [arXiv 2026.11](https://arxiv.org/abs/2611.35808), COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking
+- [arXiv 2026.11](https://arxiv.org/abs/2611.35328), VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction
 - [arXiv 2026.11](https://arxiv.org/abs/2611.33828), Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid, [website](https://uni963.github.io/pivot-walking/)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.32944), DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking
 - [arXiv 2026.11](https://arxiv.org/abs/2611.32260), EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances
@@ -686,6 +696,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.11](https://arxiv.org/abs/2611.38538), Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids
+- [arXiv 2026.11](https://arxiv.org/abs/2611.38331), AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations
+- [arXiv 2026.11](https://arxiv.org/abs/2611.35752), Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model
 - [arXiv 2026.11](https://arxiv.org/abs/2611.33407), An Adversarial Multi-Agent Pursuit Game for Locomotor Agility Pretraining
 - [arXiv 2026.11](https://arxiv.org/abs/2611.26074), Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network
 - [arXiv 2026.11](https://arxiv.org/abs/2611.26054), Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning
@@ -903,6 +916,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 ## Safety-Critical Control
 - [Biomimetics 2026](https://doi.org/10.3390/biomimetics11090644), Passive-Active Cooperative Design Method for Fall Protection in Humanoid Robot
+- [arXiv 2026.11](https://arxiv.org/abs/2611.36684), Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability
 - [arXiv 2026.11](https://arxiv.org/abs/2611.32642), BARE: Body-Aware Reflexive Evasion for Humanoid Robots
 - [arXiv 2026.11](https://arxiv.org/abs/2611.27845), Humanoid robots for safety-critical electrical switching: A perception-informed runtime constraint filter
 - [arXiv 2026.11](https://arxiv.org/abs/2611.19616), Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots
@@ -956,6 +970,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2022.12](https://arxiv.org/abs/2212.00541), Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo
 
 ## Navigation
+- [arXiv 2026.11](https://arxiv.org/abs/2611.37799), Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots
 - [arXiv 2026.11](https://arxiv.org/abs/2611.17598), X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot
 - [arXiv 2026.11](https://arxiv.org/abs/2611.12136), LHNav: Long-Horizon Humanoid Navigation via Multirate Coordination and Physics-Grounded Action Data, [website](https://robbyant-research.github.io/LHNav/)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.11665), HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model

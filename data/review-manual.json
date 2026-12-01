@@ -6754,6 +6754,116 @@
           "note": "unreviewed Zenodo upload with no abstract; cannot verify"
         }
       ]
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-01 run: arXiv abs pages read and judged out of scope",
+      "detected_on": "2026-12-01",
+      "items": [
+        {
+          "arxiv_id": "2611.38824",
+          "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+          "note": "pure human motion synthesis, no robot"
+        },
+        {
+          "arxiv_id": "2611.38624",
+          "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+          "note": "pure human motion synthesis, no robot"
+        },
+        {
+          "arxiv_id": "2611.36812",
+          "title": "InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding",
+          "note": "human motion understanding, no robot"
+        },
+        {
+          "arxiv_id": "2611.37099",
+          "title": "Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators",
+          "note": "actuator control for a single finger, not robot learning"
+        },
+        {
+          "arxiv_id": "2611.36299",
+          "title": "Can Robot Narrative Complexity Influence Human Production and Engagement in Collaborative Storytelling?",
+          "note": "HRI storytelling study, not robot learning"
+        },
+        {
+          "arxiv_id": "2611.35826",
+          "title": "Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot",
+          "note": "wheeled inspection robot calibration/mapping"
+        },
+        {
+          "arxiv_id": "2611.37012",
+          "title": "Who and Where Am I? Embodied Cognition-Aware Humanoid Agents",
+          "note": "simulated agents, not robot"
+        },
+        {
+          "arxiv_id": "2611.37700",
+          "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation",
+          "note": "not humanoid-specific"
+        },
+        {
+          "arxiv_id": "2611.37322",
+          "title": "DR2-MPPI: Distributionally Robust Risk-Aware Model Predictive Path Integral Control",
+          "note": "generic MPPI, not humanoid"
+        }
+      ]
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-01 run: openalex 2026-11 returned HTTP 401; month left unmarked in ledger. Coverage incomplete for OpenAlex-only venue papers; arXiv and Crossref swept.",
+      "detected_on": "2026-12-01",
+      "items": []
+    },
+    {
+      "kind": "real-robot-unverified",
+      "reason": "2026-12-01 run: 15 added arXiv entries have real_robot=null and no project/code URLs; only abstracts were read",
+      "detected_on": "2026-12-01",
+      "items": [
+        {
+          "arxiv_id": "2611.38630"
+        },
+        {
+          "arxiv_id": "2611.35328"
+        },
+        {
+          "arxiv_id": "2611.38331"
+        },
+        {
+          "arxiv_id": "2611.37799"
+        },
+        {
+          "arxiv_id": "2611.38538"
+        },
+        {
+          "arxiv_id": "2611.37025"
+        },
+        {
+          "arxiv_id": "2611.37854"
+        },
+        {
+          "arxiv_id": "2611.39194"
+        },
+        {
+          "arxiv_id": "2611.36684"
+        },
+        {
+          "arxiv_id": "2611.35954"
+        },
+        {
+          "arxiv_id": "2611.36260"
+        },
+        {
+          "arxiv_id": "2611.35808"
+        },
+        {
+          "arxiv_id": "2611.36906"
+        },
+        {
+          "arxiv_id": "2611.36413"
+        },
+        {
+          "arxiv_id": "2611.35752"
+        }
+      ]
     }
   ]
 }
