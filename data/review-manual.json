@@ -6864,6 +6864,77 @@
           "arxiv_id": "2611.35752"
         }
       ]
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-02 run: read arXiv abs page (first 7) or candidate abstract; not humanoid-specific (wheeled-legged, quadruped parkour, human muscle sim, wearable IMU, non-humanoid manipulation/VR data/benchmarks).",
+      "detected_on": "2026-12-02",
+      "items": [
+        {
+          "arxiv_id": "2611.36883"
+        },
+        {
+          "arxiv_id": "2611.35623"
+        },
+        {
+          "arxiv_id": "2611.36562"
+        },
+        {
+          "arxiv_id": "2611.39105"
+        },
+        {
+          "arxiv_id": "2611.39251"
+        },
+        {
+          "arxiv_id": "2611.33731"
+        },
+        {
+          "arxiv_id": "2611.34671"
+        },
+        {
+          "arxiv_id": "2610.37865"
+        },
+        {
+          "arxiv_id": "2611.31822"
+        },
+        {
+          "arxiv_id": "2608.07553"
+        },
+        {
+          "arxiv_id": "2606.19504"
+        },
+        {
+          "arxiv_id": "2610.12465"
+        },
+        {
+          "arxiv_id": "2610.37799"
+        },
+        {
+          "arxiv_id": "2610.25459"
+        },
+        {
+          "arxiv_id": "2609.15726"
+        },
+        {
+          "arxiv_id": "2611.38817"
+        }
+      ]
+    },
+    {
+      "kind": "candidate-held-for-review",
+      "reason": "2026-12-02 run: ExecHMR (2611.38651) humanoid imitation from monocular video; abs page read but real-robot use and primary section unverifiable from abstract alone; not added.",
+      "detected_on": "2026-12-02",
+      "items": [
+        {
+          "arxiv_id": "2611.38651"
+        }
+      ]
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-02 run: arxiv API returned HTTP 403 for 2026-11 and 2026-12; openalex returned HTTP 429 (credit budget exhausted) for 2026-11 and 2026-12. Coverage incomplete for new arXiv submissions; months left unmarked. Crossref swept.",
+      "detected_on": "2026-12-02",
+      "items": []
     }
   ]
 }
