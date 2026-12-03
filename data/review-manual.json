@@ -6935,6 +6935,75 @@
       "reason": "2026-12-02 run: arxiv API returned HTTP 403 for 2026-11 and 2026-12; openalex returned HTTP 429 (credit budget exhausted) for 2026-11 and 2026-12. Coverage incomplete for new arXiv submissions; months left unmarked. Crossref swept.",
       "detected_on": "2026-12-02",
       "items": []
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-03 run: abs pages read. 2612.00607 targets legged manipulators (quadruped+arm primary, humanoid secondary); 2612.00551 evaluates text-to-motion metrics, a human-motion topic with no section; 2611.40646 is a broad thesis-style overview, not a single method paper; 2612.03948 (EMR) is a retargeting tool with no matching section.",
+      "detected_on": "2026-12-03",
+      "items": [
+        {
+          "arxiv_id": "2612.00607"
+        },
+        {
+          "arxiv_id": "2612.00551"
+        },
+        {
+          "arxiv_id": "2611.40646"
+        },
+        {
+          "arxiv_id": "2612.03948"
+        }
+      ]
+    },
+    {
+      "kind": "candidate-held-for-review",
+      "reason": "2026-12-03 run: 2612.00188 (coupled-load loco-manipulation) and 2612.01632 (ReEnact human-video to humanoid data) read from abs only; real-robot use and primary section not verifiable from abstract; not added.",
+      "detected_on": "2026-12-03",
+      "items": [
+        {
+          "arxiv_id": "2612.00188"
+        },
+        {
+          "arxiv_id": "2612.01632"
+        }
+      ]
+    },
+    {
+      "kind": "candidate-held-for-review",
+      "reason": "2026-12-03 run: code stars withheld for entries without a verified public repo (only PoolBot repo checked, HTTP 200). Added 8 papers by abs page; real_robot taken from abstract statements; FlowStride and PoolBot are simulation-only per abstract.",
+      "detected_on": "2026-12-03",
+      "items": [
+        {
+          "arxiv_id": "2611.41697"
+        },
+        {
+          "arxiv_id": "2612.04358"
+        },
+        {
+          "arxiv_id": "2611.40248"
+        },
+        {
+          "arxiv_id": "2612.01678"
+        },
+        {
+          "arxiv_id": "2612.01397"
+        },
+        {
+          "arxiv_id": "2612.01696"
+        },
+        {
+          "arxiv_id": "2611.41337"
+        },
+        {
+          "arxiv_id": "2611.41600"
+        }
+      ]
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-03 run: openalex returned HTTP 401 for 2026-11 and 2026-12; arXiv twin resolution hit HTTP 429 (116 candidates stay venue-only). Coverage incomplete; months left unmarked. arXiv and Crossref swept.",
+      "detected_on": "2026-12-03",
+      "items": []
     }
   ]
 }
