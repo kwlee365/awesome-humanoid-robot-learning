@@ -7010,6 +7010,12 @@
       "reason": "2026-12-05 run: OpenAlex returned HTTP 401 for 2026-11 and 2026-12; those windows are not covered by that channel. arXiv and Crossref swept. Refresh found 108 published-preprint candidates, none auto-promotable (DOI lacks venue+year); left for a human.",
       "detected_on": "2026-12-05",
       "items": []
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-05 PM run: OpenAlex HTTP 401 for 2026-11 and 2026-12 (coverage incomplete); Semantic Scholar 429 on refresh, 400 records not checked for venue. 37 preprints look published, none auto-promotable; left for a human. Queue holds ~848 candidates, only 5 added this run, none rejected.",
+      "detected_on": "2026-12-05",
+      "items": []
     }
   ]
 }

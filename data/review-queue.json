@@ -6972,6 +6972,12 @@
     },
     {
       "kind": "discovery-channel-failure",
+      "reason": "2026-12-05 PM run: OpenAlex HTTP 401 for 2026-11 and 2026-12 (coverage incomplete); Semantic Scholar 429 on refresh, 400 records not checked for venue. 37 preprints look published, none auto-promotable; left for a human. Queue holds ~848 candidates, only 5 added this run, none rejected.",
+      "detected_on": "2026-12-05",
+      "items": []
+    },
+    {
+      "kind": "discovery-channel-failure",
       "reason": "2026-12-05 run: OpenAlex returned HTTP 401 for 2026-11 and 2026-12; those windows are not covered by that channel. arXiv and Crossref swept. Refresh found 108 published-preprint candidates, none auto-promotable (DOI lacks venue+year); left for a human.",
       "detected_on": "2026-12-05",
       "items": []
@@ -8521,6 +8527,18 @@
           "key": "loco-manipulation-and-whole-body-control::towards-a-general-humanoid-loco-manipulation-model-via-egocentric-whole-body-hum",
           "title": "Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining",
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.00438), Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining"
+        }
+      ],
+      "detected_on": "2026-12-05"
+    },
+    {
+      "kind": "date-mismatch",
+      "reason": "arXiv id 2612.00188 implies 2026-12 but the entry says 2026-11 (arXiv entries must use the first submission month)",
+      "items": [
+        {
+          "key": "loco-manipulation-and-whole-body-control::towards-adaptive-whole-body-control-for-humanoid-loco-manipulation-of-coupled-lo",
+          "title": "Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads",
+          "line": "- [arXiv 2026.11](https://arxiv.org/abs/2612.00188), Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads"
         }
       ],
       "detected_on": "2026-12-05"

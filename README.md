@@ -30,12 +30,16 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.12](https://arxiv.org/abs/2612.06032), Autonomous Archery with a Humanoid Robot
 - [arXiv 2026.12](https://arxiv.org/abs/2612.05666), Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors
 - [arXiv 2026.12](https://arxiv.org/abs/2612.05318), Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.05294), Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers, [website](https://zero-tracker.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.05191), MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions
 - [arXiv 2026.12](https://arxiv.org/abs/2612.04358), SomaWAM: Learning How the Body Meets the World, [website](https://wang-yinxi.github.io/SomaWAM/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.03794), Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.03218), Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.03087), Safety-Conditioned Motion Tracking for Humanoid Robots, [website](https://amazon-far.github.io/safe_motion_tracking)
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.01696), PoolBot: A Humanoid Robot for Playing Complete Racks of Pool, [code](https://github.com/Alice-in-oven/PoolBot)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.01678), LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.01427), DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation
+- [arXiv 2026.11](https://arxiv.org/abs/2612.00188), Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads
 - [arXiv 2026.11](https://arxiv.org/abs/2611.41697), WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
 - [arXiv 2026.11](https://arxiv.org/abs/2611.40248), Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking
 - [arXiv 2026.11](https://arxiv.org/abs/2611.39194), ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video
@@ -530,6 +534,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.08](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/), VMP: Versatile Motion Priors for Robustly Tracking Motion on Physical Characters, [website](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/)
 - [2024.07](https://la.disneyresearch.com/publication/robot-motion-diffusion-model-motion-generation-for-robotic-characters/), Robot Motion Diffusion Model: Motion Generation for Robotic Characters
 ## Manipulation
+- [arXiv 2026.11](https://arxiv.org/abs/2611.41658), RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation, [website](https://song-kun.github.io/RAPID/)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.32665), DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models
 - [arXiv 2026.11](https://arxiv.org/abs/2611.29277), ζ_0: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control, [website](https://chenyizhi123.github.io/zeta0-project/)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.18976), TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation, [website](http://humanoid-tma.github.io)

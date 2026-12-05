@@ -14,10 +14,10 @@
     "raw": 3363,
     "relevant": 570,
     "merged": 1164,
-    "new": 856,
+    "new": 848,
     "similar_to_listed": 4,
-    "already_listed": 304,
-    "carried_over": 862
+    "already_listed": 312,
+    "carried_over": 860
   },
   "per_channel_raw": {
     "arxiv": 2774,
@@ -147,66 +147,6 @@
       "seen_on": "2026-12-05"
     },
     {
-      "title": "MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions",
-      "authors": [
-        "Yuwei Gui",
-        "Shuai Yuan",
-        "Siyuan Meng",
-        "Wenhao Cui",
-        "Ruibing Hou",
-        "Bingpeng Ma",
-        "Shiguang Shan"
-      ],
-      "abstract": "Recent advances in multimodal motion generation and whole-body control have enabled humanoid robots to perform expressive motions conditioned on text or music. However, generating an entire reference trajectory before execution delays motion onset and prevents the robot from responding to new commands mid-motion. Generating reference segments concurrently with tracking reduces startup latency, but each segment must arrive before the execution buffer runs out and continue smoothly from already committed frames. We present MotionRelay, an online framework that coordinates concurrent motion generation and whole-body tracking across segment boundaries and command switches. Its Execution-Aligned Relay synchronizes newly generated segments with the advancing execution timeline while preserving committed frames. Variable-prefix training promotes coherent continuation, and four-step flow distillation enables low-latency synthesis. In simulation, MotionRelay substantially reduces boundary discontinuities at segment boundaries while maintaining motion quality and tracking stability. On a physical Unitree G1 humanoid, MotionRelay enables smooth motion transitions in response to real-time text commands and uninterrupted tracking of minute-long music-driven performance.",
-      "abstract_source": "https://arxiv.org/abs/2612.05191",
-      "arxiv_id": "2612.05191",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.05191",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 114,
-        "core": [
-          "humanoid",
-          "humanoid robots",
-          "unitree g1",
-          "g1 humanoid"
-        ],
-        "task": [
-          "whole body control",
-          "whole body tracking"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "motion generation"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.05191"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-05"
-    },
-    {
       "title": "Dual‐View Representation Learning for Deployable Humanoid Whole‐Body Control",
       "authors": [
         "Haolin Song",
@@ -321,66 +261,6 @@
       "seen_on": "2026-12-05"
     },
     {
-      "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
-      "authors": [
-        "Chenhui Dong",
-        "Zhipeng Wang",
-        "Haozhe Xu",
-        "Wenhao Feng",
-        "Yifei Zhao",
-        "Yanmin Zhou",
-        "Bin He"
-      ],
-      "abstract": "Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions remains a key challenge. This paper presents RoboMo, a condition-driven framework for whole-body motion generation and control. RoboMo employs modality-specific representations to extract semantic information from text and hierarchical temporal features from music. These representations guide a latent-space conditional diffusion model to denoise Gaussian noise and generate latent motion sequences. To support long-horizon generation, a motion masking mechanism unifies conditional motion generation and motion prediction. Building on this mechanism, semantic decomposition breaks long textual instructions into local semantic segments and generates corresponding motion segments, while context-conditioned motion prediction generates smooth transitions between consecutive segments. However, kinematic plausibility alone does not guarantee stable physical execution. To address this issue, we construct a differentiable robot world model guided by a motion tracking policy to perform dynamical rollouts of generated motions. The resulting tracking errors are backpropagated through the differentiable model to guide the generated motion distribution toward dynamically feasible regions. Extensive experiments on text-driven motion generation and music-driven dance generation demonstrate that RoboMo generates diverse, long-horizon whole-body motions. Simulation and real-world results further show that the proposed motion-tracking-policy-guided physical feedback optimization improves the physical executability of generated motions. Project website:https://Robo-Mo.github.io.",
-      "abstract_source": "https://arxiv.org/abs/2612.06159",
-      "arxiv_id": "2612.06159",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.06159",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 112,
-        "core": [
-          "humanoid",
-          "humanoid robots"
-        ],
-        "task": [
-          "motion tracking policy",
-          "whole body motion"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "motion tracking",
-          "motion generation",
-          "teleoperation"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.06159"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-05"
-    },
-    {
       "title": "Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads",
       "authors": [
         "Sri Aditya Deevi",
@@ -489,65 +369,6 @@
         "https://doi.org/10.1016/j.robot.2026.105746"
       ],
       "carried_over_since": "2026-09-18",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-05"
-    },
-    {
-      "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
-      "authors": [
-        "Gangyang Li",
-        "Weitao Zhang",
-        "Hongwu Wang",
-        "Hongzhe Shi",
-        "Chenhao Yu",
-        "Zhongyuan Wang",
-        "Shaqi Luo"
-      ],
-      "abstract": "Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads. However, conventional imitation learning relies on kinematic-only demonstrations lacking synchronized forces, whereas heuristic synthetic forces in simulation fail to capture realistic motion-force phase coupling and often degrade unloaded tracking fidelity. We present Thor2, a force-aware whole-body control framework learned from synchronized motion-force demonstrations. Our portable acquisition system integrates VR motion capture with bimanual 3-axis force sensing to record spatiotemporally aligned whole-body poses and hand forces, which undergo dynamics-feasible scaling and are mixed with large-scale open-source motions under random hand perturbations. Through a four-stage progressive training paradigm, Thor2 introduces a bounded feature-space residual branch to mitigate representational interference during load adaptation, paired with a state estimator that implicitly infers force-aware latents from observation history without hand force sensors at deployment. On the Unitree G1, Thor2 preserves unloaded tracking fidelity while raising simulated loaded tracking success to 85.3% (7.2 percentage points above the strongest baseline), and transfers zero-shot from simulation to the real robot for diverse forceful tasks. Beneath high-level vision-language-action (VLA) policies, Thor2 further boosts closed-loop autonomous manipulation success in simulated dynamic cart pushing and pulling by up to 50 percentage points.",
-      "abstract_source": "https://arxiv.org/abs/2612.05666",
-      "arxiv_id": "2612.05666",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.05666",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "8 pages, 6 figures, 3 tables",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 111,
-        "core": [
-          "humanoid",
-          "humanoid robots",
-          "unitree g1"
-        ],
-        "task": [
-          "whole body control"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "motion tracking",
-          "motion capture"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.05666"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -1688,61 +1509,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.06297"
       ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-05"
-    },
-    {
-      "title": "Safety-Conditioned Motion Tracking for Humanoid Robots",
-      "authors": [
-        "Daniel Morton",
-        "Marco Pavone",
-        "Carmelo Sferrazza",
-        "Koushil Sreenath"
-      ],
-      "abstract": "Reinforcement learning has recently enabled humanoid robots to track agile reference motions, but blindly tracking these motions (with no knowledge of the external environment) can quickly lead to damage or injury to the robot, its surroundings, and any people in close proximity. Purely model-based safety layers provide an initial approach to addressing these problems, but these typically require strong assumptions about the dynamics model and contacts to work reliably. To reduce assumptions and address this gap in humanoid safety, we present a procedure for training whole-body tracking policies in a safety-conditioned manner, allowing the robot to capably track a reference motion when far from obstacles, and minimally adjust its behavior to remain safe when obstacles are near. In experiments on highly-constrained scenes, we demonstrate a reduction in expected constraint violation magnitude of 97% across a suite of reference motions, and show successful transfer to collision-free motion tracking on hardware. Our findings extend to cases where we evaluate on collision geometry unseen in training, and with runtime-adjusted conservatism parameters. Broadly, results suggest that safety can be learned as a natural extension of motion tracking. Code and additional media are available at: https://amazon-far.github.io/safe_motion_tracking",
-      "abstract_source": "https://arxiv.org/abs/2612.03087",
-      "arxiv_id": "2612.03087",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.03087",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 108,
-        "core": [
-          "humanoid",
-          "humanoid robots"
-        ],
-        "task": [
-          "whole body tracking"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "motion tracking"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.03087"
-      ],
-      "carried_over_since": "2026-12-03",
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -2544,113 +2311,6 @@
       "seen_on": "2026-12-05"
     },
     {
-      "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
-      "authors": [
-        "Han Yu",
-        "Yubiao Ma"
-      ],
-      "abstract": "Unlike model-free reinforcement learning, which relies on scalar returns, differentiable world-model control learns exclusively via first-order pathwise gradients through imagined dynamics. While systems such as SuperMimic enable fast whole-body humanoid tracking, scaling to agile skills exposes three coupled sources of gradient distortion: pathwise rollout gradients truncated by short horizons and corrupted by contact spikes; terminal value derivatives left unconstrained by scalar regression, confounded across survival and tracking timescales, and biased away from rigid-body physics; and gradient support misaligned with hard transitions and model errors. We present a unified gradient-fidelity algorithm addressing all three factors jointly via median-capped long-horizon backpropagation with cosine annealing, a factored survival-tracking critic grounded in real trajectories with single-pass Sobolev derivative alignment, and error-aware prioritized rollouts bootstrapped by a vanishing residual inverse-dynamics prior. Across three seeds on a 29-DoF Unitree G1 (440 motions), our method matches SuperMimic's converged accuracy in 2.7$\\times$ and 3.1$\\times$ fewer GPU-hours under generalized and maximal coordinates without retuning, lowers final kinematic errors by 23-34%, surpasses SuperMimic's converged agile accuracy within 30% of training updates, preserves 15-25% lower errors under unseen friction, payload, and push perturbations, and is validated by 3-seed leave-one-out ablations.",
-      "abstract_source": "https://arxiv.org/abs/2612.05318",
-      "arxiv_id": "2612.05318",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.05318",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 107,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [
-          "whole body humanoid"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.05318"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-05"
-    },
-    {
-      "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
-      "authors": [
-        "Ariel Bowen Hu",
-        "Ishneet Sukhvinder Singh",
-        "Jasshan Kumeresh",
-        "Zhi Yoong Lim",
-        "Alejandro Elias Garcia",
-        "Jia Qi Yip",
-        "Selim Arguel"
-      ],
-      "abstract": "Humanoid locomotion policies trained with reinforcement learning in simulation are increasingly deployed on real robots, supported by sim-to-real techniques such as domain randomization and actuator modeling. Most such deployments use commercial humanoids that ship with firmware and reference training code, so the interface and training choices that decide transfer are already made. On new humanoids, these choices must be made from scratch, yet how to make them is rarely documented. We address this on Asimov 1, an open-source humanoid for which we build the firmware and training pipeline ourselves. We describe how each choice is made and matched to simulation, and identify which mismatches must be modeled explicitly rather than randomized. With these layers matched, a single policy transfers to three independently assembled units without per-robot tuning, achieving omnidirectional walking that withstands kicks and remains stable on four floor surfaces. We release our training code at https://github.com/menloresearch/cyclotron.",
-      "abstract_source": "https://arxiv.org/abs/2612.03747",
-      "arxiv_id": "2612.03747",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.03747",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "8 pages, 7 figures, 3 tables. Submitted to IEEE Robotics and Automation Letters (RA-L)",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 107,
-        "core": [
-          "humanoid",
-          "humanoids"
-        ],
-        "task": [],
-        "body": [
-          "locomotion",
-          "walking"
-        ],
-        "method": [
-          "sim to real"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.03747"
-      ],
-      "carried_over_since": "2026-12-03",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-05"
-    },
-    {
       "title": "Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers",
       "authors": [
         "Yifei Huang",
@@ -2708,6 +2368,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.05294"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -2913,110 +2574,6 @@
       ],
       "urls": [
         "https://arxiv.org/abs/2612.00517"
-      ],
-      "carried_over_since": "2026-12-03",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-05"
-    },
-    {
-      "title": "Autonomous Archery with a Humanoid Robot",
-      "authors": [
-        "Brooke Zita Vrbanic",
-        "MengCheng Lau"
-      ],
-      "abstract": "This paper presents the development and evaluation of an autonomous archery system for humanoid robots. The purpose of the project was to evaluate how effectively a humanoid robot can perform a precision sports task that requires coordinated biomechanics, reliable perception, and consistent autonomous decision-making. Archery was selected because it integrates key components of humanoid robotics, such as kinematics, balance, vision, and timing, within a single repeatable activity. The robot operated in ROS1 using Dynamixel actuators and a custom bow and arrow setup. A YOLOv9 vision system was implemented to detect the target in real time and provide accurate positions. The logic combined perception, planned alignment, predefined joint motion sequences, and time-based synchronisation for arrow release. All experiments were carried out physically in a controlled indoor environment. The robot, Polaris, was tested multiple times at varying target rotation speeds, and performance was evaluated through accuracy, repeatability, latency, and overall stability of the system. The results showed that Polaris could consistently hit the target at moderate rotation speeds, with performance decreasing as the target speed increased. The system demonstrated reliable integration of perception and motion control, with successful hits achieved. Key limitations included occasional actuator torque issues, vision latency after extended operation, and sensitivity to battery voltage during movement. Despite these constraints, the project achieved its primary objective of demonstrating that a humanoid robot can autonomously perform archery with measurable accuracy using lightweight control methods and real-time visual feedback.",
-      "abstract_source": "https://arxiv.org/abs/2612.06032",
-      "arxiv_id": "2612.06032",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.06032",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "This paper has been accepted at the FIRA World Summit 2026, Markham, ON, Canada. https://events.avisengine.com/conferences/summit26",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 106,
-        "core": [
-          "humanoid",
-          "humanoid robot",
-          "humanoid robots"
-        ],
-        "task": [],
-        "body": [],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.06032"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-05"
-    },
-    {
-      "title": "Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control",
-      "authors": [
-        "Chenhao Liu",
-        "Ningyuan Tian",
-        "Leyun Jiang",
-        "Kairan Yao",
-        "Jincheng Fu",
-        "Yu Zhang",
-        "Xiaoyu Ren"
-      ],
-      "abstract": "Humanoid badminton requires more than accurate interception of an incoming shuttle: the humanoid must execute diverse stroke skills from varying interception areas, reposition over a large workspace, and control where the return lands. To address these challenges, we present Beyond Hitting, a learning framework for diverse skill acquisition, task-conditioned stroke selection, and targeted return control. Three adversarial motion priors provide soft guidance for overhead, underhand forehand, and underhand backhand strokes, allowing a learned skill selector to choose the most useful stroke from the incoming shuttle state, desired return target, and robot state, replacing rigid hand-crafted skill boundaries. Return placement is incorporated directly into policy training through an annealed curriculum, with the desired landing region provided as an explicit command. The resulting framework learns diverse whole-body badminton skills over an interception workspace of up to 4.4 m by 4.4 m, while the commanded return target jointly guides stroke selection and whole-body return execution. On a real 24-DoF humanoid, the system demonstrates sustained human--robot badminton rallies exceeding 40 hits across several human partners, together with diverse strokes, agile footwork, and coordinated whole-body motion.",
-      "abstract_source": "https://arxiv.org/abs/2612.03794",
-      "arxiv_id": "2612.03794",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.03794",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 106,
-        "core": [
-          "humanoid"
-        ],
-        "task": [
-          "whole body motion"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "motion priors"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.03794"
       ],
       "carried_over_since": "2026-12-03",
       "dedupe": "new",
@@ -5931,9 +5488,9 @@
         "Jochen Triesch",
         "Matej Hoffmann"
       ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
+      "abstract": "Motion retargeting from humans to human-like artificial agents is becoming increasingly important as humanoid robots grow more capable. However, most existing approaches focus only on reproducing kinematics and ignore the rich sensorimotor experience associated with human movement. In this work, we present a framework for simulating the multimodal sensorimotor experiences of infants using physical and virtual humanoids. From a single video, our method reconstructs the infant's body configuration by extracting its skeletal structure and estimating the full 3D pose from each frame. Then we map the reconstructed motion onto several developmental platforms: the physical iCub robot and the virtual simulators pyCub, EMFANT and MIMo. Replaying the retargeted motions on these embodiments produces simulated multisensory streams including proprioception (joints and muscles), touch, and vision. For the best-matching embodiment, the retargeting achieves sub-centimeter accuracy and enables a rich multimodal analysis of infant development as well as enhanced automated annotation of behaviors. This framework provides a unique window into the infant's sensorimotor experience, offering new tools for robotics, developmental science, and early detection of neurodevelopmental disorders. The code is available at https://github.com/ctu-vras/motion-retargeting/.",
+      "abstract_source": "https://arxiv.org/abs/2604.27583",
+      "arxiv_id": "2604.27583",
       "doi": "10.1109/icdl67399.2026.11816684",
       "paper_url": "https://ieeexplore.ieee.org/document/11816684/",
       "venue": "2026 IEEE International Conference on Development and Learning (ICDL)",
@@ -5964,11 +5521,14 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11816684/"
+        "https://ieeexplore.ieee.org/document/11816684/",
+        "https://arxiv.org/abs/2604.27583"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -7243,6 +6803,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.05833"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -12111,6 +11672,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.06111"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -13246,6 +12808,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.04716"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -19804,6 +19367,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.05026"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -21343,8 +20907,8 @@
         "Lorenzo Pollini",
         "Mario G. C. A. Cimino"
       ],
-      "abstract": null,
-      "abstract_source": null,
+      "abstract": "How do people interpret a robot’s behavior when its explanations are not only fluent, but grounded in what it perceives? This paper introduces a new robotic platform for studying intentional-stance attribution in a controlled non-humanoid setting. The core contribution is the integration of the vision language model into a robotic architecture designed to generate folk-psychological explanations-accounts framed in terms of beliefs, desires, and intentions-that are explicitly conditioned on visual input. In contrast to approaches that rely on anthropomorphic embodiment or purely linguistic self-description, our system links mentalistic language to scene understanding, allowing the robot to describe its behavior on the basis of what it sees. We present the architecture of the platform, describe how perception and explanation are coupled, and motivate its use as a reusable research infrastructure for future experiments on intentional-stance attribution, mind perception, and explainable robotics. Rather than testing hypotheses about intentional-state attribution itself, the contribution of this work is the design and implementation of a non-humanoid robotic platform in which folk-psychological explanations are systematically constrained by perceptual evidence.",
+      "abstract_source": "https://doi.org/10.1109/metroxraine70721.2026.11808033",
       "arxiv_id": null,
       "doi": "10.1109/metroxraine70721.2026.11808033",
       "paper_url": "https://ieeexplore.ieee.org/document/11808033/",
@@ -21372,11 +20936,14 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11808033/"
+        "https://ieeexplore.ieee.org/document/11808033/",
+        "https://doi.org/10.1109/metroxraine70721.2026.11808033"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -22512,6 +22079,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.06259"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -25223,6 +24791,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.04597"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -25273,6 +24842,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.06272"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -27356,6 +26926,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.06320"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -28578,6 +28149,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.04995"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -31955,6 +31527,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.04960"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -35288,6 +34861,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.04796"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -38493,6 +38067,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.05836"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
@@ -40019,6 +39594,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.05073"
       ],
+      "carried_over_since": "2026-12-05",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-05"
