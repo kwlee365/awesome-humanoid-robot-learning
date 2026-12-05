@@ -26,7 +26,14 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.06159), RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model, [website](https://Robo-Mo.github.io)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.06032), Autonomous Archery with a Humanoid Robot
+- [arXiv 2026.12](https://arxiv.org/abs/2612.05666), Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors
+- [arXiv 2026.12](https://arxiv.org/abs/2612.05318), Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.05191), MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions
 - [arXiv 2026.12](https://arxiv.org/abs/2612.04358), SomaWAM: Learning How the Body Meets the World, [website](https://wang-yinxi.github.io/SomaWAM/)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.03794), Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.03087), Safety-Conditioned Motion Tracking for Humanoid Robots, [website](https://amazon-far.github.io/safe_motion_tracking)
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.01696), PoolBot: A Humanoid Robot for Playing Complete Racks of Pool, [code](https://github.com/Alice-in-oven/PoolBot)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.01678), LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation
 - [arXiv 2026.11](https://arxiv.org/abs/2611.41697), WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
@@ -1051,6 +1058,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 ## Sim-to-Real
 - [Preprints.org 2026](https://doi.org/10.20944/preprints202609.0605.v1), A Validated Modelling and Simulation Framework for a 12-DoF Biped Robot with Deep Reinforcement Learning Locomotion
+- 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.03747), What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid, [code](https://github.com/menloresearch/cyclotron)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.34569), Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain, [website](https://fly-pigTH.github.io/wave_rider/)
 - [arXiv 2026.10](https://arxiv.org/abs/2610.32277), Delay Randomization Widens the Delay Margin of Learned Humanoid Motion Trackers
 - [arXiv 2026.10](https://arxiv.org/abs/2610.18991), Contact-UAN: Unsupervised Actuator Networks as a Residual World Model for Humanoid Control, [website](https://contact-uan.csail.mit.edu/)

@@ -7004,6 +7004,12 @@
       "reason": "2026-12-03 run: openalex returned HTTP 401 for 2026-11 and 2026-12; arXiv twin resolution hit HTTP 429 (116 candidates stay venue-only). Coverage incomplete; months left unmarked. arXiv and Crossref swept.",
       "detected_on": "2026-12-03",
       "items": []
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-05 run: OpenAlex returned HTTP 401 for 2026-11 and 2026-12; those windows are not covered by that channel. arXiv and Crossref swept. Refresh found 108 published-preprint candidates, none auto-promotable (DOI lacks venue+year); left for a human.",
+      "detected_on": "2026-12-05",
+      "items": []
     }
   ]
 }
