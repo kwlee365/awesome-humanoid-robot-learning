@@ -7016,6 +7016,59 @@
       "reason": "2026-12-05 PM run: OpenAlex HTTP 401 for 2026-11 and 2026-12 (coverage incomplete); Semantic Scholar 429 on refresh, 400 records not checked for venue. 37 preprints look published, none auto-promotable; left for a human. Queue holds ~848 candidates, only 5 added this run, none rejected.",
       "detected_on": "2026-12-05",
       "items": []
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-06 run: abs pages read. 2611.40448: Myodyssey: musculoskeletal (muscle-driven) motion model, not a humanoid robot; 2612.00517: AdjointMimic: musculoskeletal motion imitation, no robot; 2612.01475: PersonaRobotBench: general robot benchmark, not humanoid-specific; 2612.02450: RoCoCo: two-person video/3D motion generation, pure human-motion (no section); 2612.02952: ReSOAR: agentic MLLM robot framework, not humanoid-learning specific",
+      "detected_on": "2026-12-06",
+      "items": [
+        {
+          "arxiv_id": "2611.40448"
+        },
+        {
+          "arxiv_id": "2612.00517"
+        },
+        {
+          "arxiv_id": "2612.01475"
+        },
+        {
+          "arxiv_id": "2612.02450"
+        },
+        {
+          "arxiv_id": "2612.02952"
+        }
+      ]
+    },
+    {
+      "kind": "candidate-held-for-review",
+      "reason": "2026-12-06 run: real-robot status and scope could not be settled from the text read (no hardware section found): 2611.41803 Art2Sim, 2611.39480 STRIDE, 2612.03074 SplatSlopes (arXiv HTML unavailable). Left in queue.",
+      "detected_on": "2026-12-06",
+      "items": [
+        {
+          "arxiv_id": "2611.41803"
+        },
+        {
+          "arxiv_id": "2611.39480"
+        },
+        {
+          "arxiv_id": "2612.03074"
+        }
+      ]
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-06 run: OpenAlex returned HTTP 401 for windows 2026-12 and 2026-11; coverage of venue-only papers (RA-L/T-RO etc.) for those months is incomplete. Months left unmarked in the ledger for re-sweep. No manual search done this run.",
+      "detected_on": "2026-12-06",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
     }
   ]
 }
