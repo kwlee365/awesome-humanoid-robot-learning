@@ -26,6 +26,10 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.08611), Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense
+- [arXiv 2026.12](https://arxiv.org/abs/2612.06980), AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments
+- [arXiv 2026.12](https://arxiv.org/abs/2612.06923), CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.06431), Ψ_{0.1}: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.06159), RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model, [website](https://Robo-Mo.github.io)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.06032), Autonomous Archery with a Humanoid Robot
 - [arXiv 2026.12](https://arxiv.org/abs/2612.05666), Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors
@@ -719,6 +723,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12](https://arxiv.org/abs/2612.07133), Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour
 - [arXiv 2026.12](https://arxiv.org/abs/2612.03153), BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments
 - [arXiv 2026.12](https://arxiv.org/abs/2612.01397), SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion, [website](https://genrobo.github.io/SOLE/)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.41600), FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion

@@ -7069,6 +7069,21 @@
           "month": "2026-11"
         }
       ]
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-08 AM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11, so venue-side coverage for those months is incomplete (arXiv and Crossref swept; arXiv 2026-11 window split because it exceeded 2000 results). Ledger left unmarked for OpenAlex. Only 5 candidates were verified this run (backlog ~843 left); no web-search supplement for OpenAlex gap was done.",
+      "detected_on": "2026-12-08",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
     }
   ]
 }
