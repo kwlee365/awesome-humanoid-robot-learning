@@ -7084,6 +7084,27 @@
           "month": "2026-11"
         }
       ]
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-09 AM run: read abs page. Data-privacy analysis of retargeted humanoid datasets (operator re-identification); no robot learning/control method.",
+      "arxiv_id": "2612.08583",
+      "detected_on": "2026-12-09"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-09 AM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11, venue-side coverage incomplete (arXiv and Crossref swept; arXiv 2026-11 window split above 2000 results). Ledger left unmarked for OpenAlex. No manual web-search supplement done. Backlog ~850 carried; 16 verified this run.",
+      "detected_on": "2026-12-09",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
     }
   ]
 }
