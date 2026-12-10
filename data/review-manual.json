@@ -7105,6 +7105,69 @@
           "month": "2026-11"
         }
       ]
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-10 AM run: read abs page/abstract. adversarial patches against VLA policies; not humanoid-specific learning/control.",
+      "arxiv_id": "2612.12375",
+      "detected_on": "2026-12-10"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-10 AM run: read abs page/abstract. HR-adaptive humanoid pacer for runners; HRI/wearable system, no robot learning method.",
+      "arxiv_id": "2612.14487",
+      "detected_on": "2026-12-10"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-10 AM run: read abs page/abstract. vision-language navigation harness; not humanoid-specific.",
+      "arxiv_id": "2612.08956",
+      "detected_on": "2026-12-10"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-10 AM run: read abs page/abstract. DTW motion-similarity assessment for ASD child-robot imitation; no robot learning.",
+      "arxiv_id": "2612.08327",
+      "detected_on": "2026-12-10"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-10 AM run: read abs page/abstract. spiking world action model; generic manipulation, no humanoid focus.",
+      "arxiv_id": "2612.09558",
+      "detected_on": "2026-12-10"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-10 AM run: read abs page/abstract. VLA for power-distribution operations; manipulation-specific, humanoid link unclear from abstract.",
+      "arxiv_id": "2612.09076",
+      "detected_on": "2026-12-10"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-10 AM run: read abs page/abstract. LLM control comparison on simulated bicycle riding; simulation-only study, held out of scope.",
+      "arxiv_id": "2612.06920",
+      "detected_on": "2026-12-10"
+    },
+    {
+      "kind": "candidate-held-for-review",
+      "reason": "2026-12-10 AM run: RoboNoid (2611.41507) technical report; real-robot status and primary section not determinable from abstract, held.",
+      "arxiv_id": "2611.41507",
+      "detected_on": "2026-12-10"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-10 AM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; venue-side coverage incomplete, ledger left unmarked. No manual web-search supplement done. 2612.08583 reappeared in the queue despite an earlier out-of-scope record (not re-added). 13 verified this run; ~900 candidates carried (backlog).",
+      "detected_on": "2026-12-10",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
     }
   ]
 }
