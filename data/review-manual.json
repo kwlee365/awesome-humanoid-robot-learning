@@ -7168,6 +7168,21 @@
           "month": "2026-11"
         }
       ]
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-11 AM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; venue-side coverage incomplete, ledger left unmarked. No manual web-search supplement done. 11 verified this run; ~900 candidates carried (backlog). 2612.08583 reappeared despite earlier out-of-scope record; not re-added.",
+      "detected_on": "2026-12-11",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
     }
   ]
 }
