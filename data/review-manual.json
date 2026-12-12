@@ -7183,6 +7183,45 @@
           "month": "2026-11"
         }
       ]
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-12 AM run: read abs page/abstract. STARFlow Policy is a generic generative action policy; humanoid appears only as one simulated demo.",
+      "arxiv_id": "2612.16334",
+      "detected_on": "2026-12-12"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-12 AM run: read abs page/abstract. AdaBFM is a general behavioral foundation model; humanoid is one benchmark among 38 configurations.",
+      "arxiv_id": "2612.13513",
+      "detected_on": "2026-12-12"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-12 AM run: read abs page/abstract. VLM-based harm/pain estimation from images; perception study with no control or learning on a humanoid, outside Safety-Critical Control.",
+      "arxiv_id": "2612.06981",
+      "detected_on": "2026-12-12"
+    },
+    {
+      "kind": "candidate-held-for-review",
+      "reason": "2026-12-12 AM run: 2611.37971 (Shared-Policy Dual-Humanoid Object Carrying) arXiv abs page shows submission 22 Sep 2026 but id is 2611.*; first public month ambiguous (2026.09 vs 2026.11), not added. RoboNoid (2611.41507) still held, as before.",
+      "arxiv_id": "2611.37971",
+      "detected_on": "2026-12-12"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-12 AM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; venue-side coverage incomplete, ledger left unmarked. Semantic Scholar 429 on arXiv-twin resolution (130 candidates venue-only) and on refresh (368 records unchecked for venue). No manual web-search supplement done. 9 verified this run; ~930 candidates carried (backlog). 2612.08583 and 2612.06920 reappeared despite earlier out-of-scope records; not re-added.",
+      "detected_on": "2026-12-12",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
     }
   ]
 }
