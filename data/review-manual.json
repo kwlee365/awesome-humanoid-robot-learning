@@ -7222,6 +7222,117 @@
           "month": "2026-11"
         }
       ]
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; social touch HRI/EEG study.",
+      "arxiv_id": "2612.14267",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; affective haptics HRI study.",
+      "arxiv_id": "2612.09190",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; LLM temporal-reasoning QA benchmark, no robot.",
+      "arxiv_id": "2612.10029",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; artificial personality for agents, HRI.",
+      "arxiv_id": "2612.01743",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; dialogue system for social humanoid, no control/learning.",
+      "arxiv_id": "2611.39407",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; humanoid pacer for runners, HRI.",
+      "arxiv_id": "2612.14487",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; ASD child imitation assessment, HRI.",
+      "arxiv_id": "2612.08327",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; VLA inference kernels on AMD, no humanoid.",
+      "arxiv_id": "2612.13120",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; generic safe offline RL.",
+      "arxiv_id": "2612.04716",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; generic flow model post-training.",
+      "arxiv_id": "2612.16508",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; reaction-wheel hopper, not humanoid.",
+      "arxiv_id": "2603.10670",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; non-humanoid companion robots.",
+      "arxiv_id": "2612.11214",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; adversarial patches for robot policies, not humanoid.",
+      "arxiv_id": "2612.12375",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; vision-language navigation agent harness, not humanoid.",
+      "arxiv_id": "2612.08956",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-13 AM run: read abstract from discovery record; tabletop VLA token routing, not humanoid.",
+      "arxiv_id": "2612.07450",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "candidate-held-for-review",
+      "reason": "2026-12-13 AM run: 2611.37971 still held (abs page v1 22 Sep 2026 vs id 2611.*; first public month ambiguous). 2611.41507 RoboNoid, 2612.08583, 2612.14423 NablaEngine, 2611.41771 not read to completion this run.",
+      "arxiv_id": "2611.37971",
+      "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-13 AM run: OpenAlex HTTP 401 for 2026-12 and 2026-11; ledger left unmarked. Semantic Scholar 429 on arXiv-twin resolution (130 candidates venue-only). No manual web-search supplement. 3 added, 15 rejected; ~920 candidates carried (backlog, not yield). WebFetch cannot quote abstracts verbatim, so abstracts were taken from the arXiv API record in the discovery file.",
+      "detected_on": "2026-12-13",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
     }
   ]
 }

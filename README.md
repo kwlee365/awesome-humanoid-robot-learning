@@ -27,6 +27,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 ## Loco-Manipulation and Whole-Body-Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.17317), CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids, [website](https://canonmimic.github.io)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.16392), TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback
 - [arXiv 2026.12](https://arxiv.org/abs/2612.16207), Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation, [website](https://nangongyeee.github.io/Emelia/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.16075), OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.16041), BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
@@ -48,6 +49,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.12](https://arxiv.org/abs/2612.10181), MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects, [website](https://muscleman-robot.github.io)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.09664), SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control, [website](https://chongyang-99.github.io/SparseToBody/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.09601), Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot
+- [arXiv 2026.12](https://arxiv.org/abs/2612.09071), Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics
 - [arXiv 2026.12](https://arxiv.org/abs/2612.09024), PhysBridge: Learning Humanoid Skill Transitions to Target Motion States, [website](https://us03316-1.github.io/physbridge/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.08939), Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports
 - [arXiv 2026.12](https://arxiv.org/abs/2612.08611), Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense
@@ -576,6 +578,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.08](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/), VMP: Versatile Motion Priors for Robustly Tracking Motion on Physical Characters, [website](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/)
 - [2024.07](https://la.disneyresearch.com/publication/robot-motion-diffusion-model-motion-generation-for-robotic-characters/), Robot Motion Diffusion Model: Motion Generation for Robotic Characters
 ## Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.05026), HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions, [website](https://scholarchoi-yjchoi.github.io/HuGEM/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.01632), Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data
 - [arXiv 2026.11](https://arxiv.org/abs/2611.41658), RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation, [website](https://song-kun.github.io/RAPID/)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.32665), DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models
