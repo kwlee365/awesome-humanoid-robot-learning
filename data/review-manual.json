@@ -7333,6 +7333,51 @@
           "month": "2026-11"
         }
       ]
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-15 AM run: read abs page and abstract; adversarial patches against VLA/WAM policies, not humanoid.",
+      "arxiv_id": "2612.12375",
+      "detected_on": "2026-12-15"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-15 AM run: read abs page and abstract; topological VLN, no humanoid.",
+      "arxiv_id": "2612.18229",
+      "detected_on": "2026-12-15"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-15 AM run: read abs page and abstract; agentic VLN harness, not humanoid.",
+      "arxiv_id": "2612.08956",
+      "detected_on": "2026-12-15"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-15 AM run: read abs page and abstract; G1 as running pacer for human HR; no robot learning/control contribution.",
+      "arxiv_id": "2612.14487",
+      "detected_on": "2026-12-15"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-15 AM run: read abs page and abstract; DTW motion-similarity for child ASD imitation; assessment, not humanoid learning.",
+      "arxiv_id": "2612.08327",
+      "detected_on": "2026-12-15"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-15 AM run: OpenAlex HTTP 401 for 2026-12 and 2026-11; ledger left unmarked. Venue-only candidates from Crossref/OpenAlex not worked. No manual web-search supplement. 17 added, 5 rejected; ~940 candidates carried (backlog, not yield). Abstracts taken from the arXiv API record; abs pages read for title/date/comments. real_robot null where abstract did not say (2612.19352); no code repos verified so no stars.",
+      "detected_on": "2026-12-15",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
     }
   ]
 }

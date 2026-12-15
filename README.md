@@ -26,6 +26,17 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.22298), DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching
+- [arXiv 2026.12](https://arxiv.org/abs/2612.20633), SeeBFM: Behavior Foundation Model That Sees
+- [arXiv 2026.12](https://arxiv.org/abs/2612.19425), Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers
+- [arXiv 2026.12](https://arxiv.org/abs/2612.19352), MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces
+- [arXiv 2026.12](https://arxiv.org/abs/2612.19342), 3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion
+- [arXiv 2026.12](https://arxiv.org/abs/2612.18819), DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids, [website](https://leggedrobotics.github.io/dexanchor/)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.18778), Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting
+- [arXiv 2026.12](https://arxiv.org/abs/2612.18668), Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
+- [arXiv 2026.12](https://arxiv.org/abs/2612.18505), SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients
+- [arXiv 2026.12](https://arxiv.org/abs/2612.18396), Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration, [website](https://shengyin1224.github.io/sigma0-humanoid/)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.18220), Kin-π: Physics-Normalized Policies for Zero-Shot Humanoid Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.17317), CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids, [website](https://canonmimic.github.io)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.16392), TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback
 - [arXiv 2026.12](https://arxiv.org/abs/2612.16207), Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation, [website](https://nangongyeee.github.io/Emelia/)
@@ -699,6 +710,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [1999](https://www.cell.com/trends/cognitive-sciences/abstract/S1364-6613(99)01327-3), Is imitation learning the route to humanoid robots?
 
 ## Teleoperation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.21807), PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
+- [arXiv 2026.12](https://arxiv.org/abs/2612.08583), Who Moved the Robot? Humanoid Datasets Remember Their Operators, [website](https://unveil-humanoid-operators.github.io/)
 - [arXiv 2026.11](https://arxiv.org/abs/2612.00389), iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation, [website](https://camada-utfsm.github.io/icub-lerobot/)
 - [arXiv 2026.10](https://arxiv.org/abs/2610.37801), An Empirical Study of Wrist-Target Construction and Joint-Angle Limits in Humanoid Arm Retargeting
 - [arXiv 2026.10](https://arxiv.org/abs/2610.29903), HuMiT: Low-Latency Whole-Body Humanoid Teleoperation via Compact Reference Tracking, [website](https://xiaohu-art.github.io/Track/)
@@ -993,6 +1006,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 ## Safety-Critical Control
 - [Biomimetics 2026](https://doi.org/10.3390/biomimetics11090644), Passive-Active Cooperative Design Method for Fall Protection in Humanoid Robot
+- [arXiv 2026.12](https://arxiv.org/abs/2612.22962), SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning, [website](https://supersafe-humanoid.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.16264), Reflexshield: force-estimated action blending for compliant humanoid control
 - [arXiv 2026.11](https://arxiv.org/abs/2611.36684), Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability
 - [arXiv 2026.11](https://arxiv.org/abs/2611.32642), BARE: Body-Aware Reflexive Evasion for Humanoid Robots
@@ -1048,6 +1062,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2022.12](https://arxiv.org/abs/2212.00541), Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo
 
 ## Navigation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.21739), STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds, [website](https://tianyuzhang503.github.io/STREAM-Nav/)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.20769), Learning Contact-Guided Blind Navigation for Humanoid Robots
 - [arXiv 2026.12](https://arxiv.org/abs/2612.15247), LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze
 - [arXiv 2026.12](https://arxiv.org/abs/2612.12609), HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning
 - [arXiv 2026.12](https://arxiv.org/abs/2612.06297), RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos
@@ -1096,6 +1112,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - arXiv 2025.07, LOVON: Legged Open-Vocabulary Object Navigator, [website](https://daojiepeng.github.io/LOVON/)
 
 ## State Estimation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.18951), PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
 - 🌟 [arXiv 2026.11](https://arxiv.org/abs/2611.20710), SG-ODOM: Event-Driven Proprioceptive State Estimation with Stability-Gated Contact Updates for Legged Robots, [code](https://github.com/ori-drs/SG-ODOM)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.10137), A Unified Inertial Encoder for Human and Humanoid Motion
 - 🌟 [arXiv 2026.10](https://arxiv.org/abs/2610.25288), Vision as Proprioception: Estimating Humanoid Robot Pose from Video, [code](https://github.com/eth-siplab/HumanoidPose)
