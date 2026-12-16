@@ -762,9 +762,21 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-16 PM run: read abs page and abstract; generic world-action pretraining (JAM); humanoid is one of several embodiments, not humanoid-focused.",
+      "arxiv_id": "2612.00657",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-13 AM run: read abstract from discovery record; artificial personality for agents, HRI.",
       "arxiv_id": "2612.01743",
       "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-16 PM run: read abs page and abstract; embodiment-agnostic world model from human videos; humanoid only as one platform.",
+      "arxiv_id": "2612.03019",
+      "detected_on": "2026-12-16"
     },
     {
       "kind": "out-of-scope",
@@ -882,6 +894,12 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-16 PM run: read abs page and abstract; calibration/domain-randomization for manipulation; humanoid only one platform.",
+      "arxiv_id": "2612.12589",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-13 AM run: read abstract from discovery record; VLA inference kernels on AMD, no humanoid.",
       "arxiv_id": "2612.13120",
       "detected_on": "2026-12-13"
@@ -949,6 +967,12 @@
     {
       "kind": "out-of-scope",
       "reason": "2026-12-16 AM run: read abs page and abstract; ASLIP reduced-order model RL for planar biped stability; not humanoid robot learning.",
+      "arxiv_id": "2612.18815",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-16 PM run: read abs page and abstract; planar ASLIP template-model RL, simulation only, no humanoid learning.",
       "arxiv_id": "2612.18815",
       "detected_on": "2026-12-16"
     },
@@ -8637,6 +8661,21 @@
     {
       "kind": "discovery-channel-failure",
       "reason": "2026-12-16 AM run: OpenAlex HTTP 401 for 2026-12 and 2026-11; ledger left unmarked; Crossref/OpenAlex venue-only candidates not worked; Semantic Scholar twin lookup hit HTTP 429 (136 stay venue-only). No manual web-search supplement. 15 added, 5 rejected; ~970 candidates in queue (backlog, not yield). Abstracts from arXiv API; abs pages read. real_robot null where abstract was silent (2611.41507, 2611.41771); stars only for repos confirmed public (2612.23596, 2612.06920, 2611.41771).",
+      "detected_on": "2026-12-16",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-16 PM run: OpenAlex HTTP 401 for 2026-12 and 2026-11; ledger left unmarked; venue-only (Crossref/OpenAlex) candidates not worked; no manual web-search supplement. No paper verified as in scope, 4 rejected, none added. ~943 candidates remain queued (backlog, not yield); the relevance filter mostly matches papers that merely name a humanoid platform.",
       "detected_on": "2026-12-16",
       "items": [
         {
