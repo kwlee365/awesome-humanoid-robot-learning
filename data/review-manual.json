@@ -7378,6 +7378,51 @@
           "month": "2026-11"
         }
       ]
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-16 AM run: read abs page and abstract; ASLIP reduced-order model RL for planar biped stability; not humanoid robot learning.",
+      "arxiv_id": "2612.18815",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-16 AM run: read abs page and abstract; XR motion-language agent architecture; no robot.",
+      "arxiv_id": "2612.24210",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-16 AM run: read abs page and abstract; G1 used as running pacer for HR feedback; HRI wearable study, not humanoid learning.",
+      "arxiv_id": "2612.14487",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-16 AM run: read abs page and abstract; visual-inertial 3D reconstruction; no humanoid.",
+      "arxiv_id": "2612.19402",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-16 AM run: read abs page and abstract; behavioral foundation model adaptation; generic RL, not humanoid-specific.",
+      "arxiv_id": "2612.13513",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-16 AM run: OpenAlex HTTP 401 for 2026-12 and 2026-11; ledger left unmarked; Crossref/OpenAlex venue-only candidates not worked; Semantic Scholar twin lookup hit HTTP 429 (136 stay venue-only). No manual web-search supplement. 15 added, 5 rejected; ~970 candidates in queue (backlog, not yield). Abstracts from arXiv API; abs pages read. real_robot null where abstract was silent (2611.41507, 2611.41771); stars only for repos confirmed public (2612.23596, 2612.06920, 2611.41771).",
+      "detected_on": "2026-12-16",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
     }
   ]
 }
