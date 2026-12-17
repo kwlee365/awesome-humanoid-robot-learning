@@ -26,6 +26,10 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.26546), FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives, [code](https://github.com/ailab-pku/BadmintonLab-Motion)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.26246), HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction
+- [arXiv 2026.12](https://arxiv.org/abs/2612.26057), Extending Behavior Foundation Models for Interaction-Aware Humanoid Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.25410), EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
 - [arXiv 2026.12](https://arxiv.org/abs/2612.24638), Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.23821), XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing
 - [arXiv 2026.12](https://arxiv.org/abs/2612.23701), Σ_0: From Human Interaction and Motion to Humanoid Loco-Manipulation
