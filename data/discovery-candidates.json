@@ -14,10 +14,10 @@
     "raw": 4894,
     "relevant": 818,
     "merged": 1390,
-    "new": 960,
+    "new": 956,
     "similar_to_listed": 4,
-    "already_listed": 426,
-    "carried_over": 947
+    "already_listed": 430,
+    "carried_over": 964
   },
   "per_channel_raw": {
     "arxiv": 4040,
@@ -204,74 +204,6 @@
       "seen_on": "2026-12-17"
     },
     {
-      "title": "EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations",
-      "authors": [
-        "Bin Wang",
-        "Zenghao Tang",
-        "Pingrui Zhang",
-        "ZiRui Wang",
-        "Zhangrui Chen",
-        "Furui Xu",
-        "Liangjun Xing",
-        "Yufei Xue",
-        "Xinyi Chen",
-        "Kaixu Chen",
-        "Xiaoxu Xu",
-        "Jingbo Wang",
-        "Kailin Li",
-        "Weinan Zhang"
-      ],
-      "abstract": "We present EgoTrack, a two-stage framework for learning humanoid loco-manipulation from egocentric human demonstrations with limited teleoperation. A shared whole-body action space connects public videos, task demonstrations recorded without a robot, and teleoperated episodes. In public videos, we preserve the recorded viewpoint and replace the demonstrator's arms with robot arms that follow the retargeted motion. We use the resulting 308K rendered episodes to pretrain a 6B-parameter world action model that jointly predicts future video and motion. When a humanoid follows a demonstration, tracking errors can shift both its hands and its viewpoint. For task adaptation, we replay the retargeted motion through the deployment controller in simulation and correct wrist and pelvis commands with iterative learning control. We pair the corrected commands with simulated body states and images reconstructed from the head-camera poses of the same rollout. We adapt the model on these examples and a few teleoperated demonstrations. EgoInfra connects capture, alignment, training, and closed-loop deployment through a common episode format. We evaluate a Unitree G1 on three real-world tasks, giving partial credit for completing intermediate stages. With the same teleoperation budget, EgoTrack achieves a mean process success rate of 63.2%, compared with 32.9% for teleoperation alone. Our code and demo are coming soon.",
-      "abstract_source": "https://arxiv.org/abs/2612.25410",
-      "arxiv_id": "2612.25410",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.25410",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 112,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [
-          "whole body",
-          "pelvis"
-        ],
-        "method": [
-          "retargeted",
-          "human demonstrations",
-          "teleoperation",
-          "teleoperated"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.25410"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-17"
-    },
-    {
       "title": "Learning to walk up and down stairs with the Unitree G1 humanoid robot",
       "authors": [
         "Ηλια Δημητρης",
@@ -324,76 +256,6 @@
         "https://doi.org/10.26233/heallink.tuc.105948"
       ],
       "carried_over_since": "2026-10-10",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-17"
-    },
-    {
-      "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
-      "authors": [
-        "Tuan Anh Tran",
-        "Phan Trong Dai",
-        "Quoc Bao Pham",
-        "Viet-Thanh Nguyen",
-        "Mai Thanh Nhat Truong",
-        "Hieu Cao",
-        "Omair Shahzad Bhatti",
-        "Alexander Fabisch",
-        "Erwin Wu",
-        "Melya Boukheddimi",
-        "An Thai Le",
-        "Vien Anh Ngo",
-        "Duy Minh Ho Nguyen",
-        "Jan Peters",
-        "Daniel Sonntag"
-      ],
-      "abstract": "Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck. Generative human-object interaction (HOI) models synthesize diverse rearrangement motions in 3D scenes, and foundation trackers such as SONIC imitate unseen human motions on real humanoids. Together, they would turn any HOI generator into a zero-shot skill planner. Yet chaining them fails: generated motions contain penetrations and floating objects, and the tracker drifts in pace and position, so the robot closes its hands next to the box and bumps into furniture. Rather than retraining the generator for each robot, we keep it frozen and make the execution robust. Our method, HOI2ROI, builds on SONIC with two simple components. Online latent steering shifts SONIC's tokens along a calibrated basis to keep pace with the plan and avoid obstacles, without any training. Instead of engineering rewards, flaw-aware augmentation fine-tunes SONIC on references corrupted the way generators fail, so it recovers the intended interaction rather than copying the flaws; a gate uses this fine-tuned SONIC for interaction and the original one for walking. To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. Trained only on OMOMO pick-and-place, HOI2ROI raises the pickup success rate from 0% to 88.7% in single rooms and 87.1% in multi-room houses, generalizes to unseen generators and rooms, and reaches 88.3% on a real Unitree G1. To our knowledge, this is the first work to pose, solve, and benchmark the direct execution of off-the-shelf generated HOI, on a real humanoid in real indoor scenes.",
-      "abstract_source": "https://arxiv.org/abs/2612.26246",
-      "arxiv_id": "2612.26246",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.26246",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 111,
-        "core": [
-          "humanoid",
-          "humanoids",
-          "unitree g1"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [
-          "walking",
-          "whole body"
-        ],
-        "method": [
-          "motion capture",
-          "teleoperation"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": [
-          "pick and place"
-        ]
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.26246"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -511,6 +373,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.25656"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -733,66 +596,6 @@
       "seen_on": "2026-12-17"
     },
     {
-      "title": "Extending Behavior Foundation Models for Interaction-Aware Humanoid Control",
-      "authors": [
-        "Kangning Yin",
-        "Weishuai Zeng",
-        "Xiang Zhuo",
-        "Qiang Zhang",
-        "Yang Li",
-        "Kailin Li",
-        "Dahua Lin",
-        "Ming Zhou",
-        "Weinan Zhang"
-      ],
-      "abstract": "Humanoid control requires accurate responses to diverse commands, coordinated whole-body motion, and robust generalization across environments. Behavior Foundation Models (BFMs) have recently emerged as a promising paradigm for achieving these capabilities. By decoupling behavior learning from task specifications, BFMs enable large-scale pretraining of general humanoid controllers that respond reliably to diverse behavioral specifications. Despite their strong performance in locomotion, however, existing BFMs struggle to achieve comparable proficiency in interaction tasks. In this work, we present \\textbf{ExtendBFM}, a novel pretraining framework that extends BFMs to interaction-aware humanoid control. First, we identify limitations in the existing pretraining paradigm and introduce a unified objective that jointly learns how the humanoid should satisfy kinematic constraints through coordinated whole-body motions and how the surrounding environment should evolve in response to the humanoid's behavior. Second, we extend the current control interface with reference contact labels that convey when and where contact is expected without exposing the contacted entity, preserving a humanoid-centric formulation while providing sufficient expressiveness to capture diverse interaction patterns. Third, we conduct extensive experiments in simulation and the real world to validate the proposed unified paradigm and control interface design, and develop a deployment scheme that delineates the role of BFMs in sim-to-real transfer. Our method achieves superior performance across both locomotion and interaction tasks, establishing ExtendBFM as a promising step toward general-purpose humanoid whole-body control.",
-      "abstract_source": "https://arxiv.org/abs/2612.26057",
-      "arxiv_id": "2612.26057",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.26057",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 109,
-        "core": [
-          "humanoid"
-        ],
-        "task": [
-          "whole body control",
-          "whole body motion"
-        ],
-        "body": [
-          "locomotion",
-          "whole body"
-        ],
-        "method": [
-          "sim to real"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.26057"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-17"
-    },
-    {
       "title": "MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids",
       "authors": [
         "Tianyu Xiong",
@@ -844,6 +647,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.26521"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -3523,59 +3327,6 @@
       "seen_on": "2026-12-17"
     },
     {
-      "title": "FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives",
-      "authors": [
-        "Bozhou Chen",
-        "Xingyun Wang",
-        "Rui Yang",
-        "Xingyang Gong",
-        "Yixin Zhu",
-        "Wenxin Li"
-      ],
-      "abstract": "Humanoid badminton couples whole-body balance, precise racket--shuttle contact, and control of the outgoing shuttle. We present FreeStrike, a reinforcement learning system that trains whole-body policies to satisfy these objectives jointly. Its balance reward admits a range of striking postures, and its approach reward scores the closest racket--shuttle encounter within a descending flight window. The outgoing-shot reward is conditional on contact with the intended racket face and a valid body state at the time of reward. In earlier court-return simulations, a clear policy hit the shuttle without a fall or excessive-tilt termination on 99.84% of attempts, and separately trained clear, drop, and lift policies reached their target regions on 64.65-82.23% of attempts. Across 27 hardware sessions, 54 of 84 identified feeds (64.3%) met the outgoing speed and direction criteria, with a median outgoing speed of 12.48 m/s among the qualifying shots. (https://github.com/ailab-pku/BadmintonLab-Motion/tree/main)",
-      "abstract_source": "https://arxiv.org/abs/2612.26546",
-      "arxiv_id": "2612.26546",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.26546",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 105,
-        "core": [
-          "humanoid"
-        ],
-        "task": [
-          "whole body policies"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.26546"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-17"
-    },
-    {
       "title": "Frequency-Based Gait Synthesis for Humanoid Robots: Extension from 2D to 3D",
       "authors": [
         "Yusuf Baran Ateş",
@@ -5294,6 +5045,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.26712"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -9125,7 +8877,8 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
         "https://ieeexplore.ieee.org/document/11827229/"
@@ -10855,7 +10608,8 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
         "https://ieeexplore.ieee.org/document/11827178/"
@@ -12183,7 +11937,8 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
         "https://ieeexplore.ieee.org/document/11833881/"
@@ -15481,6 +15236,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.26114"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -17465,6 +17221,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.25700"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -18830,8 +18587,8 @@
         "Jaime del Cerro",
         "Antonio Barrientos"
       ],
-      "abstract": null,
-      "abstract_source": null,
+      "abstract": "Autonomous Search and Rescue (SAR) deployments demand reliable preliminary victim state recognition. However, robotic visual perception frequently degrades under real-world conditions due to severe background clutter, environmental occlusions, and limited dataset diversity. To overcome these limitations, this paper proposes a deep learning-based instance segmentation pipeline explicitly deployed on bipedal humanoid robots. Leveraging the high-angle, unoccluded vantage point of humanoid platforms, the system aims to mitigate ground-level spatial ambiguities to reliably classify victims' consciousness states and injury severity. The perception core utilizes a lightweight convolutional neural network (YOLOv8m-seg) trained on a novel, diversity-aware hybrid dataset. By systematically combining realworld emergency imagery with AI-generated augmentations, the dataset integrates synthetic augmentations to increase visual representational diversity, aiming to reduce the risk of domain bias and enhancing inference robustness against severe visual degradation (e.g., smoke and fire). Extensive evaluations demonstrate robust performance, achieving an overall Mean Average Precision (mAP@0.5) of 0.871. Notably, the system exhibits exceptional reliability in macroscopic state recognition, reaching an mAP@0.5 of 0.982 and 0.961 for conscious and unconscious victims respectively, demonstrating preliminary feasibility for realworld disaster response. Datasets and code are available in Zenodo and GitHub repositories and also the video list deployment.",
+      "abstract_source": "https://doi.org/10.1109/niles71013.2026.11817644",
       "arxiv_id": null,
       "doi": "10.1109/niles71013.2026.11817644",
       "paper_url": "https://ieeexplore.ieee.org/document/11817644/",
@@ -18863,7 +18620,8 @@
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11817644/"
+        "https://ieeexplore.ieee.org/document/11817644/",
+        "https://doi.org/10.1109/niles71013.2026.11817644"
       ],
       "carried_over_since": "2026-12-15",
       "dedupe": "new",
@@ -26715,6 +26473,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.26668"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -27812,6 +27571,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.26579"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -31527,6 +31287,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.26064"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -32856,6 +32617,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.25689"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -37895,6 +37657,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.26157"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -42842,6 +42605,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.25782"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -44233,6 +43997,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.25707"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"
@@ -47398,6 +47163,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.27036"
       ],
+      "carried_over_since": "2026-12-17",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-17"

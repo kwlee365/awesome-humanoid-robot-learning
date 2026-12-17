@@ -23,6 +23,12 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; infant motion retargeting to iCub/virtual agent for developmental simulation; borderline, rejected as scope; out of scope.",
+      "arxiv_id": "2604.27583",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
       "detected_on": "2026-11-06",
       "arxiv_id": "2606.08133",
       "reason": "contact dynamics from human motion; no robot. Read abstract; rejected.",
@@ -773,6 +779,12 @@
       "detected_on": "2026-12-17"
     },
     {
+      "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; dialogue system for humanoids; HRI; out of scope.",
+      "arxiv_id": "2611.39407",
+      "detected_on": "2026-12-17"
+    },
+    {
       "kind": "candidate-held-for-review",
       "reason": "2026-12-10 AM run: RoboNoid (2611.41507) technical report; real-robot status and primary section not determinable from abstract, held.",
       "arxiv_id": "2611.41507",
@@ -858,6 +870,12 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; HRI for autism therapy; motion similarity assessment; out of scope.",
+      "arxiv_id": "2612.08327",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-09 AM run: read abs page. Data-privacy analysis of retargeted humanoid datasets (operator re-identification); no robot learning/control method.",
       "arxiv_id": "2612.08583",
       "detected_on": "2026-12-09"
@@ -888,6 +906,12 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; agentic VLN harness; not humanoid learning; out of scope.",
+      "arxiv_id": "2612.08956",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-10 AM run: read abs page/abstract. VLA for power-distribution operations; manipulation-specific, humanoid link unclear from abstract.",
       "arxiv_id": "2612.09076",
       "detected_on": "2026-12-10"
@@ -895,6 +919,12 @@
     {
       "kind": "out-of-scope",
       "reason": "2026-12-17 AM run: read abs page and abstract; VLA for power-distribution manipulation; not humanoid learning.",
+      "arxiv_id": "2612.09076",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; VLA for power distribution; not humanoid; out of scope.",
       "arxiv_id": "2612.09076",
       "detected_on": "2026-12-17"
     },
@@ -913,6 +943,12 @@
     {
       "kind": "out-of-scope",
       "reason": "2026-12-17 AM run: read abs page and abstract; spiking world action model; generic manipulation.",
+      "arxiv_id": "2612.09558",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; generic spiking WAM; no humanoid focus; out of scope.",
       "arxiv_id": "2612.09558",
       "detected_on": "2026-12-17"
     },
@@ -954,6 +990,12 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; adversarial patches against VLA/WAM policies; no humanoid focus; out of scope.",
+      "arxiv_id": "2612.12375",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 PM run: read abs page and abstract; calibration/domain-randomization for manipulation; humanoid only one platform.",
       "arxiv_id": "2612.12589",
       "detected_on": "2026-12-16"
@@ -984,9 +1026,21 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; generic behavioral foundation model RL; no humanoid focus; out of scope.",
+      "arxiv_id": "2612.13513",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-13 AM run: read abstract from discovery record; social touch HRI/EEG study.",
       "arxiv_id": "2612.14267",
       "detected_on": "2026-12-13"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; differentiable simulation engine; generic, not humanoid-specific; out of scope.",
+      "arxiv_id": "2612.14423",
+      "detected_on": "2026-12-17"
     },
     {
       "kind": "out-of-scope",
@@ -1020,6 +1074,12 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; HRI exercise pacer; not robot learning; out of scope.",
+      "arxiv_id": "2612.14487",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-12 AM run: read abs page/abstract. STARFlow Policy is a generic generative action policy; humanoid appears only as one simulated demo.",
       "arxiv_id": "2612.16334",
       "detected_on": "2026-12-12"
@@ -1044,6 +1104,12 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; vision-language navigation without humanoid focus; out of scope.",
+      "arxiv_id": "2612.18229",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 AM run: read abs page and abstract; ASLIP reduced-order model RL for planar biped stability; not humanoid robot learning.",
       "arxiv_id": "2612.18815",
       "detected_on": "2026-12-16"
@@ -1062,6 +1128,12 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; reduced-order ASLIP model RL, simulation only; not a humanoid robot learning paper; out of scope.",
+      "arxiv_id": "2612.18815",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 AM run: read abs page and abstract; visual-inertial 3D reconstruction; no humanoid.",
       "arxiv_id": "2612.19402",
       "detected_on": "2026-12-16"
@@ -1069,6 +1141,12 @@
     {
       "kind": "out-of-scope",
       "reason": "2026-12-17 AM run: read abs page and abstract; visual-inertial 3D reconstruction; not humanoid.",
+      "arxiv_id": "2612.19402",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; visual-inertial reconstruction; perception only; out of scope.",
       "arxiv_id": "2612.19402",
       "detected_on": "2026-12-17"
     },
@@ -1086,6 +1164,12 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; event-camera segmentation; perception only; out of scope.",
+      "arxiv_id": "2612.23708",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 AM run: read abs page and abstract; XR motion-language agent architecture; no robot.",
       "arxiv_id": "2612.24210",
       "detected_on": "2026-12-16"
@@ -1098,7 +1182,19 @@
     },
     {
       "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; XR motion agents, human-motion/graphics; no robot; out of scope.",
+      "arxiv_id": "2612.24210",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-17 AM run: read abs page and abstract; human egocentric motion reconstruction; no robot (pure human-motion).",
+      "arxiv_id": "2612.25656",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; egocentric human full-body motion reconstruction with no robot; pure human-motion paper; out of scope.",
       "arxiv_id": "2612.25656",
       "detected_on": "2026-12-17"
     },
@@ -1111,6 +1207,12 @@
     {
       "kind": "out-of-scope",
       "reason": "2026-12-17 AM run: read abs page and abstract; 2D animation authoring engine; out of scope.",
+      "arxiv_id": "2612.26712",
+      "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-17 PM run: read abstract; 2D animation tooling; out of scope; out of scope.",
       "arxiv_id": "2612.26712",
       "detected_on": "2026-12-17"
     },
@@ -8817,6 +8919,21 @@
     {
       "kind": "discovery-channel-failure",
       "reason": "2026-12-17 AM run: OpenAlex HTTP 401 for 2026-12 and 2026-11; ledger left unmarked; venue-only (Crossref/OpenAlex) candidates not worked; no manual web-search supplement. 4 added, 21 read and rejected/held. ~940 candidates remain queued (backlog, not yield).",
+      "detected_on": "2026-12-17",
+      "items": [
+        {
+          "channel": "openalex",
+          "month": "2026-12"
+        },
+        {
+          "channel": "openalex",
+          "month": "2026-11"
+        }
+      ]
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-17 PM run: OpenAlex HTTP 401 for 2026-12 and 2026-11; ledger left unmarked; venue-only (Crossref/OpenAlex-only) candidates not worked; no manual web-search supplement. 1 added (MooM), 17 read and rejected; 2611.37971 remains held (date mismatch). ~950 candidates remain queued (backlog, not yield).",
       "detected_on": "2026-12-17",
       "items": [
         {
