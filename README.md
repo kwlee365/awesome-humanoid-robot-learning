@@ -26,6 +26,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.28589), ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement, [website](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.26546), FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives, [code](https://github.com/ailab-pku/BadmintonLab-Motion)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.26521), MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
 - [arXiv 2026.12](https://arxiv.org/abs/2612.26246), HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction
@@ -1300,6 +1301,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 ## Physics-Based Character Animation
 - [SIGGRAPH 2010](https://dl.acm.org/doi/abs/10.1145/1833349.1778770?casa_token=j3esx-hx0GAAAAAA:OvRU6YYrNo2ZP9IyXGVDryWJqHmvU-oVhnzog8RFKKySQJjganzaAmHff6CQ4a0qzfJZu-J6Buf4Ug), Spatial relationship preserving character motion adaptation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.28923), MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers
 - [arXiv 2026.12](https://arxiv.org/abs/2612.17239), UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction
 - [arXiv 2026.12](https://arxiv.org/abs/2612.14158), RallyTT:A Motion-Capture Dataset with Benchmarks for Multi-Skill Control and Interaction Modeling in Humanoid Table Tennis
 - [arXiv 2026.11](https://arxiv.org/abs/2611.41517), Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation

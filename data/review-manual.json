@@ -7720,6 +7720,39 @@
      "month": "2026-11"
     }
    ]
+  },
+  {
+   "kind": "out-of-scope",
+   "reason": "2026-12-18 AM run: read abstract; pure human egocentric motion reconstruction; robot only as annotation use case; out of scope.",
+   "arxiv_id": "2612.25656",
+   "detected_on": "2026-12-18"
+  },
+  {
+   "kind": "out-of-scope",
+   "reason": "2026-12-18 AM run: read abstract; adversarial patches against VLA policies; not humanoid-specific; out of scope.",
+   "arxiv_id": "2612.12375",
+   "detected_on": "2026-12-18"
+  },
+  {
+   "kind": "out-of-scope",
+   "reason": "2026-12-18 AM run: read abstract; generic topological VLN; not humanoid; out of scope.",
+   "arxiv_id": "2612.18229",
+   "detected_on": "2026-12-18"
+  },
+  {
+   "kind": "discovery-channel-failure",
+   "reason": "2026-12-18 AM run: OpenAlex HTTP 401 for 2026-12 and 2026-11; ledger left unmarked; venue-only candidates not worked; no manual web-search supplement. 2 added, 3 read and rejected; only 5 of the top candidates read, below the 15 target. ~960 candidates remain queued (backlog).",
+   "detected_on": "2026-12-18",
+   "items": [
+    {
+     "channel": "openalex",
+     "month": "2026-12"
+    },
+    {
+     "channel": "openalex",
+     "month": "2026-11"
+    }
+   ]
   }
  ]
 }
