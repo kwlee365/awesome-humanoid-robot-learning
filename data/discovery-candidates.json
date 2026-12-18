@@ -14,10 +14,10 @@
     "raw": 5030,
     "relevant": 832,
     "merged": 1404,
-    "new": 969,
+    "new": 967,
     "similar_to_listed": 4,
-    "already_listed": 431,
-    "carried_over": 960
+    "already_listed": 433,
+    "carried_over": 973
   },
   "per_channel_raw": {
     "arxiv": 4155,
@@ -36,69 +36,6 @@
     }
   ],
   "candidates": [
-    {
-      "title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
-      "authors": [
-        "Jooyoung Bae",
-        "Kyung-Rok Rho",
-        "Chaeyoung Lee",
-        "Seong-Woo Kim"
-      ],
-      "abstract": "Human motion capture datasets, long used in computer graphics and animation, are now essential resources for humanoid robot learning. By retargeting human motions to robots and training them to track these motions, humanoid robots can perform diverse, natural human-like movements, including locomotion, sports, and object interaction. Motion capture datasets have recently also been released to support humanoid robot learning. However, existing human motion datasets primarily focus on whole-body motion and cover only a limited range of motion categories. We present MOTIF, a language-annotated motion capture dataset with integrated finger motion. MOTIF contains 7,620 motion clips (65.7 hours), including finger data. To support both computer animation and humanoid robot learning, we release the motions in BVH, SMPL-X, and Unitree G1 formats. We describe challenges in converting between these formats and present two solutions: rotation repair for BVH-to-SMPL-X conversion and T-pose continuation for robot retargeting. Each motion is annotated with three language captions designed for different use cases. MOTIF achieves motion quality comparable to state-of-the-art baselines for both whole-body and finger motion. Rotation repair reduces incorrect joint jumps from 7.65 to 2.71 per 100,000 steps, while T-pose continuation reduces mean wrist orientation error from 8.6 degrees to 1.7 degrees compared with the baseline. Finally, we demonstrate the dataset's utility for computer animation and humanoid motion tracking. A motion tracker trained only on MOTIF completes 98.2 percent of rollouts on unseen BONES-SEED clips.",
-      "abstract_source": "https://arxiv.org/abs/2612.28923",
-      "arxiv_id": "2612.28923",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.28923",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "9 pages, 6 figures. Dataset: https://motifdataset.github.io/",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 120,
-        "core": [
-          "humanoid",
-          "humanoid robot",
-          "humanoid robots",
-          "unitree g1"
-        ],
-        "task": [
-          "retargeting human",
-          "whole body motion"
-        ],
-        "body": [
-          "locomotion",
-          "whole body"
-        ],
-        "method": [
-          "retargeting",
-          "motion tracking",
-          "motion capture",
-          "smpl",
-          "smpl x",
-          "human motion"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.28923"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-18"
-    },
     {
       "title": "Bipedal Navigation and Locomotion Control Algorithms for Humanoid Robots",
       "authors": [
@@ -376,68 +313,6 @@
         "https://doi.org/10.1016/j.robot.2026.105746"
       ],
       "carried_over_since": "2026-09-18",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-18"
-    },
-    {
-      "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
-      "authors": [
-        "Xiefeng Wu",
-        "Shu Zhang",
-        "Gengyou Liu",
-        "Yilan Lv",
-        "Qixiang Han",
-        "Zhiyang Han",
-        "Xinchen Ma",
-        "Yisong Ding",
-        "Zhenhao Ma",
-        "Mingyu Hu"
-      ],
-      "abstract": "Humanoid soccer skills are usually learned on top of a motion prior built from human motion capture, or one skill per run and then combined, and widening them to the full range of initial conditions stays manual and costly -- published systems report 158-192 GPU hours for one such skill -- because each redesign needs a mechanism built for the knowledge it reuses. We propose a human-in-the-loop recursive improvement loop built on parallel offline-to-online Q-learning that needs no motion-capture dataset and can converge in a few GPU hours. Each version starts from fresh weights and an offline dataset of rollouts from a locomotion policy, scripted experts and all earlier versions, so every prior enters as data. An LLM coding agent designs each version from the previous score, feedback on its rollouts, and an experience library of what earlier versions taught; on the three K1 chains a human gave feedback on some of the versions. On the Booster K1 the chains reach their full range without a motion dataset, in 5.1, 16.2 and 10.1 GPU hours along their main paths: kicking a ball at +-80 degrees and 0.5-1.5m succeeds in 98.1% of episodes, omnidirectional dribbling in 98.0% (77.3% with a direction change), and stopping a rolling ball in 84.8%. Trained online without the inherited data, the same final designs fail to kick or stop the ball. Given the same prior on a Unitree G1 kick, the solver reaches 90% success with 44-57% fewer GPU hours than PPO. Without any human feedback, agents that read the library need fewer GPU hours on a new robot and on a new skill. On the real K1, our kick takes less than half the time of the manufacturer's default kick; in simulation the two succeed equally often. Project page: https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/",
-      "abstract_source": "https://arxiv.org/abs/2612.28589",
-      "arxiv_id": "2612.28589",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.28589",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.AI",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 111,
-        "core": [
-          "humanoid",
-          "unitree g1",
-          "booster k1"
-        ],
-        "task": [],
-        "body": [
-          "locomotion",
-          "kicking"
-        ],
-        "method": [
-          "motion prior",
-          "motion capture",
-          "human motion"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.28589"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -1977,6 +1852,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.29055"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -3917,6 +3793,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.29267"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -9693,6 +9570,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11826965/"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -16076,6 +15954,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.28726"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -20884,6 +20763,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.28180"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -30276,6 +30156,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.28140"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -30386,6 +30267,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.28751"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -35144,6 +35026,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.28251"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -36409,6 +36292,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.28978"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -38414,6 +38298,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.29337"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -42329,6 +42214,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.27750"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"
@@ -46781,6 +46667,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.28861"
       ],
+      "carried_over_since": "2026-12-18",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-18"

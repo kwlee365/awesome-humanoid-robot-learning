@@ -1235,6 +1235,12 @@
       "detected_on": "2026-12-17"
     },
     {
+      "kind": "out-of-scope",
+      "reason": "2026-12-18 PM run: read arXiv abstract; generic MARL world models; not humanoid.",
+      "arxiv_id": "2612.29267",
+      "detected_on": "2026-12-18"
+    },
+    {
       "kind": "discovery-channel-failure",
       "detected_on": "2026-11-06",
       "arxiv_id": null,
@@ -9738,6 +9744,11 @@
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.00718), Toward Humanoid Robots in Construction: A Teleoperation Feasibility Study"
         }
       ],
+      "detected_on": "2026-12-18"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-18 PM run: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete. Only ~12 of 381 arXiv candidates were read this run; non-arXiv venue-only candidates (mostly low-quality) unreviewed.",
       "detected_on": "2026-12-18"
     },
     {
