@@ -1030,6 +1030,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [Biomimetics 2026](https://doi.org/10.3390/biomimetics11090644), Passive-Active Cooperative Design Method for Fall Protection in Humanoid Robot
 - [arXiv 2026.12](https://arxiv.org/abs/2612.22962), SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning, [website](https://supersafe-humanoid.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.16264), Reflexshield: force-estimated action blending for compliant humanoid control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.06981), Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety
 - [arXiv 2026.11](https://arxiv.org/abs/2611.36684), Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability
 - [arXiv 2026.11](https://arxiv.org/abs/2611.32642), BARE: Body-Aware Reflexive Evasion for Humanoid Robots
 - [arXiv 2026.11](https://arxiv.org/abs/2611.27845), Humanoid robots for safety-critical electrical switching: A perception-informed runtime constraint filter
@@ -1257,6 +1258,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [TRO 2017](https://ieeexplore.ieee.org/document/7827048), Proprioceptive actuator design in the MIT Cheetah: Impact mitigation and high‑bandwidth physical interaction for dynamic legged robots
 
 ## Simulation Benchmark
+- [arXiv 2026.12](https://arxiv.org/abs/2612.14423), NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics
 - [arXiv 2026.12](https://arxiv.org/abs/2612.11989), HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks
 - [arXiv 2026.12](https://arxiv.org/abs/2612.11498), Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World, [website](https://humanoidworld.github.io/)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.41337), HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation, [website](https://symbiosis-robotics.github.io/HUMANO/)

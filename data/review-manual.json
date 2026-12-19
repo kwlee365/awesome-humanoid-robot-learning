@@ -7775,6 +7775,83 @@
       "kind": "discovery-channel-failure",
       "reason": "2026-12-19 AM run: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete. Only 2 of ~970 queued candidates read this run (target of 15 not met); non-arXiv venue-only candidates unreviewed.",
       "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; adversarial patches against VLA policies; humanoid only incidental.",
+      "arxiv_id": "2612.12375",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; vision-language navigation, not humanoid-specific.",
+      "arxiv_id": "2612.18229",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; XR motion agents, no humanoid robot.",
+      "arxiv_id": "2612.24210",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; HR-adaptive pacing HRI with a G1 as pacer; no learning/control contribution.",
+      "arxiv_id": "2612.14487",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; agentic VLN/VLA harness, not humanoid.",
+      "arxiv_id": "2612.08956",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; child-robot imitation assessment for autism; HRI.",
+      "arxiv_id": "2612.08327",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; spiking world action model, generic.",
+      "arxiv_id": "2612.09558",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; generic behavioral foundation models.",
+      "arxiv_id": "2612.13513",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; HRI/long-horizon agent framework, not humanoid learning.",
+      "arxiv_id": "2612.22771",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; generic world-action pretraining across embodiments.",
+      "arxiv_id": "2612.00657",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; real-to-sim digital-twin framework, humanoid incidental.",
+      "arxiv_id": "2612.26114",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 PM run: read arXiv abstract; RL on ASLIP reduced-order models only; no humanoid.",
+      "arxiv_id": "2612.18815",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-19 PM run: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete; Semantic Scholar 429 left 133 candidates venue-only. 14 arXiv candidates read (2 added, 12 rejected); target of 15 narrowly missed; non-arXiv venue-only candidates unreviewed.",
+      "detected_on": "2026-12-19"
     }
   ]
 }
