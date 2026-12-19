@@ -1164,6 +1164,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 ## Sim-to-Real
 - [Preprints.org 2026](https://doi.org/10.20944/preprints202609.0605.v1), A Validated Modelling and Simulation Framework for a 12-DoF Biped Robot with Deep Reinforcement Learning Locomotion
+- [arXiv 2026.12](https://arxiv.org/abs/2612.25700), World-Model-Based System Identification and Adaptive Humanoid Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.12146), Scalable Simulation of Humanoid Walking on Sand with Learned Contact
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.03747), What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid, [code](https://github.com/menloresearch/cyclotron)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.03166), State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots

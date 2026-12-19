@@ -7764,6 +7764,17 @@
       "kind": "discovery-channel-failure",
       "reason": "2026-12-18 PM run: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete. Only ~12 of 381 arXiv candidates were read this run; non-arXiv venue-only candidates (mostly low-quality) unreviewed.",
       "detected_on": "2026-12-18"
+    },
+    {
+      "kind": "out-of-scope",
+      "reason": "2026-12-19 AM run: read arXiv abs page; Comet is egocentric human motion reconstruction, no robot experiments.",
+      "arxiv_id": "2612.25656",
+      "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-19 AM run: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete. Only 2 of ~970 queued candidates read this run (target of 15 not met); non-arXiv venue-only candidates unreviewed.",
+      "detected_on": "2026-12-19"
     }
   ]
 }
