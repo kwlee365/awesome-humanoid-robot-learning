@@ -7947,6 +7947,11 @@
       "kind": "discovery-channel-failure",
       "reason": "2026-12-20 AM run: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete; non-arXiv venue-only candidates unreviewed. 17 arXiv candidates read (3 added, 14 rejected).",
       "detected_on": "2026-12-20"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-20 PM run: OpenAlex HTTP 429 for 2026-11 and 2026-12; coverage incomplete; venue-only candidates unreviewed. No candidate added: the abs-page fetch returned a date inconsistent with the arXiv id (2611.37971 shown as submitted 2026-09-22) and cannot return the abstract verbatim, so nothing could be verified to the standard required. Queue (967) carried forward unread.",
+      "detected_on": "2026-12-20"
     }
   ]
 }
