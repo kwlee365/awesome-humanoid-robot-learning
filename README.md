@@ -27,11 +27,13 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 ## Loco-Manipulation and Whole-Body-Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.31359), Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+- [arXiv 2026.12](https://arxiv.org/abs/2612.30814), Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Wheeled Equipment
 - [arXiv 2026.12](https://arxiv.org/abs/2612.30626), PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose
 - [arXiv 2026.12](https://arxiv.org/abs/2612.30428), Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing, [website](https://macstepien.github.io/PAO/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.30257), STANCE: Contact-Routed World Models for Differentiable Humanoid Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.29980), InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.29589), ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.29497), Targeted Reinforcement Learning via Agentic Programmatic Exploration
 - [arXiv 2026.12](https://arxiv.org/abs/2612.29055), URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
 - [arXiv 2026.12](https://arxiv.org/abs/2612.28589), ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement, [website](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.26546), FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives, [code](https://github.com/ailab-pku/BadmintonLab-Motion)

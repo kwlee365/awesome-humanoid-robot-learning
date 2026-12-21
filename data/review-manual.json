@@ -7969,6 +7969,131 @@
       "arxiv_id": "2611.37971",
       "reason": "Id month 2611 but API published date 2026-09-22; date inconsistent, held again.",
       "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29852",
+      "reason": "2026-12-21 PM run: read arXiv abstract; literature review of humanoid care-robot risk; no learning method.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24999",
+      "reason": "2026-12-21 PM run: read arXiv abstract; dexterous-hand manipulation survey, not humanoid-specific.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.28726",
+      "reason": "2026-12-21 PM run: read arXiv abstract; social navigation benchmark; humanoid only a deployment platform.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.13376",
+      "reason": "2026-12-21 PM run: read arXiv abstract; RoboCup world-model, preliminary prediction experiments; no policy learning.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.15111",
+      "reason": "2026-12-21 PM run: read arXiv abstract; heavy-machinery simulation framework; humanoid only a side demo.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.00757",
+      "reason": "2026-12-21 PM run: read arXiv abstract; generic trajectory optimizer; humanoid one of three test platforms.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24717",
+      "reason": "2026-12-21 PM run: read arXiv abstract; LLM/VLM evaluation on grocery packing, no humanoid learning method.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.28180",
+      "reason": "2026-12-21 PM run: read arXiv abstract; XR motion-agent architecture proposal, no experiments.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14808",
+      "reason": "2026-12-21 PM run: read arXiv abstract; XR tasking language; simulated G1 only as one of several robots.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.41370",
+      "reason": "2026-12-21 PM run: read arXiv abstract; generic multi-modal trajectory optimisation; humanoid standup only a benchmark.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.30529",
+      "reason": "2026-12-21 PM run: read arXiv abstract; explanation-evaluation study using paddle-ball policies.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.09378",
+      "reason": "2026-12-21 PM run: read arXiv abstract; VLA spatial-understanding benchmark, arm-focused.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.00997",
+      "reason": "2026-12-21 PM run: read arXiv abstract; generic spiking VLA; humanoid only one evaluation.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.21440",
+      "reason": "2026-12-21 PM run: read arXiv abstract; agentic world-model editing; G1 only an evaluation platform.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.30343",
+      "reason": "2026-12-21 PM run: read arXiv abstract; generic offline RL Q-chunking; no humanoid focus.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14455",
+      "reason": "2026-12-21 PM run: read arXiv abstract; cross-embodiment physical self-knowledge for VLMs; not humanoid.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14365",
+      "reason": "2026-12-21 PM run: read arXiv abstract; generic policy refinement; humanoid one of several tests.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.20951",
+      "reason": "2026-12-21 PM run: read arXiv abstract; VLM code-policy synthesis for dexterous hand; humanoid control secondary.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "borderline-scope",
+      "arxiv_id": "2612.24612",
+      "reason": "2026-12-21 PM run: CHIMERA, humanoid furniture assembly via VLA + model-based control; abstract does not state real-robot trials explicitly, not added until the paper body is read.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "borderline-scope",
+      "arxiv_id": "2612.14294",
+      "reason": "2026-12-21 PM run: wearable-free human Real2Sim2Real data pipeline with humanoid demo; mostly data-capture/reconstruction contribution, held for a human decision on scope.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-21 PM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; those months are not marked swept for that channel. arXiv and Crossref were complete, so venue-only papers indexed only by OpenAlex may be missed.",
+      "detected_on": "2026-12-21"
     }
   ]
 }

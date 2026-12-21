@@ -11,17 +11,17 @@
     "openalex"
   ],
   "counts": {
-    "raw": 5185,
-    "relevant": 866,
-    "merged": 1434,
-    "new": 982,
+    "raw": 5193,
+    "relevant": 867,
+    "merged": 1435,
+    "new": 976,
     "similar_to_listed": 4,
-    "already_listed": 448,
-    "carried_over": 971
+    "already_listed": 455,
+    "carried_over": 986
   },
   "per_channel_raw": {
     "arxiv": 4258,
-    "crossref": 927
+    "crossref": 935
   },
   "failures": [
     {
@@ -435,75 +435,6 @@
       "seen_on": "2026-12-21"
     },
     {
-      "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
-      "authors": [
-        "Yufei Zhu",
-        "Runyi Yu",
-        "Yinhuai Wang",
-        "Xingyu Chen",
-        "Tao Huang",
-        "Mengyang Li",
-        "Yushi Du",
-        "Qifeng Chen",
-        "Ping Tan",
-        "Ruoli Dai",
-        "Yuexin Ma",
-        "Lei Han"
-      ],
-      "abstract": "General-purpose humanoid loco-manipulation in human environments demands large-scale, diverse whole-body interaction data with dexterous hand-object contact. Teleoperation demands skilled operators, while motion capture or video retargeted to a robot imposes human contacts on a different body, leaving hands inside objects and feet sliding. We present InterHarness, a simulation harness where a coding agent synthesizes embodiment-native data without task demonstrations by writing programs over a growing skill library. Each skill pairs code-planned kinematic references with physics-validated grasps on the robot's own hand, a sparse whole-body tracker, and executable checks. A vision-language critic reviews rendered rollouts, and the agent turns each critique into a new check, so passing programs scale unattended. Our key insight is that composition lowers the cost of diversity: as the library grows, new complex tasks reuse existing skills and accumulated checks, requiring less new code and critique. In one week, the coding agent wrote more than 60 task programs for the G1 and H2 humanoids and SMPL-X, from pick-and-place to mopping three rooms in one 190 s rollout, and produced over 70 h of checked data on the G1 alone. Evaluated on the G1 and H2 against UMR-retargeted GRAB and OMOMO, InterHarness reduces hand-object penetration from 30-47% to under 1% of frames and object floating from 10-35% to at most 1% of transport frames, while achieving higher motion diversity. We hope InterHarness lowers the barrier to synthesizing functional dexterous loco-manipulation data, turning a specialized, labor-intensive process into a routine task anyone can accomplish effortlessly.",
-      "abstract_source": "https://arxiv.org/abs/2612.29980",
-      "arxiv_id": "2612.29980",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.29980",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 110,
-        "core": [
-          "humanoid",
-          "humanoids"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "retargeted",
-          "motion capture",
-          "smpl",
-          "smpl x",
-          "teleoperation"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": [
-          "dexterous hand",
-          "pick and place"
-        ]
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.29980"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-21"
-    },
-    {
       "title": "Kinematic Optimization, Trajectory Retargeting, and Validation Pipelines for Humanoid Robot Motion Generation",
       "authors": [
         "J Newman"
@@ -614,6 +545,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.29497"
       ],
+      "carried_over_since": "2026-12-21",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -724,68 +656,6 @@
         "https://doi.org/10.1109/ascc70886.2026.11702297"
       ],
       "carried_over_since": "2026-10-05",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-21"
-    },
-    {
-      "title": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
-      "authors": [
-        "Fangcheng Jin",
-        "Yuqi Wang",
-        "Xiaoze Yuan",
-        "Guodong Yang",
-        "Zhengtao Zhang",
-        "En Li",
-        "Xinran Yu",
-        "Hongzheng Sun",
-        "Xiaolong Hui",
-        "Tianbo Yang",
-        "Boqian Liu"
-      ],
-      "abstract": "World-model humanoid trackers can now train on a single GPU, yet their dynamics models rely on privileged simulator states and cannot be used onboard to diagnose latency, hardware wear, or unmodeled payloads. We present ShadowMimic, which pairs a proprioceptive whole-body motion tracker with a single frozen proprioceptive dynamics predictor reused across two timescales: online delay compensation and blind actuator identification from short onboard logs without motion capture, torque sensors, or simulator rollouts. Using the identified actuator profile for offline policy adaptation, we study which dynamics errors matter for closed-loop control. On two contrasting simulated plants, structured physical surrogates yield higher closed-loop completion than learned residual MLPs despite higher one-step prediction error. Across six out-of-family plants, adaptation recovers most of the oracle completion gap under actuator and inertial mismatch (with limited stance-slip recovery), but shows no detectable recovery under low ground friction. Conditioning the training-time world model alone on one cohort bit recovers most of the benefit of joint world-model and critic conditioning without adding actor inputs. On a physical Unitree G1 carrying an unmodeled chest payload, blind identification from unrelated dance logs enables one adapted policy to complete loaded kicks without safety stops while retaining unloaded execution, and lowers joint tracking error across alternating paired trials under severe leg-gain degradation.",
-      "abstract_source": "https://arxiv.org/abs/2612.29589",
-      "arxiv_id": "2612.29589",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.29589",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 109,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [
-          "whole body motion"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "motion tracking",
-          "motion capture"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.29589"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -1409,58 +1279,6 @@
         "https://doi.org/10.1109/icia69307.2026.11780134"
       ],
       "carried_over_since": "2026-11-22",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-21"
-    },
-    {
-      "title": "PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose",
-      "authors": [
-        "Keyu Ji"
-      ],
-      "abstract": "A humanoid commanded into a perfectly balanced single-leg pose can still fall: the compliant whole-body controller that tracks the command never reaches it, but sags under gravity and carries the executed center of mass (CoM) off the stance foot. We argue that the command that keeps the executed robot balanced is neither the kinematic pose targeted by retargeters nor the executed state imitated by distillation-based methods, but a pre-compensated command that deliberately biases the reference against controller sag. We learn this command as a lightweight residual (PhyRes, +104k parameters) on top of a frozen causal kinematic retargeter, leaving the downstream controller untouched. A balance head is trained by short-horizon backpropagation through a frozen world model of the controller, whose zero-order bias is periodically re-anchored to physics rollouts; self-collisions are then resolved in a second stage with balance weights frozen. Across six simulation suites, PhyRes cuts walking slip by up to 59.5% and severe self-collisions by over 50x while preserving human motion fidelity and streaming at > 100 Hz on a CPU, matches or improves upon offline trajectory optimization, and transfers zero-shot to three unseen reinforcement-learning controllers, two public motion datasets, and a physical humanoid, where it completes 7/7 single-leg balance trials (4/4 untethered) on a motion that makes the kinematic baseline fall.",
-      "abstract_source": "https://arxiv.org/abs/2612.30626",
-      "arxiv_id": "2612.30626",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.30626",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "8 pages, 4 figures, 5 tables. Project page and videos: https://jkyovo.github.io/PhyRes",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 108,
-        "core": [
-          "humanoid"
-        ],
-        "task": [
-          "whole body controller"
-        ],
-        "body": [
-          "walking",
-          "whole body"
-        ],
-        "method": [
-          "retargeting",
-          "human motion"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.30626"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -2386,6 +2204,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.29852"
       ],
+      "carried_over_since": "2026-12-21",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -2646,61 +2465,6 @@
         "https://doi.org/10.5281/zenodo.23188084"
       ],
       "carried_over_since": "2026-10-07",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-21"
-    },
-    {
-      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
-      "authors": [
-        "Yifan Lin",
-        "Bowen Li",
-        "Ziyong Ma",
-        "Patrick Yin",
-        "Wenshan Wang",
-        "Sebastian Scherer"
-      ],
-      "abstract": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis uses a coding agent to generate and validate forceful resets across the task's operating envelope. Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior. Across diverse humanoid loco-manipulation tasks, we train policies with a shared reward. We evaluate ResetBot against baselines and study its learning dynamics. We further assessed sim-to-real transfer of the learned policy on a physical humanoid.",
-      "abstract_source": "https://arxiv.org/abs/2612.31359",
-      "arxiv_id": "2612.31359",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.31359",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 106,
-        "core": [
-          "humanoid"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "sim to real"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.31359"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -4403,55 +4167,6 @@
       "dedupe_note": "",
       "seen_on": "2026-12-21",
       "carried_over_since": "2026-09-03"
-    },
-    {
-      "title": "Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing",
-      "authors": [
-        "Maciej Stępień",
-        "Constant Roux",
-        "Olivier Stasse"
-      ],
-      "abstract": "Achieving versatile humanoid control requires a single policy that can execute many diverse motions while remaining robust to unobserved environment conditions, such as payloads carried in the robot's hands. Each of these requirements is demanding on its own, and combining them compounds the difficulty: the same policy must represent motions with very different dynamics and, for each of them, infer conditions it never observes directly. A common way to achieve such robustness in reinforcement learning is to condition the policy on a long history of observations, encoded by a history encoder trained end-to-end. We show that this history encoder can be trained more effectively with an auxiliary future-observation prediction objective, derived from intention-conditioned flow occupancy models, which treats each motion-payload combination as a latent \\textit{intention} to be inferred from history. The prediction objective is optimized online from a replay buffer of recent trajectories, alongside standard PPO. We evaluate on a challenging benchmark of dynamic whole-body balancing motions with unknown hand payloads on a full-size Unitree H1-2. Our method improves normalized return over A-RMA and long-short-history baselines in simulation, and increases single-leg balancing time under load on hardware. Videos and code are available at https://macstepien.github.io/PAO/",
-      "abstract_source": "https://arxiv.org/abs/2612.30428",
-      "arxiv_id": "2612.30428",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.30428",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "https://macstepien.github.io/PAO/",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 105,
-        "core": [
-          "humanoid",
-          "unitree h1"
-        ],
-        "task": [],
-        "body": [
-          "whole body"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.30428"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-21"
     },
     {
       "title": "Progressive Reinforcement Learning for Whole-Body Humanoid Manipulation",
@@ -11597,58 +11312,6 @@
         "https://doi.org/10.1109/crc71048.2026.11809543"
       ],
       "carried_over_since": "2026-12-09",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-21"
-    },
-    {
-      "title": "STANCE: Contact-Routed World Models for Differentiable Humanoid Control",
-      "authors": [
-        "Xiaolei Chu",
-        "Guanren Zhou",
-        "Ziqi Wang",
-        "Khalid Mosalam"
-      ],
-      "abstract": "Differentiable world models promise sample-efficient humanoid control, yet stiff analytical contacts trigger stick-slip gradient spikes. Outside massive fixed-surface simulation, learned models, even grey-box rigid-body hybrids, instead suffer gradient exploitation: policies score high in imagination yet collapse in execution. A key structural cause is the unactuated floating base, whose momentum changes only via gravity and ground contacts. Because black-box networks and existing grey-box hybrids decouple base forces from supporting limbs, gradients outside visited states invent virtual pelvis forces or unphysical leg loads. We therefore propose STANCE, a contact-routed world model restricting internal residuals to actuated joints and external forces to ground-contact sites. Site forces decay smoothly in air, push only upward, and obey surface friction, coupling base momentum to stance limbs without stick-slip spikes. Across MuJoCo and Drake, STANCE curbs low-data exploitation over unconstrained networks, ensembles, post-hoc projections, and analytical contacts, reaching target multi-clip accuracy in half the samples and comparable wall-clock time. Controlled replay scaling further shows that while closed-loop recovery rollouts stabilize unconstrained models on a visited flat surface, varied-friction training still fails on unseen ice, where zero-data adaptation requires an analytical friction cone. Finally, STANCE resists collapse when fine-tuning on one minute of dynamics-shifted data and supports dynamic-kick rollouts, zero-data stiffness edits, and cross-gait generalization on offline real-humanoid logs.",
-      "abstract_source": "https://arxiv.org/abs/2612.30257",
-      "arxiv_id": "2612.30257",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.30257",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 104,
-        "core": [
-          "humanoid"
-        ],
-        "task": [],
-        "body": [
-          "gait",
-          "pelvis"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [
-          "mujoco"
-        ],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.30257"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -22008,6 +21671,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.30529"
       ],
+      "carried_over_since": "2026-12-21",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -23937,6 +23601,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.30814"
       ],
+      "carried_over_since": "2026-12-21",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -23985,6 +23650,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.30343"
       ],
+      "carried_over_since": "2026-12-21",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -26516,7 +26182,7 @@
       "seen_on": "2026-12-21"
     },
     {
-      "title": "Learning Panorama-Aware VLA for Mobile Manipulation with Whole-Body Teleoperation",
+      "title": "Learning Panorama-Aware VLA for Mobile Manipulation With Whole-Body Teleoperation",
       "authors": [
         "Donglin Yang",
         "Haoran Chen",
@@ -27333,7 +26999,7 @@
       "seen_on": "2026-12-21"
     },
     {
-      "title": "Real-Time Whole-Body Motion Planning for Mobile Manipulators Carrying Arbitrarily Shaped Payloads Via Kinematically-Coupled SVSDF",
+      "title": "Real-Time Whole-Body Motion Planning for Mobile Manipulators Carrying Arbitrarily Shaped Payloads via Kinematically-Coupled SVSDF",
       "authors": [
         "Yisheng Li",
         "Longji Yin",
@@ -28170,6 +27836,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.31010"
       ],
+      "carried_over_since": "2026-12-21",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -31574,6 +31241,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.29536"
       ],
+      "carried_over_since": "2026-12-21",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -47977,6 +47645,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.29704"
       ],
+      "carried_over_since": "2026-12-21",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"
@@ -48393,6 +48062,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.30130"
       ],
+      "carried_over_since": "2026-12-21",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-21"

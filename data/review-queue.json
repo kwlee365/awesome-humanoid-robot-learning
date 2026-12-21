@@ -797,6 +797,12 @@
       "detected_on": "2026-12-20"
     },
     {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.41370",
+      "reason": "2026-12-21 PM run: read arXiv abstract; generic multi-modal trajectory optimisation; humanoid standup only a benchmark.",
+      "detected_on": "2026-12-21"
+    },
+    {
       "kind": "candidate-held-for-review",
       "reason": "2026-12-10 AM run: RoboNoid (2611.41507) technical report; real-robot status and primary section not determinable from abstract, held.",
       "arxiv_id": "2611.41507",
@@ -813,6 +819,18 @@
       "reason": "2026-12-19 PM run: read arXiv abstract; generic world-action pretraining across embodiments.",
       "arxiv_id": "2612.00657",
       "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.00757",
+      "reason": "2026-12-21 PM run: read arXiv abstract; generic trajectory optimizer; humanoid one of three test platforms.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.00997",
+      "reason": "2026-12-21 PM run: read arXiv abstract; generic spiking VLA; humanoid only one evaluation.",
+      "detected_on": "2026-12-21"
     },
     {
       "kind": "out-of-scope",
@@ -990,6 +1008,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.09378",
+      "reason": "2026-12-21 PM run: read arXiv abstract; VLA spatial-understanding benchmark, arm-focused.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-10 AM run: read abs page/abstract. spiking world action model; generic manipulation, no humanoid focus.",
       "arxiv_id": "2612.09558",
       "detected_on": "2026-12-10"
@@ -1092,6 +1116,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.13376",
+      "reason": "2026-12-21 PM run: read arXiv abstract; RoboCup world-model, preliminary prediction experiments; no policy learning.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-12 AM run: read abs page/abstract. AdaBFM is a general behavioral foundation model; humanoid is one benchmark among 38 configurations.",
       "arxiv_id": "2612.13513",
       "detected_on": "2026-12-12"
@@ -1133,10 +1163,28 @@
       "detected_on": "2026-12-13"
     },
     {
+      "kind": "borderline-scope",
+      "arxiv_id": "2612.14294",
+      "reason": "2026-12-21 PM run: wearable-free human Real2Sim2Real data pipeline with humanoid demo; mostly data-capture/reconstruction contribution, held for a human decision on scope.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14365",
+      "reason": "2026-12-21 PM run: read arXiv abstract; generic policy refinement; humanoid one of several tests.",
+      "detected_on": "2026-12-21"
+    },
+    {
       "kind": "out-of-scope",
       "reason": "2026-12-17 PM run: read abstract; differentiable simulation engine; generic, not humanoid-specific; out of scope.",
       "arxiv_id": "2612.14423",
       "detected_on": "2026-12-17"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14455",
+      "reason": "2026-12-21 PM run: read arXiv abstract; cross-embodiment physical self-knowledge for VLMs; not humanoid.",
+      "detected_on": "2026-12-21"
     },
     {
       "kind": "out-of-scope",
@@ -1185,6 +1233,18 @@
       "reason": "2026-12-20 AM run: read arXiv abstract; HRI exercise pacer; not learning/control section.",
       "arxiv_id": "2612.14487",
       "detected_on": "2026-12-20"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14808",
+      "reason": "2026-12-21 PM run: read arXiv abstract; XR tasking language; simulated G1 only as one of several robots.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.15111",
+      "reason": "2026-12-21 PM run: read arXiv abstract; heavy-machinery simulation framework; humanoid only a side demo.",
+      "detected_on": "2026-12-21"
     },
     {
       "kind": "out-of-scope",
@@ -1290,6 +1350,18 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.20951",
+      "reason": "2026-12-21 PM run: read arXiv abstract; VLM code-policy synthesis for dexterous hand; humanoid control secondary.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.21440",
+      "reason": "2026-12-21 PM run: read arXiv abstract; agentic world-model editing; G1 only an evaluation platform.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-17 AM run: read abs page and abstract; HRI long-horizon service agent; out of scope.",
       "arxiv_id": "2612.22771",
       "detected_on": "2026-12-17"
@@ -1341,6 +1413,24 @@
       "reason": "2026-12-20 AM run: read arXiv abstract; XR motion agents; no robot.",
       "arxiv_id": "2612.24210",
       "detected_on": "2026-12-20"
+    },
+    {
+      "kind": "borderline-scope",
+      "arxiv_id": "2612.24612",
+      "reason": "2026-12-21 PM run: CHIMERA, humanoid furniture assembly via VLA + model-based control; abstract does not state real-robot trials explicitly, not added until the paper body is read.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24717",
+      "reason": "2026-12-21 PM run: read arXiv abstract; LLM/VLM evaluation on grocery packing, no humanoid learning method.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24999",
+      "reason": "2026-12-21 PM run: read arXiv abstract; dexterous-hand manipulation survey, not humanoid-specific.",
+      "detected_on": "2026-12-21"
     },
     {
       "kind": "out-of-scope",
@@ -1410,6 +1500,18 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.28180",
+      "reason": "2026-12-21 PM run: read arXiv abstract; XR motion-agent architecture proposal, no experiments.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.28726",
+      "reason": "2026-12-21 PM run: read arXiv abstract; social navigation benchmark; humanoid only a deployment platform.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-18 PM run: read arXiv abstract; generic MARL world models; not humanoid.",
       "arxiv_id": "2612.29267",
       "detected_on": "2026-12-18"
@@ -1419,6 +1521,24 @@
       "reason": "2026-12-20 AM run: read arXiv abstract; generic MARL.",
       "arxiv_id": "2612.29267",
       "detected_on": "2026-12-20"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29852",
+      "reason": "2026-12-21 PM run: read arXiv abstract; literature review of humanoid care-robot risk; no learning method.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.30343",
+      "reason": "2026-12-21 PM run: read arXiv abstract; generic offline RL Q-chunking; no humanoid focus.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.30529",
+      "reason": "2026-12-21 PM run: read arXiv abstract; explanation-evaluation study using paddle-ball policies.",
+      "detected_on": "2026-12-21"
     },
     {
       "kind": "discovery-channel-failure",
@@ -9954,6 +10074,11 @@
     {
       "kind": "discovery-channel-failure",
       "reason": "2026-12-21 AM run: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete; venue-only candidates unreviewed. 8 arXiv candidates read via arXiv API (6 added, 2 rejected/held).",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-21 PM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; those months are not marked swept for that channel. arXiv and Crossref were complete, so venue-only papers indexed only by OpenAlex may be missed.",
       "detected_on": "2026-12-21"
     },
     {
