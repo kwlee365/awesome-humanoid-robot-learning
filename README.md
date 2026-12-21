@@ -26,6 +26,12 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.31359), Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+- [arXiv 2026.12](https://arxiv.org/abs/2612.30626), PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose
+- [arXiv 2026.12](https://arxiv.org/abs/2612.30428), Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing, [website](https://macstepien.github.io/PAO/)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.30257), STANCE: Contact-Routed World Models for Differentiable Humanoid Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.29980), InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.29589), ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.29055), URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
 - [arXiv 2026.12](https://arxiv.org/abs/2612.28589), ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement, [website](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.26546), FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives, [code](https://github.com/ailab-pku/BadmintonLab-Motion)
@@ -475,7 +481,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2025.12](https://arxiv.org/abs/2512.13093) / CVPR 2026, PvP: Data-Efficient Humanoid Robot Learning with Proprioceptive-Privileged Contrastive Representations
 - [arXiv 2025.12](https://arxiv.org/abs/2512.06571) / ICRA 2026, Learning Agile Striker Skills for Humanoid Soccer Robots from Noisy Sensory Input
 - [arXiv 2025.12](https://arxiv.org/abs/2512.01336), Discovering Self-Protective Falling Policy for Humanoid Robot via Deep Reinforcement Learning
-- [arXiv 2025.12](https://arxiv.org/abs/2512.01061), Opening the Sim-to-Real Door for Humanoid Pixel-to-Action Policy Transfer
+- [arXiv 2025.12](https://arxiv.org/abs/2512.01061) / CVPR 2026, Opening the Sim-to-Real Door for Humanoid Pixel-to-Action Policy Transfer
 - [arXiv 2025.11](https://arxiv.org/abs/2511.22963), Commanding Humanoid by Free-form Language: A Large Language Action Model with Unified Motion Vocabulary
 - [arXiv 2025.11](https://arxiv.org/abs/2511.21169), Kinematics-Aware Multi-Policy Reinforcement Learning for Force-Capable Humanoid Loco-Manipulation
 - [arXiv 2025.11](https://arxiv.org/abs/2511.20275), HAFO: A Force-Adaptive Control Framework for Humanoid Robots in Intense Interaction Environments
@@ -483,7 +489,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2025.11](https://arxiv.org/abs/2511.18509), SafeFall: Learning Protective Control for Humanoid Robots
 - [arXiv 2025.11](https://arxiv.org/abs/2511.17925) / CVPR 2026, Switch-JustDance: Benchmarking Whole-Body Motion Tracking Controllers Using a Commercial Console Game
 - [arXiv 2025.11](https://arxiv.org/abs/2511.17373) / ICRA 2026, Agility Meets Stability: Versatile Humanoid Control with Heterogeneous Data
-- [arXiv 2025.11](https://arxiv.org/abs/2511.15200), VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation
+- [arXiv 2025.11](https://arxiv.org/abs/2511.15200) / CVPR 2026, VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation
 - [arXiv 2025.11](https://arxiv.org/abs/2511.14756) / ICRA 2026, HMC: Learning Heterogeneous Meta-Control for Contact-Rich Loco-Manipulation
 - [arXiv 2025.11](https://arxiv.org/abs/2511.11218), Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning
 - [arXiv 2025.11](https://arxiv.org/abs/2511.10635) / ICRA 2026, Robot Crash Course: Learning Soft and Stylized Falling
@@ -943,7 +949,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.01](https://arxiv.org/abs/2601.08485) / T-RO 2026, AME-2: Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding
 - [arXiv 2026.01](https://arxiv.org/abs/2601.06286) / IROS 2026, Walk the PLANC: Physics-Guided RL for Agile Humanoid Locomotion on Constrained Footholds, [website](https://caltech-amber.github.io/planc/)
 - [arXiv 2026.01](https://arxiv.org/abs/2601.04948), SKATER: Synthesized Kinematics for Advanced Traversing Efficiency on a Humanoid Robot via Roller Skate Swizzles
-- [arXiv 2025.12](https://arxiv.org/abs/2512.23650), Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control
+- [arXiv 2025.12](https://arxiv.org/abs/2512.23650) / CVPR 2026, Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control
 - [arXiv 2025.12](https://arxiv.org/abs/2512.23649), RoboMirror: Understand Before You Imitate for Video to Humanoid Locomotion
 - [arXiv 2025.12](https://arxiv.org/abs/2512.16446) / RiTA 2025, E-SDS: Environment-aware See it, Do it, Sorted - Automated Environment-Aware Reinforcement Learning for Humanoid Locomotion
 - 🌟 [arXiv 2025.12](https://arxiv.org/abs/2512.12230), Learning to Get Up Across Morphologies: Zero-Shot Recovery with a Unified Humanoid Policy, [code](https://github.com/utra-robosoccer/unified-humanoid-getup)
@@ -1117,8 +1123,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.02](https://arxiv.org/abs/2602.04515), EgoActor: Grounding Task Planning into Spatial-aware Egocentric Actions for Humanoid Robots via Visual-Language Models
 - [arXiv 2026.01](https://arxiv.org/abs/2601.12790), FocusNav: Spatial Selective Attention with Waypoint Guidance for Humanoid Local Navigation
 - 🌟 [arXiv 2025.12](https://arxiv.org/abs/2506.01046) / RA-L 2025, STATE-NAV: Stability-Aware Traversability Estimation for Bipedal Navigation on Rough Terrain, [code](https://github.com/yzwfromk/STATE-NAV)
-- [arXiv 2025.11](https://arxiv.org/abs/2511.20351), Thinking in 360: Humanoid Visual Search in the Wild
-- [arXiv 2025.11](https://arxiv.org/abs/2511.14625), Gallant: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains
+- [arXiv 2025.11](https://arxiv.org/abs/2511.20351) / CVPR 2026, Thinking in 360: Humanoid Visual Search in the Wild
+- [arXiv 2025.11](https://arxiv.org/abs/2511.14625) / CVPR 2026, Gallant: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains
 - [arXiv 2025.10](https://arxiv.org/abs/2510.07725) / ICRA 2026, Probabilistically-Safe Bipedal Navigation over Uncertain Terrain via Conformal Prediction and Contraction Analysis
 - [arXiv 2025.09](https://arxiv.org/abs/2509.11388), Quantum deep reinforcement learning for humanoid robot navigation task
 - [arXiv 2025.08](https://arxiv.org/abs/2508.06779) / Humanoids 2025, Learning Social Navigation from Positive and Negative Demonstrations and Rule-Based Specifications
@@ -1336,10 +1342,10 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.06](https://arxiv.org/abs/2606.29148), GPC: Large-Scale Generative Pretraining for Transferable Motor Control
 - [arXiv 2026.06](https://arxiv.org/abs/2606.25056), BFMTrack: Latent Sequence Optimization for Physics-Based Motion Tracking with Behavioral Foundation Models
 - [arXiv 2026.04](https://arxiv.org/abs/2604.24833) / ACM TOG 2026, MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives, [website](https://nvlabs.github.io/motionbricks/)
-- [arXiv 2026.02](https://arxiv.org/abs/2602.21599), Iterative Closed-Loop Motion Synthesis for Scaling the Capabilities of Humanoid Control
-- [arXiv 2026.02](https://arxiv.org/abs/2602.06035), InterPrior: Scaling Generative Control for Physics-Based Human-Object Interactions
+- [arXiv 2026.02](https://arxiv.org/abs/2602.21599) / CVPR 2026, Iterative Closed-Loop Motion Synthesis for Scaling the Capabilities of Humanoid Control
+- [arXiv 2026.02](https://arxiv.org/abs/2602.06035) / CVPR 2026, InterPrior: Scaling Generative Control for Physics-Based Human-Object Interactions
 - [arXiv 2025.12](https://arxiv.org/abs/2512.14696) / ICLR 2026, CRISP: Contact-Guided Real2Sim from Monocular Video with Planar Scene Primitives
-- [arXiv 2025.12](https://arxiv.org/abs/2512.08500), Learning to Control Physically-simulated 3D Characters via Generating and Mimicking 2D Motions
+- [arXiv 2025.12](https://arxiv.org/abs/2512.08500) / CVPR 2026, Learning to Control Physically-simulated 3D Characters via Generating and Mimicking 2D Motions
 - 🌟 [arXiv 2025.12](https://arxiv.org/abs/2512.03028) / SIGGRAPH 2026, SMP: Reusable Score-Matching Motion Priors for Physics-Based Character Control, [website](https://xbpeng.github.io/projects/SMP/index.html) / [code](https://github.com/xbpeng/MimicKit)
 - [arXiv 2025.10](https://arxiv.org/abs/2510.02566), PhysHMR: Learning Humanoid Control Policies from Vision for Physically Plausible Human Motion Reconstruction
 - [arXiv 2025.09](https://arxiv.org/abs/2509.22442) / SIGGRAPH Asia 2025, Learning to Ball: Composing Policies for Long-Horizon Basketball Moves

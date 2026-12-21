@@ -7952,6 +7952,23 @@
       "kind": "discovery-channel-failure",
       "reason": "2026-12-20 PM run: OpenAlex HTTP 429 for 2026-11 and 2026-12; coverage incomplete; venue-only candidates unreviewed. No candidate added: the abs-page fetch returned a date inconsistent with the arXiv id (2611.37971 shown as submitted 2026-09-22) and cannot return the abstract verbatim, so nothing could be verified to the standard required. Queue (967) carried forward unread.",
       "detected_on": "2026-12-20"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-21 AM run: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete; venue-only candidates unreviewed. 8 arXiv candidates read via arXiv API (6 added, 2 rejected/held).",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "Comet: egocentric human full-body motion reconstruction, no robot; pure human-motion paper has no section.",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "candidate-held-for-review",
+      "arxiv_id": "2611.37971",
+      "reason": "Id month 2611 but API published date 2026-09-22; date inconsistent, held again.",
+      "detected_on": "2026-12-21"
     }
   ]
 }
