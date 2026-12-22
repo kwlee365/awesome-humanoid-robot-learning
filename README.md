@@ -26,10 +26,15 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.35514), Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots, [website](https://simon-agentic-humanoid.github.io/)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.35354), CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation, [website](https://colm-humanoid.github.io/)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.35238), From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
 - [arXiv 2026.12](https://arxiv.org/abs/2612.34555), MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation, [website](https://yeelou.github.io/MirrorMan-web)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.33269), RITE: Reference Interrupts for Time-Critical Evasion in Humanoids
+- [arXiv 2026.12](https://arxiv.org/abs/2612.32859), Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.32725), WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control, [website](https://wbc-agent.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.32191), PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries
+- [arXiv 2026.12](https://arxiv.org/abs/2612.32134), CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors
 - [arXiv 2026.12](https://arxiv.org/abs/2612.31783), When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies
 - [arXiv 2026.12](https://arxiv.org/abs/2612.31359), Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
 - [arXiv 2026.12](https://arxiv.org/abs/2612.30814), Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Wheeled Equipment

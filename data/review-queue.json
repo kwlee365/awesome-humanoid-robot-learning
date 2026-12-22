@@ -525,6 +525,12 @@
       "items": []
     },
     {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.11601",
+      "reason": "2026-12-22 PM run: read arXiv abstract; text-to-motion authoring workflow tool, no learning contribution.",
+      "detected_on": "2026-12-22"
+    },
+    {
       "kind": "real-robot-unverified",
       "detected_on": "2026-11-10",
       "arxiv_id": "2611.11665",
@@ -1104,6 +1110,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.12375",
+      "reason": "2026-12-22 PM run: read arXiv abstract; adversarial patches on robot policies, not humanoid-specific.",
+      "detected_on": "2026-12-22"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 PM run: read abs page and abstract; calibration/domain-randomization for manipulation; humanoid only one platform.",
       "arxiv_id": "2612.12589",
       "detected_on": "2026-12-16"
@@ -1236,6 +1248,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.14487",
+      "reason": "2026-12-22 PM run: read arXiv abstract; HRI heart-rate pacer study.",
+      "detected_on": "2026-12-22"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.14808",
       "reason": "2026-12-21 PM run: read arXiv abstract; XR tasking language; simulated G1 only as one of several robots.",
       "detected_on": "2026-12-21"
@@ -1293,6 +1311,12 @@
       "reason": "2026-12-20 AM run: read arXiv abstract; VLN; no humanoid.",
       "arxiv_id": "2612.18229",
       "detected_on": "2026-12-20"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.18229",
+      "reason": "2026-12-22 PM run: read arXiv abstract; VLN on generic agent, not humanoid.",
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-scope",
@@ -1415,6 +1439,12 @@
       "detected_on": "2026-12-20"
     },
     {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24210",
+      "reason": "2026-12-22 PM run: read arXiv abstract; XR motion agents, human motion.",
+      "detected_on": "2026-12-22"
+    },
+    {
       "kind": "borderline-scope",
       "arxiv_id": "2612.24612",
       "reason": "2026-12-21 PM run: CHIMERA, humanoid furniture assembly via VLA + model-based control; abstract does not state real-robot trials explicitly, not added until the paper body is read.",
@@ -1467,6 +1497,12 @@
       "arxiv_id": "2612.25656",
       "reason": "Comet: egocentric human full-body motion reconstruction, no robot; pure human-motion paper has no section.",
       "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "2026-12-22 PM run: read arXiv abstract; egocentric human motion recovery, no robot.",
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-scope",
@@ -1530,6 +1566,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.29852",
+      "reason": "2026-12-22 PM run: read arXiv abstract; literature review of assistive humanoid risk.",
+      "detected_on": "2026-12-22"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.30343",
       "reason": "2026-12-21 PM run: read arXiv abstract; generic offline RL Q-chunking; no humanoid focus.",
       "detected_on": "2026-12-21"
@@ -1539,6 +1581,30 @@
       "arxiv_id": "2612.30529",
       "reason": "2026-12-21 PM run: read arXiv abstract; explanation-evaluation study using paddle-ball policies.",
       "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33213",
+      "reason": "2026-12-22 PM run: read arXiv abstract; speech/motion interaction, human-robot interaction rather than learning-control scope.",
+      "detected_on": "2026-12-22"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33674",
+      "reason": "2026-12-22 PM run: read arXiv abstract; HRI user study of humanoid coach.",
+      "detected_on": "2026-12-22"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34182",
+      "reason": "2026-12-22 PM run: read arXiv abstract; wheeled-bipedal residual control, not humanoid; abstract truncated on abs page.",
+      "detected_on": "2026-12-22"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.35138",
+      "reason": "2026-12-22 PM run: read arXiv abstract; simulation-only LLM agent benchmark study, no learned humanoid policy.",
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "discovery-channel-failure",
@@ -10084,6 +10150,11 @@
     {
       "kind": "discovery-channel-failure",
       "reason": "2026-12-22 AM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; not marked swept for that channel. Semantic Scholar returned 429 in --refresh so 400 records were not checked for a venue. arXiv and Crossref were complete.",
+      "detected_on": "2026-12-22"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-22 PM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; coverage of the venue/long-tail half is incomplete for those months. arXiv and Crossref swept fully. Backfill paused (queue >400).",
       "detected_on": "2026-12-22"
     },
     {

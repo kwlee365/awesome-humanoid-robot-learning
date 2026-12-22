@@ -11,17 +11,17 @@
     "openalex"
   ],
   "counts": {
-    "raw": 5367,
-    "relevant": 898,
-    "merged": 1465,
-    "new": 1004,
+    "raw": 5420,
+    "relevant": 909,
+    "merged": 1476,
+    "new": 1009,
     "similar_to_listed": 4,
-    "already_listed": 457,
-    "carried_over": 980
+    "already_listed": 463,
+    "carried_over": 1008
   },
   "per_channel_raw": {
-    "arxiv": 4427,
-    "crossref": 940
+    "arxiv": 4476,
+    "crossref": 944
   },
   "failures": [
     {
@@ -92,6 +92,68 @@
       "seen_on": "2026-12-22"
     },
     {
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "authors": [
+        "Runpei Dong",
+        "Xialin He",
+        "Saurabh Gupta",
+        "C. Karen Liu"
+      ],
+      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
+      "abstract_source": "https://arxiv.org/abs/2612.35514",
+      "arxiv_id": "2612.35514",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.35514",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "Project page: https://simon-agentic-humanoid.github.io/",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 115,
+        "core": [
+          "humanoid",
+          "humanoid robot",
+          "humanoid robots"
+        ],
+        "task": [
+          "motion retargeting",
+          "whole body motion"
+        ],
+        "body": [
+          "walking",
+          "whole body"
+        ],
+        "method": [
+          "retargeting",
+          "motion priors",
+          "motion synthesis",
+          "sim to real"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": [
+          "tool use"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.35514"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
+    },
+    {
       "title": "Feasibility-aware whole-body control for terrain-adaptive humanoid locomotion",
       "authors": [
         "hongtao zhang",
@@ -142,6 +204,64 @@
         "https://doi.org/10.1007/s10514-026-10263-6"
       ],
       "carried_over_since": "2026-10-05",
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
+    },
+    {
+      "title": "CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation",
+      "authors": [
+        "Han Jiang",
+        "Siheng Zhao",
+        "Ting-Hsuan Chen",
+        "Yue Wang"
+      ],
+      "abstract": "Humanoid loco-manipulation requires coordinated whole-body motion that is semantically aligned, contact-consistent, spatially controllable, and physically executable. However, collecting such motion data through teleoperation or motion capture is costly, while existing generative approaches do not model or control the manipulated object. To this end, we present CoLM, a framework for generating and executing humanoid loco-manipulation from language and explicit object-level spatial constraints. Given a text description, object geometry, and the initial humanoid and object states, CoLM jointly generates humanoid and object motion while supporting spatial control ranging from a target object pose to a full trajectory. To provide training data at scale, we construct a humanoid loco-manipulation dataset by retargeting existing human-object interaction data to humanoid with contact-guided refinement. We further introduce the interaction field, a dense representation of humanoid-object spatial relations that serves as a shared interaction objective across generation and execution. Experiments show that CoLM outperforms existing baselines in motion quality, semantic fidelity, contact preservation, and dynamic executability, while satisfying specified object-level spatial constraints without sacrificing contact quality. We further demonstrate the real-world applicability of CoLM through successful execution of diverse loco-manipulation tasks on a Unitree G1 humanoid. Additional results are available at https://colm-humanoid.github.io/",
+      "abstract_source": "https://arxiv.org/abs/2612.35354",
+      "arxiv_id": "2612.35354",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.35354",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": null,
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 114,
+        "core": [
+          "humanoid",
+          "unitree g1",
+          "g1 humanoid"
+        ],
+        "task": [
+          "loco manipulation",
+          "whole body motion"
+        ],
+        "body": [
+          "whole body"
+        ],
+        "method": [
+          "retargeting",
+          "motion capture",
+          "teleoperation"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.35354"
+      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -261,6 +381,120 @@
       "seen_on": "2026-12-22"
     },
     {
+      "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+      "authors": [
+        "Jun Xue",
+        "Wei Zhang"
+      ],
+      "abstract": "We study how a single agent coordinates locomotion and manipulation on simulated bipedal humanoids and wheeled robots. Given onboard observations, GPT-6.3 Astra issues direct commands or writes programs that respond to sensor feedback. Across 10 simulation benchmarks, the agent passed 72 of 145 tasks (49.66%) with one seed per task and no vision-language-action policy. We used benchmark task predicates under local budgets and termination rules that differ from published protocols. Programs accounted for 96.0% of tool calls. In 5,315 action receipts, we found evidence contradicting at least one expected effect in 30 successful episodes. Conversely, 52 unsuccessful episodes included a verified effect. In a separate LocoMan study without programs or task skills, the model passed 3 of 6 trials with a balance controller. We compare successful transport with failed grasps to examine when contact timing, visual feedback and whole-body support matter.",
+      "abstract_source": "https://arxiv.org/abs/2612.35138",
+      "arxiv_id": "2612.35138",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.35138",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "Technical report, v1. 12 pages, 5 figures, 7 tables",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 111,
+        "core": [
+          "humanoid",
+          "humanoids",
+          "bipedal"
+        ],
+        "task": [
+          "loco manipulation"
+        ],
+        "body": [
+          "locomotion",
+          "whole body",
+          "balance controller"
+        ],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.35138"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
+    },
+    {
+      "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery",
+      "authors": [
+        "Shihe Zhou",
+        "Yichao Zhong",
+        "Haoguang Mai",
+        "Zhiqiang Zhang",
+        "Hongyang Li",
+        "Zhenjie Yang"
+      ],
+      "abstract": "Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop. A LiDAR behind the goal tracks the ball and three markers on the robot. A ballistic $χ^2$ test finds the moment the ball leaves the thrower's hand, and only then does a Kalman filter predict where and when the ball will cross the save plane; this avoids the metre-level errors caused by the in-hand acceleration. The save policy is trained with PPO in simulation on shots over the whole goal, uses an adversarial motion prior built from human goalkeeper dives, and sees only the IMU, its joints and the predicted crossing point. Replaying real commands in simulation showed that the real arms reach their targets 40-100 ms later than in simulation; fine-tuning with randomized action delay, arm inertia, arm friction and PD gains reduces the goals conceded in a simulator calibrated to this lag from 21-25 to 0-1 per 200 shots. The get-up policy is a sensor-only DAgger student of a privileged world-model tracking teacher that follows six human get-up clips; motion matching selects the clip and the start frame from any post-dive pose. Through the deployed program in simulation, the robot concedes one goal in 400 shots with the calibrated lag and stands up in all 60 save-and-get-up trials; on the real robot, it saves over 70% of live shots.",
+      "abstract_source": "https://arxiv.org/abs/2612.35238",
+      "arxiv_id": "2612.35238",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.35238",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "20 pages, 9 figures, 11 tables (including supplementary material",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 111,
+        "core": [
+          "humanoid",
+          "booster k1"
+        ],
+        "task": [
+          "motion matching",
+          "get up policy"
+        ],
+        "body": [
+          "walking",
+          "whole body"
+        ],
+        "method": [
+          "motion prior",
+          "motion capture"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": [
+          "in hand"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.35238"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
+    },
+    {
       "title": "Probabilistic InEKF-based state estimation for biped robots with proprioceptive contact and slippage inference",
       "authors": [
         "Changxi Mu",
@@ -313,66 +547,6 @@
         "https://doi.org/10.1016/j.robot.2026.105746"
       ],
       "carried_over_since": "2026-09-18",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-22"
-    },
-    {
-      "title": "RITE: Reference Interrupts for Time-Critical Evasion in Humanoids",
-      "authors": [
-        "Rui Song",
-        "Shuyang Shi",
-        "Zheyan Xu",
-        "Tianshu Wu",
-        "Tianxiang Gui",
-        "Jingya Wang",
-        "Hao Dong",
-        "Heng Tao Shen",
-        "Yunfan Ren"
-      ],
-      "abstract": "Animals can interrupt ongoing activity with an innate protective reflex when danger appears. A humanoid facing an incoming threat must detect it, choose an escape, and move clear within the available warning time, while making protection reusable across ongoing tasks without retraining task policies or whole-body controllers. We propose Reference Interrupts for Time-Critical Evasion (RITE), a reflex layer between a high-level task source and a frozen whole-body tracker. RITE predicts contact from head-mounted depth, gives a protective motion temporary priority independently of task updates, and blends back to the advancing task reference so one frozen tracker executes both motions. In simulation, RITE avoids contact without falling in 75.5% of 5,019 frontal walking encounters, 66.8% during everyday actions, and 64.8% across seven held-out dances, transferring to two loco-manipulation policies and two additional frozen trackers (GMT, TWIST2). In a broader walking evaluation, joint tracking recovers about 1.4 s after a duck trigger and 2.5 s after a side-hop trigger. Each 100 ms added to RITE's decision lowers success by 6.2 percentage points, predominantly within the predicted reflex band. On a physical Unitree G1, RITE avoided 22 of 30 incoming threats (73.3%) with zero falls across standing, walking, and dancing.",
-      "abstract_source": "https://arxiv.org/abs/2612.33269",
-      "arxiv_id": "2612.33269",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.33269",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "14 pages, 9 figures",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 111,
-        "core": [
-          "humanoid",
-          "humanoids",
-          "unitree g1"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [
-          "walking",
-          "whole body",
-          "standing"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.33269"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -491,6 +665,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.34182"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -546,6 +721,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.32859"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -653,118 +829,6 @@
         "https://doi.org/10.5281/zenodo.21982375"
       ],
       "carried_over_since": "2026-09-01",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-22"
-    },
-    {
-      "title": "MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation",
-      "authors": [
-        "Yi Lu",
-        "Tianyu Xiong",
-        "Qiu Shen",
-        "Xun Cao"
-      ],
-      "abstract": "Monocular video-driven humanoid imitation typically chains human pose estimation, motion retargeting, and motion tracking. Because the first two stages optimize separate objectives open-loop and only the tracker observes robot execution, estimation and retargeting errors compound along the chain and cap physical stability, while multi-frame optimization over future video adds seconds of latency. We propose MirrorMan, an end-to-end framework that closes the loop over the entire video-to-action chain under one system-level objective -- the consistency between executed robot motion and the true human -- while demoting pose estimation and retargeting from hard targets to guiding priors. Specifically, a video encoder maps frozen visual motion features directly into a compact motion token for a pretrained motion controller and receives closed-loop analytic gradients through a learned differentiable world model alongside motion-token prior distillation. To resolve monocular foot-ground ambiguity and subtle upper-body attenuation without deployment tactile sensors, we introduce asymmetric pressure-guided contact and fine-motion optimization during training using synchronized plantar pressure carpets and torso-relative upper-limb supervision. Adapted to causal streams, frame drops, control delays, and onboard IMU yaw and root feedback, MirrorMan reduces falls by 2.6-14x over two-stage cascades, surpasses pure prior distillation and general-purpose offline cascades while running causally at 30 frames/s (0.26 s lag), and deploys zero-shot on a Unitree G1 with one RGB camera and a laptop GPU. Project page: https://yeelou.github.io/MirrorMan-web",
-      "abstract_source": "https://arxiv.org/abs/2612.34555",
-      "arxiv_id": "2612.34555",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.34555",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 110,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [
-          "motion retargeting"
-        ],
-        "body": [
-          "upper body",
-          "torso"
-        ],
-        "method": [
-          "retargeting",
-          "motion tracking"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.34555"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-22"
-    },
-    {
-      "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
-      "authors": [
-        "Siheng Zhao",
-        "Toan Nguyen",
-        "Ting-Hsuan Chen",
-        "Louison Lu",
-        "Daniel Seita",
-        "Yue Wang"
-      ],
-      "abstract": "Scaling autonomous self-improvement offers a path toward general-purpose humanoids whose capabilities continually expand through experience. Existing agentic frameworks developed primarily for robotic manipulation struggle to bridge the gap between agent reasoning and the real-time, high-dimensional demands of whole-body control. We introduce WBC-Agent, a framework for scaling humanoid self-improvement through open-ended exploration. A Skill Development Agent uses simulation feedback to develop and refine skill programs that selectively specify body-part goals, while a promptable whole-body foundation policy provides real-time coordination. The evolving skill library guides an Exploration Agent to generate new learning challenges, simulation environments, and success criteria for the Skill Development Agent. To deploy these skills in the real world, we propose Agentic Grounding, in which a Grounding Agent iteratively adapts privileged-state skill programs to perception-based execution using simulation feedback. We also explore Program-to-Policy Distillation, using skill programs to generate data for training deployable policies. To evaluate the agents' evolving capabilities, we build WBC-Bench, a comprehensive benchmark spanning whole-body locomotion and manipulation, including tasks that require long-horizon reasoning. Over 1,300 agent-hours of self-improvement, WBC-Agent acquires around 200 individual and long-horizon skills. Real-world demonstrations on a Unitree G1 illustrate perception-based execution of whole-body skills and long-horizon tasks.",
-      "abstract_source": "https://arxiv.org/abs/2612.32725",
-      "arxiv_id": "2612.32725",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.32725",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "Project website: https://wbc-agent.github.io/",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 110,
-        "core": [
-          "humanoid",
-          "humanoids",
-          "unitree g1"
-        ],
-        "task": [
-          "whole body control"
-        ],
-        "body": [
-          "locomotion",
-          "whole body"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.32725"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -935,6 +999,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.32134"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -2034,6 +2099,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.33213"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -2248,57 +2314,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.33674"
       ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-22"
-    },
-    {
-      "title": "When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies",
-      "authors": [
-        "Yutong Zhang",
-        "Alessandro Roncone",
-        "Nikolaus Correll"
-      ],
-      "abstract": "When a standing humanoid moves one arm along a prescribed path, the reaction tilts and turns its torso. We ask when the other arm, used as a counter arm, reduces this sway on a full-size humanoid with a fixed learned locomotion policy. Reducing the robot to a double inverted pendulum with a hip, we show that the counter arm's weight holds at most 15 N m against the 57-115 N m the soles allow, and that its momentum only redistributes the disturbance in time. For a policy that partly anticipates the arm motion and also responds to the counter arm, we derive sufficient conditions for the counter arm to reduce or increase sway, expressed in terms of two sway amplitudes. We tested a controller that drives the counter arm from the planned arm velocity and measured feedback on a Unitree H1-2 with two learned locomotion policies, FAME and ALMI, on 20 prescribed trajectories in 160 runs. During the prescribed motion, the counter arm reduced sway in 54 of 80 paired comparisons and on 12 of 20 trajectories (median change across trajectories $-0.078^\\circ$, exploratory $p = 0.114$). The benefit depended on both the trajectory and the policy. In 44 of the 54 comparisons with lower sway, peak torso angular rate increased during manipulation. These results highlight the need to consider both sway and rotation rate when deciding whether to engage the counter arm.",
-      "abstract_source": "https://arxiv.org/abs/2612.31783",
-      "arxiv_id": "2612.31783",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.31783",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 107,
-        "core": [
-          "humanoid",
-          "unitree h1"
-        ],
-        "task": [],
-        "body": [
-          "locomotion",
-          "torso",
-          "standing"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.31783"
-      ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -2799,6 +2815,7 @@
       "urls": [
         "https://arxiv.org/abs/2611.11601"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -3028,6 +3045,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.32280"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -3086,6 +3104,55 @@
       "seen_on": "2026-12-22"
     },
     {
+      "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
+      "authors": [
+        "Sihoo Yoon",
+        "Kanghyeok Yang",
+        "Changbum Ryan Ahn",
+        "Namgyun Kim"
+      ],
+      "abstract": "Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness. While previous studies have examined construction robot adoption and technical capabilities, limited evidence is available on how expectations regarding humanoid robots translate into site management arrangements. To this end, this study examined construction practitioner perspectives on humanoid robot autonomy, operational integration, and safety management. Six critical management dimensions were identified through a two-round expert review. Survey responses from 56 experienced construction practitioners were examined using descriptive, cross-tabulation, and exploratory subgroup analyses. The findings revealed that practitioners valued task flexibility while favoring clearly defined boundaries on autonomous decision-making. Practitioners distinguished stakeholder responsibilities for task assignment, coordination, emergency intervention, and restart authorization. They also emphasized workforce training, supporting infrastructure, and work-planning adjustments while generally favoring robots that adapt to existing construction processes. These findings were synthesized into six integrated management principles and a conceptual framework, whose application was illustrated through a hypothetical material handling and on-site transportation scenario. This study provides practitioner-based insights into how the construction industry and its jobsites need to evolve, what capabilities humanoid robots should possess, and how their autonomy, authority, and operations should be governed. The proposed framework integrates these considerations into task-specific operating arrangements to support the effective and safe integration of humanoid robots into construction practice.",
+      "abstract_source": "https://arxiv.org/abs/2612.35051",
+      "arxiv_id": "2612.35051",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.35051",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "36 pages, 7 figures, 8 tables",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 106,
+        "core": [
+          "humanoid",
+          "humanoid robot",
+          "humanoid robots"
+        ],
+        "task": [],
+        "body": [],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.35051"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
+    },
+    {
       "title": "Reactive Baseline Framework for Dynamic Navigation and Obstacle Avoidance of Bipedal Robots in Simulated Indoor Environments",
       "authors": [
         "Jonnavada Ravi Kiran",
@@ -3130,6 +3197,63 @@
         "https://doi.org/10.22214/ijraset.2026.84976"
       ],
       "carried_over_since": "2026-10-05",
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
+    },
+    {
+      "title": "REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation",
+      "authors": [
+        "Xinyuan Lv",
+        "Zhen Zhao",
+        "Bowei Zhang",
+        "Shuanghao Bai",
+        "Xinhua Wang",
+        "Shufang Zhang",
+        "Jian Tang",
+        "Lei Sun",
+        "Zhengping Che"
+      ],
+      "abstract": "World-action models (WAMs) generate robot actions from predictions of how a scene will evolve. Most WAMs condition on only a short window of recent frames, which is insufficient for long-horizon humanoid whole-body manipulation. As a humanoid turns its torso, task-relevant cues leave the head-camera view, and similar views recur at different task stages. Retaining the full history is impractical, as context length and latency grow with the episode, and conditioning on every predicted future frame is costly and largely redundant. Yet the next action usually depends on only a few past events and on the next key moment of the task. We therefore propose REARVIEW, a humanoid WAM that learns to construct a fixed-size context for action generation. For the past, a streaming memory with a fixed number of slots updates a slot only when new content is routed to it and a learned gate accepts the write, so early events persist at a constant memory size. For the future, REARVIEW selects one key moment from the world model's prediction and feeds its latent frame to the policy without decoding it. Both selections are learned from the action loss, without relevance annotations. Because the selected moment changes slowly within a task stage, the world model can run asynchronously at a lower rate without stalling control. Experiments on a suite of humanoid tasks show that REARVIEW improves the average stage-completion score by 24.3 points over the strongest baseline.",
+      "abstract_source": "https://arxiv.org/abs/2612.35153",
+      "arxiv_id": "2612.35153",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.35153",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "Project page: https://theia0001.github.io/rearview/",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 106,
+        "core": [
+          "humanoid"
+        ],
+        "task": [
+          "whole body manipulation"
+        ],
+        "body": [
+          "whole body",
+          "torso"
+        ],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.35153"
+      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -3331,6 +3455,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.34084"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -3391,6 +3516,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.34636"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -3754,58 +3880,6 @@
         "https://doi.org/10.1109/ccris71163.2026.11721685"
       ],
       "carried_over_since": "2026-10-14",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-22"
-    },
-    {
-      "title": "Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation",
-      "authors": [
-        "Constant Roux",
-        "Mathias Gatineau",
-        "Vincent Bonnet",
-        "Thomas Flayols",
-        "Olivier Stasse",
-        "Philippe Souères"
-      ],
-      "abstract": "Humanoid policies are often trained with the manufacturer's (CAD) model, which differs from the robot. Classical exciting trajectories fix the duration and optimize a global criterion. We instead bound the accuracy and the coupling of each parameter, and the duration becomes the result. We minimize it by column generation over brief collision-free minimum-time motions. The certificate is checked before the experiment, for a rigid model and a reference noise. On a simulated Unitree H1-2, certified trajectories last 74 s for an arm and 24 s for the legs, at most half as long as literature designs, even with the same prior on the products of inertia of the legs. On the robot, a leg design that misses the coupling bound gives a model about 20% worse, while one that meets the certificate predicts as well as ours from a longer motion. Our identified model, with flexible joints and load-dependent friction, divides the torque error of the CAD model by four on the arm and two on the legs on exciting motions. Over 60 robot runs, imitation policies trained with a model identified this way rather than the CAD one drift less, track the base velocity better and use less mechanical work. Their joint angle errors grow by at most 0.2 degrees. Under the same generic randomization, the effort and base velocity gains remain. For each of the 14 measures, the identified simulator is closer to the robot in at least two thirds of the runs. Model and code: https://gepetto.github.io/robot-motion/certified-sysid/",
-      "abstract_source": "https://arxiv.org/abs/2612.33252",
-      "arxiv_id": "2612.33252",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.33252",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "https://gepetto.github.io/robot-motion/certified-sysid/",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 105,
-        "core": [
-          "humanoid",
-          "unitree h1"
-        ],
-        "task": [],
-        "body": [],
-        "method": [
-          "sim to real"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.33252"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -4746,59 +4820,6 @@
         "https://doi.org/10.1109/iros61738.2026.11776132"
       ],
       "carried_over_since": "2026-11-24",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-22"
-    },
-    {
-      "title": "PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries",
-      "authors": [
-        "Yuzhi Jiang",
-        "Yujun Liang",
-        "Junhao Li",
-        "Zeru Zhao",
-        "Aoyang Li",
-        "Han Ding",
-        "Lijun Zhu"
-      ],
-      "abstract": "Iterative self-augmentation aims to expand a humanoid motion library from existing recordings without new capture, yet two challenges complicate selection and evaluation: synthetic motions must be feasible, challenging, and non-redundant to earn practice time, while extra updates on a fixed library alone continue to improve tracking and confound library growth with continued training. We introduce the Policy-Aware Coverage Expansion Method (PACEM) and evaluate it against a matched-budget continuation control on a simulated Unitree G1. PACEM generates a pool of quality-checked retimed and mirrored references. In each round, it screens the pool with the current policy to retain motions that remain trackable across multi-offset rollouts and do not exceed the upper return threshold from the first frame, and ranks candidates by combining tracking difficulty with coverage gain for underrepresented short motion patterns measured by a frozen motion encoder, adding 48,000 frames from 60 distinct recording directories. Across five rounds and two seeds, where each paired control starts from the same checkpoint and receives identical training environment steps and optimization updates on the original library, mean observed tracking return on 136 AMASS clips improves over the preceding round in eight of ten seed-round comparisons, but exceeds the matched control in only three. Both seeds lead in round three yet fall behind in rounds four and five. In round five, each completes one extra AMASS clip but earns lower return on jointly completed clips. This round-three lead and round-five deficit persist on 1,200 stress-test clips under equal recording-directory weighting, showing that at a matched training budget, expansion provides only a temporary advantage over continued training.",
-      "abstract_source": "https://arxiv.org/abs/2612.32191",
-      "arxiv_id": "2612.32191",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.32191",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "8 pages, 6 figures, 4 tables",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 105,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [],
-        "body": [],
-        "method": [
-          "amass"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.32191"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -6180,6 +6201,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.31958"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -7696,6 +7718,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.31680"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -10095,6 +10118,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.33284"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -11969,6 +11993,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.34482"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -14572,6 +14597,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.34237"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -19454,6 +19480,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.34405"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -19593,6 +19620,62 @@
       "dedupe_note": "",
       "seen_on": "2026-12-22",
       "carried_over_since": "2026-09-03"
+    },
+    {
+      "title": "ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation",
+      "authors": [
+        "Aocheng Luo",
+        "Shaoan Wang",
+        "Shihan Kong",
+        "Xiheng Yu",
+        "Yifei Wang",
+        "Xingyu Chen",
+        "Dongyue Li",
+        "Weixin Wang",
+        "Tingxiang Fan",
+        "Junzhi Yu"
+      ],
+      "abstract": "Online reinforcement learning (RL) has emerged as an effective approach to improving vision-and-language navigation beyond imitation learning. However, extending RL to multiple navigation tasks can undermine the performance of individual tasks. Empirically, a policy trained jointly on instruction following, object goal navigation and embodied visual tracking underperforms its single-task counterparts. To address this, we present ConfluxNav, a framework that decouples task specialization from policy unification. We first train a dedicated RL specialist for each task family and subsequently distill their expertise into a single generalist through multi-teacher on-policy distillation (MOPD). Each specialist provides supervision on trajectories generated by the student itself. Across three representative benchmarks (R2R, MP3D, and EVT-Bench DT), RL lifts mean success rate from 63.3% under supervised fine-tuning to 76.0% for the specialists, and the 4B generalist retains 75.8%, 1.6 points above multi-task RL. With panoramic RGB input, it achieves state-of-the-art success rates on eight of ten public benchmarks. The 2B and 0.8B students gain 13.6 and 11.7 points over supervised fine-tuning and 1.1 and 3.1 points over multi-task RL. Real-world experiments demonstrate transfer across quadruped and humanoid robots. These results highlight specialization followed by distillation as an effective strategy for learning generalist navigation policies across model scales.",
+      "abstract_source": "https://arxiv.org/abs/2612.34907",
+      "arxiv_id": "2612.34907",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.34907",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "18 pages, 10 figures, 9 tables. Aocheng Luo and Shaoan Wang contributed equally. Shaoan Wang led the project. Tingxiang Fan and Junzhi Yu are the corresponding authors. Project page at https://luoac.github.io/ConfluxNav-web/",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 102,
+        "core": [
+          "humanoid",
+          "humanoid robots"
+        ],
+        "task": [],
+        "body": [],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [
+          "quadruped"
+        ],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.34907"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
     },
     {
       "title": "Cost of Transport Analysis of Capture Point-Based Balancing Strategies for a Payload-Bearing Humanoid",
@@ -24332,6 +24415,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.31531"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -24489,6 +24573,62 @@
       ],
       "urls": [
         "https://arxiv.org/abs/2612.33612"
+      ],
+      "carried_over_since": "2026-12-22",
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
+    },
+    {
+      "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+      "authors": [
+        "Jing Liu",
+        "Toshiaki Koike-Akino",
+        "Ye Wang",
+        "Alexander Schperberg",
+        "Kei Suzuki",
+        "Pu Wang",
+        "Moitreya Chatterjee",
+        "Daniel Nikovski"
+      ],
+      "abstract": "Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent memory they can learn from experience without weight updates. We applied such agents to a humanoid task: rotating a face-down tabletop on a bench while keeping it flat and supported. In our run, AMP with generated fixed skills turned the tabletop 21$^\\circ$ of the required 90$^\\circ$, and AMP with adaptive skills learned from nine trials of experience reached 57$^\\circ$ in its tenth trial, with 96.3% of the tabletop on the bench. We ask whether a single human teleoperation demonstration can help an agent master the needed skills effectively and efficiently, and go beyond imitating it. We propose Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration (AALS-1T): after the initial attempt with fixed skills fails, a skill-learning agent finds the missing skills, looks for them in one demonstration, micro-practices each skill separately in simulation from states it chooses, and then refines the composed skill, as tools/skills for the agentic manipulation policy, through curriculum learning on the whole task: e.g., first efficacy & efficiency, then safety, then robustness to the initial state. In the tabletop rotation experiment, AALS-1T consistently outperformed the baselines in rotation accuracy, reaching the target orientation from all seven tested starting orientations with the entire tabletop on the bench at the end of each run. The learned skills also generalize to unpracticed reverse-direction rotation target.",
+      "abstract_source": "https://arxiv.org/abs/2612.35284",
+      "arxiv_id": "2612.35284",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.35284",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "Preliminary Version",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 101,
+        "core": [
+          "humanoid"
+        ],
+        "task": [],
+        "body": [],
+        "method": [
+          "teleoperation"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [
+          "tabletop"
+        ],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.35284"
       ],
       "dedupe": "new",
       "dedupe_note": "",
@@ -25061,6 +25201,59 @@
       "seen_on": "2026-12-22"
     },
     {
+      "title": "Self-Fulfilling Views: Robot Policies Act Where They Look, Not on What They See",
+      "authors": [
+        "Chongyi Wang",
+        "Jianing Liang",
+        "Jiacheng Qv",
+        "Jiarui Zhu",
+        "Xiaoting Ye",
+        "Hengyang Zhou",
+        "Yipeng Yu",
+        "Jian Huang"
+      ],
+      "abstract": "A robot that chooses where to look can mistake its own prediction for visual evidence. Because the expert's next action guides the training view, a policy can learn to act where it looks. At deployment, the policy can take its own choice of where to look as evidence of the target's location, creating a self-fulfilling view. After we swap a red target block with a blue one, a Unitree G1-D reaches toward blue in 19 of 20 trials with the zoom fixed on red's former location. Rerunning its localizer finds red within 14 mm on every post-swap image. In simulated button swaps, RVT-2 and SAM2Act press the distractor first in all 480 trials, whereas re-aiming on the same images reverses every first press. We create anchor conflict by aiming some training views at a distractor while preserving the expert's action. This raises red-block placements on the G1-D from 4 to 19 of 20. With five camera updates left after a swap, See2Act's first-grasp errors fall from 78 to 4 in 360 trials. When close-ups are ambiguous and initial guesses reliable, benchmarks can reward copying because false switches outnumber corrections. For similar-colored bulbs, we predict a break-even error rate of 38.4% and estimate 37.7% on 160 new layouts. In RVT-2, breaking the zoom shortcut can shift reliance to the wrist camera, another view the robot controls, especially when training introduces conflict at gripper closure.",
+      "abstract_source": "https://arxiv.org/abs/2612.35085",
+      "arxiv_id": "2612.35085",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.35085",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "20 pages, 10 figures, 15 tables",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 101,
+        "core": [
+          "unitree g1"
+        ],
+        "task": [],
+        "body": [],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": [
+          "gripper"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.35085"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
+    },
+    {
       "title": "Symmetry in locomotor central pattern generators and animal gaits",
       "authors": [
         "No author provided"
@@ -25430,6 +25623,62 @@
         "https://arxiv.org/abs/2612.17195"
       ],
       "carried_over_since": "2026-12-11",
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
+    },
+    {
+      "title": "PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots",
+      "authors": [
+        "Yuchen Wang",
+        "Jiangtao Kong",
+        "Yandong Luo",
+        "Fujie Zhang",
+        "Xiaochang Li",
+        "Junzhou Chen",
+        "Hongjue Zhao",
+        "Tianyi Zhou",
+        "Chuhang Zou",
+        "Lu Gan",
+        "Huajie Shao"
+      ],
+      "abstract": "Online multitask reinforcement learning (RL) offers a promising way to generalist robot control. Recent methods have scaled online multitask RL to hundreds of tasks, but they still suffer from interference across heterogeneous tasks and rely on computationally expensive designs to stabilize value estimates. To address these limitations, we introduce PILOT, an efficient and stable off-policy actor-critic framework for online multitask RL across diverse robots. To tackle task interference, we propose novel Parallel Domain Critics (PDC), which group tasks by embodiment and task similarity and give each group its own critics to guide a shared actor. This design allows similar tasks to benefit from each other and avoids interference between heterogeneous tasks, thus improving sample efficiency. To further stabilize value estimation, we introduce a lightweight task-wise isotropic Gaussian regularizer that encourages a more balanced distribution of latent features. We also provide a theoretical analysis of this regularization. We evaluate PILOT on 200 continuous-control tasks of MMBench and on a 15-task robotics benchmark spanning humanoids, quadrupeds, and a robot arm. PILOT enables stable learning across a large number of heterogeneous tasks and substantially outperforms state-of-the-art baselines in both control performance and training efficiency. Notably, it reaches the final score of the best baseline with $4.0$--$4.8\\times$ fewer environment steps and $4.2$--$6.0\\times$ less wall-clock time.",
+      "abstract_source": "https://arxiv.org/abs/2612.34892",
+      "arxiv_id": "2612.34892",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.34892",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": null,
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 100,
+        "core": [
+          "humanoids"
+        ],
+        "task": [],
+        "body": [],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [
+          "quadrupeds"
+        ],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.34892"
+      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -28084,6 +28333,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.33991"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -29656,6 +29906,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.33989"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -32753,6 +33004,54 @@
       "seen_on": "2026-12-22"
     },
     {
+      "title": "Vision-Aided IMU Calibrator: Robust On-body IMU Calibration from a Single Video",
+      "authors": [
+        "Dominik Hollidt",
+        "Christian Holz"
+      ],
+      "abstract": "Inertial motion capture depends on expressing each IMU's orientations and accelerations in a shared world frame and knowing how each sensor is rotated relative to the body segment it is attached to. However, in practice, this requires careful placement and manual calibration routines (T-Pose) that do not scale to arbitrary sensor sets or in-the-wild use. We present VAIC, a visual-inertial calibration method that uses a few seconds of monocular video of arbitrary user motion plus uncalibrated IMU streams to jointly recover (1) each sensor's body location (as a vertex on an SMPL mesh), (2) its sensor-to-body mounting rotation, and (3) the global reference alignment to the world frame. Our method operates without predefined poses, fixed sensor configurations, or pre-calibrated hardware. Instead, we treat calibration as an optimization problem: from video-based SMPL recovery, VAIC searches for the sensor-to-vertex alignment that best explains the measured IMU signals given these vertex kinematics. Evaluated on TotalCapture (13 IMUs), VAIC localizes sensors with 95.9% correct bone assignment and 5.8 cm positional RMSE (97.9% and 5.1 cm when excluding low-excitation motions), and achieves up to 15.5° end-to-end orientation error, which outperforms all classical calibration methods such as T-Pose or walking-based calibration. When sensor positions are known, VAIC improves over T-Pose calibration, reduces body mounting error by 5.3°, and lowers overall body-orientation error. These results suggest a practical path toward plug-and-play inertial motion capture, providing reliable cold-start calibration that can also initialize or complement downstream continuous tracking systems. The code is released at: https://siplab.org/projects/vaic",
+      "abstract_source": "https://arxiv.org/abs/2612.35134",
+      "arxiv_id": "2612.35134",
+      "doi": "10.1145/3829340.3842338",
+      "paper_url": "https://arxiv.org/abs/2612.35134",
+      "venue": "arXiv",
+      "venue_hint": "SIGGRAPH Asia 2026 Conference Papers (SA Conference Papers '26), December 01-04, 2026, Kuala Lumpur, Malaysia, ACM",
+      "arxiv_comment": "Project Page: [https://siplab.org/projects/vaic]",
+      "publication_status": "published",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.CV",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "axis-a+b",
+        "why": "a full body, and our method vocabulary",
+        "score": 53,
+        "core": [],
+        "task": [],
+        "body": [
+          "walking"
+        ],
+        "method": [
+          "motion capture",
+          "smpl"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.35134"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-22"
+    },
+    {
       "title": "Allocentric teleoperation for variable perspective multirobot coordination",
       "authors": [
         "Constantin Uhde",
@@ -32948,6 +33247,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.31964"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -34095,6 +34395,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.34071"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -34744,6 +35045,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.33332"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -36520,6 +36822,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.34176"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
@@ -49440,6 +49743,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.34431"
       ],
+      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-22"
