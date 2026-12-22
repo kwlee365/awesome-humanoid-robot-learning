@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-21",
+  "generated_on": "2026-12-22",
   "note": "Ambiguous findings for a human to resolve. Automation never edits or deletes these entries on its own.",
   "findings": [
     {
@@ -8051,24 +8051,13 @@
       "detected_on": "2026-12-20"
     },
     {
-      "kind": "cross-section-listing",
-      "reason": "same paper listed in several sections - keep only if it is a major contribution to each",
-      "items": [
-        {
-          "key": "loco-manipulation-and-whole-body-control::predictive-sampling-real-time-behaviour-synthesis-with-mujoco",
-          "title": "Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo",
-          "category": "Loco-Manipulation and Whole-Body-Control",
-          "date": "2022-12",
-          "line": "- [arXiv 2022.12](https://arxiv.org/abs/2212.00541), Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo"
-        },
-        {
-          "key": "sampling-based-mpc::predictive-sampling-real-time-behaviour-synthesis-with-mujoco",
-          "title": "Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo",
-          "category": "Sampling-based MPC",
-          "date": "2022-12",
-          "line": "- [arXiv 2022.12](https://arxiv.org/abs/2212.00541), Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo"
-        }
-      ],
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-21 AM run: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete; venue-only candidates unreviewed. 8 arXiv candidates read via arXiv API (6 added, 2 rejected/held).",
+      "detected_on": "2026-12-21"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-21 PM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; those months are not marked swept for that channel. arXiv and Crossref were complete, so venue-only papers indexed only by OpenAlex may be missed.",
       "detected_on": "2026-12-21"
     },
     {
@@ -8090,7 +8079,28 @@
           "line": "- [arXiv 2022.12](https://arxiv.org/abs/2212.00541), Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
+    },
+    {
+      "kind": "cross-section-listing",
+      "reason": "same paper listed in several sections - keep only if it is a major contribution to each",
+      "items": [
+        {
+          "key": "loco-manipulation-and-whole-body-control::predictive-sampling-real-time-behaviour-synthesis-with-mujoco",
+          "title": "Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo",
+          "category": "Loco-Manipulation and Whole-Body-Control",
+          "date": "2022-12",
+          "line": "- [arXiv 2022.12](https://arxiv.org/abs/2212.00541), Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo"
+        },
+        {
+          "key": "sampling-based-mpc::predictive-sampling-real-time-behaviour-synthesis-with-mujoco",
+          "title": "Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo",
+          "category": "Sampling-based MPC",
+          "date": "2022-12",
+          "line": "- [arXiv 2022.12](https://arxiv.org/abs/2212.00541), Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo"
+        }
+      ],
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8111,7 +8121,7 @@
           "line": "- [arXiv 2024.03](https://arxiv.org/abs/2403.04436) / IROS 2024, Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation, [website](https://human2humanoid.com/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8132,7 +8142,7 @@
           "line": "- [arXiv 2024.03](https://arxiv.org/abs/2403.04436) / IROS 2024, Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation, [website](https://human2humanoid.com/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8153,7 +8163,7 @@
           "line": "- 🌟 [arXiv 2024.06](https://arxiv.org/abs/2406.10454), HumanPlus: Humanoid Shadowing and Imitation from Humans, [website](https://humanoid-ai.github.io/) / [code](https://github.com/MarkFzp/humanplus)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8174,7 +8184,7 @@
           "line": "- 🌟 [arXiv 2024.06](https://arxiv.org/abs/2406.10454), HumanPlus: Humanoid Shadowing and Imitation from Humans, [website](https://humanoid-ai.github.io/) / [code](https://github.com/MarkFzp/humanplus)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8195,7 +8205,7 @@
           "line": "- 🌟 [arXiv 2024.06](https://arxiv.org/abs/2406.08858), OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning, [website](https://omni.human2humanoid.com/) / [code](https://github.com/LeCAR-Lab/human2humanoid)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8216,7 +8226,7 @@
           "line": "- 🌟 [arXiv 2024.06](https://arxiv.org/abs/2406.08858), OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning, [website](https://omni.human2humanoid.com/) / [code](https://github.com/LeCAR-Lab/human2humanoid)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8237,7 +8247,7 @@
           "line": "- [arXiv 2024.09](https://arxiv.org/abs/2409.15610) / ICRA 2025, Full-Order Sampling-Based MPC for Torque-Level Locomotion Control via Diffusion-Style Annealing"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8258,7 +8268,7 @@
           "line": "- [arXiv 2024.09](https://arxiv.org/abs/2409.15610) / ICRA 2025, Full-Order Sampling-Based MPC for Torque-Level Locomotion Control via Diffusion-Style Annealing"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8279,7 +8289,7 @@
           "line": "- [arXiv 2024.12](https://arxiv.org/abs/2412.07773) / ICRA 2025, Mobile-TeleVision: Predictive Motion Priors for Humanoid Whole-Body Control"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8300,7 +8310,7 @@
           "line": "- [arXiv 2024.12](https://arxiv.org/abs/2412.07773) / ICRA 2025, Mobile-TeleVision: Predictive Motion Priors for Humanoid Whole-Body Control"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8321,7 +8331,7 @@
           "line": "- 🌟 [arXiv 2025.02](https://arxiv.org/abs/2502.13013), HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit, [code](https://github.com/OpenRobotLab/OpenHomie)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8342,7 +8352,7 @@
           "line": "- 🌟 [arXiv 2025.02](https://arxiv.org/abs/2502.13013), HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit, [code](https://github.com/OpenRobotLab/OpenHomie)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8363,7 +8373,7 @@
           "line": "- [arXiv 2025.02](https://arxiv.org/abs/2502.03132), **SPARK**: A Toolbox for Safe Humanoid Autonomy and Teleoperation, [website](https://intelligent-control-lab.github.io/spark/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8384,7 +8394,7 @@
           "line": "- [arXiv 2025.02](https://arxiv.org/abs/2502.03132), **SPARK**: A Toolbox for Safe Humanoid Autonomy and Teleoperation, [website](https://intelligent-control-lab.github.io/spark/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8405,7 +8415,7 @@
           "line": "- [arXiv 2025.05](https://arxiv.org/abs/2505.02833), TWIST: Teleoperated Whole-Body Imitation System"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8426,7 +8436,7 @@
           "line": "- [arXiv 2025.05](https://arxiv.org/abs/2505.02833), TWIST: Teleoperated Whole-Body Imitation System"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "probable-duplicate",
@@ -8447,7 +8457,7 @@
           "line": "- arXiv 2025.06, General Motion Tracking for Humanoid Whole-Body Control, [website](https://gmt-humanoid.github.io/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "probable-duplicate",
@@ -8468,7 +8478,7 @@
           "line": "- [arXiv 2025.10](https://taohuang13.github.io/adamimic.github.io/), AdaMimic: Towards Adaptable Humanoid Control via Adaptive Motion Tracking"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8489,7 +8499,7 @@
           "line": "- [arXiv 2025.11](https://arxiv.org/abs/2511.18509), SafeFall: Learning Protective Control for Humanoid Robots"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8510,7 +8520,7 @@
           "line": "- [arXiv 2025.11](https://arxiv.org/abs/2511.18509), SafeFall: Learning Protective Control for Humanoid Robots"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8531,7 +8541,7 @@
           "line": "- [arXiv 2025.11](https://arxiv.org/abs/2511.02832) / ICRA 2026, TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8552,7 +8562,7 @@
           "line": "- [arXiv 2025.11](https://arxiv.org/abs/2511.02832) / ICRA 2026, TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8573,7 +8583,7 @@
           "line": "- [arXiv 2025.11](https://arxiv.org/abs/2511.07407) / ICRA 2026, Unified Humanoid Fall-Safety Policy from a Few Demonstrations"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8594,7 +8604,7 @@
           "line": "- [arXiv 2025.11](https://arxiv.org/abs/2511.07407) / ICRA 2026, Unified Humanoid Fall-Safety Policy from a Few Demonstrations"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8615,7 +8625,7 @@
           "line": "- [arXiv 2026.02](https://arxiv.org/abs/2602.08594), MOSAIC: Bridging the Sim-to-Real Gap in Generalist Humanoid Motion Tracking and Teleoperation with Rapid Residual Adaptation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8636,7 +8646,7 @@
           "line": "- [arXiv 2026.02](https://arxiv.org/abs/2602.08594), MOSAIC: Bridging the Sim-to-Real Gap in Generalist Humanoid Motion Tracking and Teleoperation with Rapid Residual Adaptation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8657,7 +8667,7 @@
           "line": "- [arXiv 2026.02](https://arxiv.org/abs/2602.16511) / RA-L 2026, VIGOR: Visual Goal-In-Context Inference for Unified Humanoid Fall Safety"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8678,7 +8688,7 @@
           "line": "- [arXiv 2026.02](https://arxiv.org/abs/2602.16511) / RA-L 2026, VIGOR: Visual Goal-In-Context Inference for Unified Humanoid Fall Safety"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8699,7 +8709,7 @@
           "line": "- [arXiv 2026.02](https://arxiv.org/abs/2602.00401), ZEST: Zero-shot Embodied Skill Transfer for Athletic Robot Control"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8720,7 +8730,7 @@
           "line": "- [arXiv 2026.02](https://arxiv.org/abs/2602.00401), ZEST: Zero-shot Embodied Skill Transfer for Athletic Robot Control"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8741,7 +8751,7 @@
           "line": "- [arXiv 2026.03](https://arxiv.org/abs/2603.08619), Embedding Classical Balance Control Principles in Reinforcement Learning for Humanoid Recovery"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8762,7 +8772,7 @@
           "line": "- [arXiv 2026.03](https://arxiv.org/abs/2603.08619), Embedding Classical Balance Control Principles in Reinforcement Learning for Humanoid Recovery"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8783,7 +8793,7 @@
           "line": "- [arXiv 2026.07](https://arxiv.org/abs/2607.28623), PAC-MAN: Perception-Aware CBF-RL for Whole-Body Safety in Humanoid Dodgeball, [website](https://lzyang2000.github.io/perceptive_cbf_rl/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8804,7 +8814,7 @@
           "line": "- [arXiv 2026.07](https://arxiv.org/abs/2607.28623), PAC-MAN: Perception-Aware CBF-RL for Whole-Body Safety in Humanoid Dodgeball, [website](https://lzyang2000.github.io/perceptive_cbf_rl/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8825,7 +8835,7 @@
           "line": "- [arXiv 2026.08](https://arxiv.org/abs/2608.19443), Hybrid Feedback Sampling for Sample-Efficient Model Predictive Control"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8846,7 +8856,7 @@
           "line": "- [arXiv 2026.08](https://arxiv.org/abs/2608.19443), Hybrid Feedback Sampling for Sample-Efficient Model Predictive Control"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8867,7 +8877,7 @@
           "line": "- [arXiv 2026.08](https://arxiv.org/abs/2608.10220), Whole-Body Planning for Humanoids Navigating Confined Spaces via Self-Collision Avoidance References"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8888,7 +8898,7 @@
           "line": "- [arXiv 2026.08](https://arxiv.org/abs/2608.10220), Whole-Body Planning for Humanoids Navigating Confined Spaces via Self-Collision Avoidance References"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8909,7 +8919,7 @@
           "line": "- [RiTA 2025](https://hal.science/hal-05072198), Learning to Walk with Hybrid Serial-Parallel Linkages: a Case Study on the Kangaroo Robot"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8930,7 +8940,7 @@
           "line": "- [arXiv 2025.05](https://arxiv.org/abs/2505.11494) / IROS 2025, SHIELD: Safety on Humanoids via CBFs In Expectation on Learned Dynamics"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8951,7 +8961,7 @@
           "line": "- [arXiv 2025.05](https://arxiv.org/abs/2505.11494) / IROS 2025, SHIELD: Safety on Humanoids via CBFs In Expectation on Learned Dynamics"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8972,7 +8982,7 @@
           "line": "- [arXiv 2025.08](https://arxiv.org/abs/2508.07611), End-to-End Humanoid Robot Safe and Comfortable Locomotion Policy"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -8993,7 +9003,7 @@
           "line": "- [arXiv 2025.08](https://arxiv.org/abs/2508.07611), End-to-End Humanoid Robot Safe and Comfortable Locomotion Policy"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9014,7 +9024,7 @@
           "line": "- [arXiv 2025.08](https://arxiv.org/abs/2508.11129) / Humanoids 2025, Geometry-Aware Predictive Safety Filters on Humanoids"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9035,7 +9045,7 @@
           "line": "- [arXiv 2025.08](https://arxiv.org/abs/2508.11129) / Humanoids 2025, Geometry-Aware Predictive Safety Filters on Humanoids"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9056,7 +9066,7 @@
           "line": "- [arXiv 2025.11](https://arxiv.org/abs/2511.19204) / ICRA 2026, Reference-Free Sampling-Based Model Predictive Control"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9077,7 +9087,7 @@
           "line": "- [arXiv 2025.11](https://arxiv.org/abs/2511.19204) / ICRA 2026, Reference-Free Sampling-Based Model Predictive Control"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9098,7 +9108,7 @@
           "line": "- 🌟 [arXiv 2024.07](https://arxiv.org/abs/2407.03162) / IROS 2025, Bunny-VisionPro: Real-Time Bimanual Dexterous Teleoperation for Imitation Learning, [website](https://dingry.github.io/projects/bunny_visionpro.html) / [code](https://github.com/Dingry/BunnyVisionPro)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9119,7 +9129,7 @@
           "line": "- 🌟 [arXiv 2024.07](https://arxiv.org/abs/2407.03162) / IROS 2025, Bunny-VisionPro: Real-Time Bimanual Dexterous Teleoperation for Imitation Learning, [website](https://dingry.github.io/projects/bunny_visionpro.html) / [code](https://github.com/Dingry/BunnyVisionPro)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9140,7 +9150,7 @@
           "line": "- 🌟 [arXiv 2024.07](https://arxiv.org/abs/2407.01512), Open-TeleVision: Teleoperation with Immersive Active Visual Feedback, [website](https://robot-tv.github.io/) / [code](https://github.com/OpenTeleVision/TeleVision)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9161,7 +9171,7 @@
           "line": "- 🌟 [arXiv 2024.07](https://arxiv.org/abs/2407.01512), Open-TeleVision: Teleoperation with Immersive Active Visual Feedback, [website](https://robot-tv.github.io/) / [code](https://github.com/OpenTeleVision/TeleVision)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9182,7 +9192,7 @@
           "line": "- 🌟 [arXiv 2024.08](https://arxiv.org/abs/2408.11805), ACE: A Cross-Platform Visual-Exoskeletons System for Low-Cost Dexterous Teleoperation, [website](https://ace-teleop.github.io/) / [code](https://github.com/ACETeleop/ACETeleop)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9203,7 +9213,7 @@
           "line": "- 🌟 [arXiv 2024.08](https://arxiv.org/abs/2408.11805), ACE: A Cross-Platform Visual-Exoskeletons System for Low-Cost Dexterous Teleoperation, [website](https://ace-teleop.github.io/) / [code](https://github.com/ACETeleop/ACETeleop)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9224,7 +9234,7 @@
           "line": "- 🌟 [arXiv 2024.10](https://arxiv.org/abs/2410.10803) / IROS 2025, Generalizable Humanoid Manipulation with 3D Diffusion Policies, [website](https://humanoid-manipulation.github.io/) / [code](https://github.com/YanjieZe/Improved-3D-Diffusion-Policy)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "repeated-project-link",
@@ -9245,7 +9255,7 @@
           "line": "- 🌟 [arXiv 2024.10](https://arxiv.org/abs/2410.10803) / IROS 2025, Generalizable Humanoid Manipulation with 3D Diffusion Policies, [website](https://humanoid-manipulation.github.io/) / [code](https://github.com/YanjieZe/Improved-3D-Diffusion-Policy)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9266,7 +9276,7 @@
           "line": "- [arXiv 2025.10](https://arxiv.org/abs/2510.08807) / ICRA 2026, Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9287,7 +9297,7 @@
           "line": "- [arXiv 2026.08](https://arxiv.org/abs/2608.07573), Projection-Retraction MPPI: Exact Constraint-Manifold Control for Manipulators, [website](https://rcilab.github.io/prmppi)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "cross-section-listing",
@@ -9308,7 +9318,7 @@
           "line": "- [arXiv 2026.08](https://arxiv.org/abs/2608.07573), Projection-Retraction MPPI: Exact Constraint-Manifold Control for Manipulators, [website](https://rcilab.github.io/prmppi)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9320,7 +9330,7 @@
           "line": "- [github](https://github.com/TetherIA/aero-hand-open/tree/main), Aero Hand Open"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9332,7 +9342,7 @@
           "line": "- [website](https://bytewrist.github.io/), ByteWrist: A Parallel Robotic Wrist Enabling Flexible and Anthropomorphic Motion for Confined Spaces"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9344,7 +9354,7 @@
           "line": "- [website](https://dexwrist.csail.mit.edu/), DexWrist: A Robotic Wrist for Constrained and Dynamic Manipulation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9356,7 +9366,7 @@
           "line": "- [github](https://github.com/MuShibo/Micro-Wheeled_leg-Robot), Micro-Wheeled_leg-Robot"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9373,7 +9383,7 @@
           "line": "- 2024.11, Zeroth Bot, [Github](https://github.com/zeroth-robotics/zeroth-bot)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "code-without-star",
@@ -9385,7 +9395,7 @@
           "line": "- 2024.11, Zeroth Bot, [Github](https://github.com/zeroth-robotics/zeroth-bot)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9397,7 +9407,7 @@
           "line": "- [arXiv 2026.10](https://arxiv.org/abs/2611.00193), Anchor 1: Precise and Stable Humanoid Control for Whole-Body Manipulation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "star-without-code",
@@ -9409,7 +9419,7 @@
           "line": "- 🌟 [arXiv 2025.03](https://arxiv.org/abs/2503.05652), BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities, [websie](https://behavior-robot-suite.github.io/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9421,7 +9431,7 @@
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.23872), DUET: Decoupled Upper- and Lower-Body Execution for Task-Agnostic Humanoid Loco-Manipulation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9438,7 +9448,7 @@
           "line": "- 🌟 [arXiv 2026.03](https://arxiv.org/abs/2603.08961v1), FAME: Force-Adaptive RL for Expanding the Manipulation Envelope of a Full-Scale Humanoid, [website](https://fame10.github.io/Fame/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "star-without-code",
@@ -9450,7 +9460,7 @@
           "line": "- 🌟 [arXiv 2026.03](https://arxiv.org/abs/2603.08961v1), FAME: Force-Adaptive RL for Expanding the Manipulation Envelope of a Full-Scale Humanoid, [website](https://fame10.github.io/Fame/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9462,7 +9472,7 @@
           "line": "- [arXiv 2026.05](https://arxiv.org/abs/2606.00252), HOIST: Humanoid Optimized with Imitation and Sample-efficient Tuning for Manipulating Suspended Loads"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9474,7 +9484,7 @@
           "line": "- 🌟 [arXiv 2026.09](https://arxiv.org/abs/2610.00198), HumanoidTTT: Test-Time Capability Reuse for Efficient Humanoid Control, [website](https://aigeeksgroup.github.io/HumanoidTTT) / [code](https://github.com/AIGeeksGroup/HumanoidTTT)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9486,7 +9496,7 @@
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.23894), Language-Forcing: Advancing Humanoid Loco-Manipulation via Semantic Alignment of Whole-Body World Action Models"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9503,7 +9513,7 @@
           "line": "- [arXiv 2026.03](https://arxiv.org/abs/2603.12263), Ψ₀: An Open Foundation Model Towards Universal Humanoid Loco-Manipulation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "star-without-code",
@@ -9515,7 +9525,7 @@
           "line": "- 🌟 [website 2026.03](https://zzk273.github.io/LATENT/), LATENT: Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9527,7 +9537,7 @@
           "line": "- [arXiv 2026.10](https://arxiv.org/abs/2611.01197), Learning Agile Humanoid Dodgeball with Onboard Monocular Vision"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9544,7 +9554,7 @@
           "line": "- [arXiv 2025.12](https://opendrivelab.com/WholeBodyVLA/static/pdf/WholeBodyVLA.pdf), WholeBodyVLA: Towards Unified Latent VLA for Whole-body Loco-manipulation Control"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9556,7 +9566,7 @@
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.00823), Reactive Humanoid Multi-Contact Using Learned Stability Models"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9573,7 +9583,7 @@
           "line": "- [arXiv 2025.10](https://arxiv.org/abs/2509.20322), VisualMimic: Visual Humanoid Loco-Manipulation via Motion Tracking and Generation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "star-without-code",
@@ -9585,7 +9595,7 @@
           "line": "- 🌟 [arXiv 2025.06](https://arxiv.org/abs/2506.04147), SLAC: Simulation-Pretrained Latent Action Space for Whole-Body Real-World Reinforcement Learning, [websie](https://robo-rl.github.io/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9597,7 +9607,7 @@
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.00438), Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9609,7 +9619,7 @@
           "line": "- [arXiv 2026.11](https://arxiv.org/abs/2612.00188), Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9621,7 +9631,7 @@
           "line": "- [arXiv 2025.10](https://arxiv.org/abs/2509.20322), VisualMimic: Visual Humanoid Loco-Manipulation via Motion Tracking and Generation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9633,7 +9643,7 @@
           "line": "- [arXiv 2026.10](https://arxiv.org/abs/2611.00951), Why Koopman Structure Does Not Help Differentiable World Models for Humanoid Whole-Body Tracking"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9645,7 +9655,7 @@
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.23879), Adaptive Rejection of Unknown Hybrid Sinusoidal Disturbances with Application to Humanoid Walking under Unknown Ground Motion"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9657,7 +9667,7 @@
           "line": "- [arXiv 2026.05](https://arxiv.org/abs/2606.00637) / RA-L 2026, Global-Local Attention Decomposition for Terrain Encoding in Humanoid Perceptive Locomotion"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9674,7 +9684,7 @@
           "line": "- [arXiv 2025.10](https://arxiv.org/abs/2510.26236), PHUMA: Physically-Grounded Humanoid Locomotion Dataset"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9691,7 +9701,7 @@
           "line": "- [arXiv 2025.09](https://generalist-locomotion.github.io/), LocoFormer: Generalist Locomotion via Long-Context Adaptation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9703,7 +9713,7 @@
           "line": "- [website](https://co-training-lbm.github.io/), A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "code-without-star",
@@ -9715,7 +9725,7 @@
           "line": "- [arXiv 2025.07](https://arxiv.org/abs/2507.15597), Being-H0: Vision-Language-Action Pretraining from Large-Scale Human Videos, [website](https://beingbeyond.github.io/Being-H0/) / [code](https://github.com/BeingBeyond/Being-H0) / [model](https://huggingface.co/collections/BeingBeyond/being-h0-688dcc58cbd6b452f16bd7ec)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9732,7 +9742,7 @@
           "line": "- [Science Robotics 2026.01](https://www.science.org/doi/10.1126/scirobotics.ady2869), Visual-tactile pretraining and online multitask learning for humanlike manipulation dexterity"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9744,7 +9754,7 @@
           "line": "- [website](https://dreamzero0.github.io/), DreamZero: World Action Models are Zero-shot Policies"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "star-without-code",
@@ -9756,7 +9766,7 @@
           "line": "- 🌟 [arXiv 2026.03](https://arxiv.org/abs/2603.12260), HumDex: Humanoid Dexterous Manipulation Made Easy"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9768,7 +9778,7 @@
           "line": "- [website](https://lego-grasp.github.io/), Learning to Grasp Anything by Playing with Random Toys"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9785,7 +9795,7 @@
           "line": "- [arXiv 2025.08](https://arxiv.org/abs/2508.14466) / ICCV 2025, LookOut: Real-World Humanoid Egocentric Navigation"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9802,7 +9812,7 @@
           "line": "- arXiv 2025.07, LOVON: Legged Open-Vocabulary Object Navigator, [website](https://daojiepeng.github.io/LOVON/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9814,7 +9824,7 @@
           "line": "- 🌟 [arXiv 2025.12](https://arxiv.org/abs/2506.01046) / RA-L 2025, STATE-NAV: Stability-Aware Traversability Estimation for Bipedal Navigation on Rough Terrain, [code](https://github.com/yzwfromk/STATE-NAV)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9826,7 +9836,7 @@
           "line": "- 🌟 [arXiv 2021.08](https://arxiv.org/abs/2104.02180), AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control, [website](https://xbpeng.github.io/projects/AMP/index.html) / [code](https://github.com/xbpeng/DeepMimic)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9838,7 +9848,7 @@
           "line": "- 🌟 [arXiv 2022.08](https://arxiv.org/abs/2205.01906), ASE: Large-Scale Reusable Adversarial Skill Embeddings for Physically Simulated Characters, [website](https://xbpeng.github.io/projects/ASE/index.html) / [code](https://github.com/nv-tlabs/ASE/?tab=readme-ov-file)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9850,7 +9860,7 @@
           "line": "- 🌟 [arXiv 2018.08](https://arxiv.org/abs/1804.02717), DeepMimic: Example-Guided Deep Reinforcement Learning of Physics-Based Character Skills, [website](https://xbpeng.github.io/projects/DeepMimic/index.html) / [code](https://github.com/xbpeng/DeepMimic)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "star-without-code",
@@ -9862,7 +9872,7 @@
           "line": "- 🌟 [arXiv 2024.09](https://arxiv.org/abs/2409.14393), MaskedMimic: Unified Physics-Based Character Control Through Masked Motion Inpainting, [website](https://research.nvidia.com/labs/par/maskedmimic/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "star-without-code",
@@ -9874,7 +9884,7 @@
           "line": "- 🌟 [arXiv 2025.03](https://arxiv.org/abs/2503.19901) / CVPR 2025 Oral, TokenHSI: Unified Synthesis of Physical Human-Scene Interactions through Task Tokenization, [website](https://liangpan99.github.io/TokenHSI/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "star-without-code",
@@ -9886,7 +9896,7 @@
           "line": "- 🌟 [arXiv 2023.09](https://arxiv.org/abs/2309.07918), Unified Human-Scene Interaction via Prompted Chain-of-Contacts, [website](https://xizaoqu.github.io/unihsi/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "code-without-star",
@@ -9898,7 +9908,7 @@
           "line": "- arXiv 2024.12, **Genesis**: A Generative and Universal Physics Engine for Robotics and Beyond, [code](https://github.com/Genesis-Embodied-AI/Genesis) / [website](https://genesis-embodied-ai.github.io/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -9915,7 +9925,7 @@
           "line": "- 🌟 2025.01, MuJoCo Playground, [github](https://github.com/google-deepmind/mujoco_playground) / [website](https://playground.mujoco.org/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "star-without-code",
@@ -9927,7 +9937,7 @@
           "line": "- 🌟 [arXiv 2025.07](https://arxiv.org/abs/2507.00833), HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning, [website](https://openhumanoidgen.github.io/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "star-without-code",
@@ -9939,7 +9949,7 @@
           "line": "- 🌟 [arXiv 2024.12](https://arxiv.org/abs/2412.13211), **ManiSkill-HAB**: A Benchmark for Low-Level Manipulation in Home Rearrangement Tasks, [website](https://arth-shukla.github.io/mshab/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9951,7 +9961,7 @@
           "line": "- [website](https://gtsam.org/), GTSAM: Factor graphs for Sensor Fusion in Robotics"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9963,7 +9973,7 @@
           "line": "- [github](https://github.com/MIT-SPARK/Kimera), Kimera: an Open-Source Library for Real-Time Metric-Semantic Localization and Mapping"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -9975,7 +9985,7 @@
           "line": "- [arXiv 2017.05](https://arxiv.org/abs/1712.05873) / ICRA 2018, Legged Robot State-Estimation Through Combined Forward Kinematic and Preintegrated Contact Factors"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9987,7 +9997,7 @@
           "line": "- [github](https://github.com/UZ-SLAMLab/ORB_SLAM3), ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "undated-entry",
@@ -9999,7 +10009,7 @@
           "line": "- [github](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion), VINS-Fusion: An optimization-based multi-sensor state estimator"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -10016,7 +10026,7 @@
           "line": "- 🌟 [arXiv 2026.06](https://arxiv.org/abs/2606.03985), Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking, [code](https://github.com/GalaxyGeneralRobotics/Humanoid-GPT)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -10028,7 +10038,7 @@
           "line": "- [arXiv 2026.11](https://arxiv.org/abs/2612.00389), iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation, [website](https://camada-utfsm.github.io/icub-lerobot/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "out-of-order",
@@ -10045,7 +10055,7 @@
           "line": "- arXiv 2025.08, CHILD: Controller for Humanoid Imitation and Live Demonstration a Whole-Body Humanoid Teleoperation System, [website](https://uiuckimlab.github.io/CHILD-pages/)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "code-without-star",
@@ -10057,7 +10067,7 @@
           "line": "- [arXiv 2022.03](https://arxiv.org/abs/2203.06972), iCub3 Avatar System: Enabling Remote Fully-Immersive Embodiment of Humanoid Robots, [Science Robotics](https://www.science.org/doi/10.1126/scirobotics.adh3834) / [github](https://github.com/ami-iit/paper_dafarra_2024_science-robotics_icub3-avatar-system)"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "date-mismatch",
@@ -10069,17 +10079,12 @@
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.00718), Toward Humanoid Robots in Construction: A Teleoperation Feasibility Study"
         }
       ],
-      "detected_on": "2026-12-21"
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "discovery-channel-failure",
-      "reason": "2026-12-21 AM run: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete; venue-only candidates unreviewed. 8 arXiv candidates read via arXiv API (6 added, 2 rejected/held).",
-      "detected_on": "2026-12-21"
-    },
-    {
-      "kind": "discovery-channel-failure",
-      "reason": "2026-12-21 PM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; those months are not marked swept for that channel. arXiv and Crossref were complete, so venue-only papers indexed only by OpenAlex may be missed.",
-      "detected_on": "2026-12-21"
+      "reason": "2026-12-22 AM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; not marked swept for that channel. Semantic Scholar returned 429 in --refresh so 400 records were not checked for a venue. arXiv and Crossref were complete.",
+      "detected_on": "2026-12-22"
     },
     {
       "kind": "discovery-channel-failure",
