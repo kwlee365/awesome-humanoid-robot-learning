@@ -1554,6 +1554,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "2026-12-23 PM run: read arXiv abs page; egocentric human full-body motion reconstruction, no robot (human-motion section removed).",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-19 PM run: read arXiv abstract; real-to-sim digital-twin framework, humanoid incidental.",
       "arxiv_id": "2612.26114",
       "detected_on": "2026-12-19"
@@ -10233,6 +10239,11 @@
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.00718), Toward Humanoid Robots in Construction: A Teleoperation Feasibility Study"
         }
       ],
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-23 PM run: OpenAlex HTTP 401 again for 2026-12 and 2026-11; venue/long-tail coverage incomplete. Backfill paused (queue >400). Only 1 verified add this run; the 15-candidate clearing target was not met.",
       "detected_on": "2026-12-23"
     },
     {

@@ -11,17 +11,17 @@
     "openalex"
   ],
   "counts": {
-    "raw": 5554,
+    "raw": 5553,
     "relevant": 926,
     "merged": 1493,
-    "new": 1033,
-    "similar_to_listed": 5,
-    "already_listed": 455,
-    "carried_over": 1013
+    "new": 1015,
+    "similar_to_listed": 4,
+    "already_listed": 474,
+    "carried_over": 1038
   },
   "per_channel_raw": {
     "arxiv": 4596,
-    "crossref": 958
+    "crossref": 957
   },
   "failures": [
     {
@@ -256,120 +256,6 @@
         "https://doi.org/10.26233/heallink.tuc.105948"
       ],
       "carried_over_since": "2026-10-10",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
-      "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
-      "authors": [
-        "Jun Xue",
-        "Wei Zhang"
-      ],
-      "abstract": "We study how a single agent coordinates locomotion and manipulation on simulated bipedal humanoids and wheeled robots. Given onboard observations, GPT-6.3 Astra issues direct commands or writes programs that respond to sensor feedback. Across 10 simulation benchmarks, the agent passed 72 of 145 tasks (49.66%) with one seed per task and no vision-language-action policy. We used benchmark task predicates under local budgets and termination rules that differ from published protocols. Programs accounted for 96.0% of tool calls. In 5,315 action receipts, we found evidence contradicting at least one expected effect in 30 successful episodes. Conversely, 52 unsuccessful episodes included a verified effect. In a separate LocoMan study without programs or task skills, the model passed 3 of 6 trials with a balance controller. We compare successful transport with failed grasps to examine when contact timing, visual feedback and whole-body support matter.",
-      "abstract_source": "https://arxiv.org/abs/2612.35138",
-      "arxiv_id": "2612.35138",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.35138",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "Technical report, v1. 12 pages, 5 figures, 7 tables",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 111,
-        "core": [
-          "humanoid",
-          "humanoids",
-          "bipedal"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [
-          "locomotion",
-          "whole body",
-          "balance controller"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.35138"
-      ],
-      "carried_over_since": "2026-12-22",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
-      "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
-      "authors": [
-        "Hojune Kim",
-        "Vishal Subbiah",
-        "Kota Kondo",
-        "Evonne Johnson",
-        "Timothy Chen",
-        "Mac Schwager"
-      ],
-      "abstract": "Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction. Errors in 3D reconstruction and retargeting can shift the hands away from the demonstrated contacts, leaving the policy to rediscover how to grasp each object. We present Keep-In-Touch (KIT), which represents when and where the body contacts objects and the floor in a generated demonstration. The same contacts guide 3D human reconstruction, retargeting to a humanoid with dexterous hands, and policy learning through a differentiable world model of the robot and multiple objects. We evaluate KIT on three multi-object tasks, each learned from one generated video. The humanoid loads a box onto a wheeled carrier and moves the carrier by its handle. The retargeted hands meet the reference proximity and penetration criteria in over 99% of evaluated hand-frames. Successful delivery alone can conceal substantial differences in grasp fidelity. On the suitcase task, policies trained on KIT and OmniRetarget references both deliver the load in 98.1% of trials, yet only 92.5% and 17.2%, respectively, also reproduce the demonstrated grasps. Across all three tasks, KIT achieves 83.8-92.5% success. Removing contact supervision during training lowers success on all three tasks. KIT averages 2.7 GPU hours per policy. With the same number of simulator steps, PPO completes no deliveries in testing. In extended runs with modified settings, PPO first delivers both objects in validation after 10-18 times as many steps. We demonstrate all three tasks on a real Unitree G1 humanoid. Project website: https://hojjunekim.github.io/kit",
-      "abstract_source": "https://arxiv.org/abs/2612.37691",
-      "arxiv_id": "2612.37691",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.37691",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 111,
-        "core": [
-          "humanoid",
-          "unitree g1",
-          "g1 humanoid"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [],
-        "method": [
-          "retargeting",
-          "retargeted",
-          "human demonstrations",
-          "human video"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": [
-          "dexterous hands"
-        ]
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.37691"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -1603,63 +1489,6 @@
       "seen_on": "2026-12-23"
     },
     {
-      "title": "CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation",
-      "authors": [
-        "Tianjiao Liang",
-        "Yu Huang",
-        "Kexin Zhang",
-        "Chenghao Sun",
-        "Ziyang Dong",
-        "Xiaodong Zhang",
-        "Wenhao Cui",
-        "Honggang Qi",
-        "Ji Wang"
-      ],
-      "abstract": "Humanoid loco-manipulation extends robotic interaction beyond fixed workspaces, enabling everyday tasks that span multiple locations and stages. A task-level success rate alone cannot distinguish a wrong choice of destination from the loss of an object on the way there. Evaluating these failures requires specifying what information a decision depends on and what physical conditions each skill must satisfy. We introduce CoMeBench, a hierarchical benchmark for humanoid loco-manipulation that incorporates explicit planning and execution semantics. We formalize primitive skills as contracts and compose them into task graphs instantiated with concrete objects and scenes. Leveraging a human-supervised teleoperation pipeline in the G1-Dex1 embodiment, CoMeBench aggregates high-quality humanoid loco-manipulation data with three-camera images, keyframes, and fine-grained annotations. It comprises 2.8k trajectories and over 40 hours of data across 20 tasks in 3 categories, involving general loco-manipulation, memory-dependent behavior, and long-horizon execution. We evaluate 13 VLA and WAM policies on the Unitree G1, with 10 trials per policy on each of the 20 tasks. Skill contracts track valid progress toward completion, while task-specific measures record the first history-dependent decision and the fraction of goals achieved on long-horizon tasks. We expect CoMeBench to serve as a structured testbed for general-purpose humanoid loco-manipulation and support analysis of memory-dependent decisions and their physical execution.",
-      "abstract_source": "https://arxiv.org/abs/2612.36576",
-      "arxiv_id": "2612.36576",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.36576",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 107,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [],
-        "method": [
-          "teleoperation"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.36576"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "Design of Dancing Robot Based on Machine Vision",
       "authors": [
         "Junmei Gong",
@@ -2490,57 +2319,6 @@
       "seen_on": "2026-12-23"
     },
     {
-      "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
-      "authors": [
-        "Gio Huh",
-        "Cayden Gu",
-        "Takara E. Truong",
-        "Justin Gu",
-        "C. Karen Liu",
-        "Guy Tevet"
-      ],
-      "abstract": "We introduce HomeBody, a platform that enables humanoids to perform open-ended tasks in unfamiliar environments. Our method combines off-the-shelf frontier vision-language models (VLMs), self-collected scene context, and reusable robot skills to support generalization across tasks and environments without task-specific training or human intervention. HomeBody acquires spatial and semantic context through autonomous exploration and reconstruction. It draws on this understanding across tasks, composing robot skills for each goal and adapting its plan through execution feedback. We demonstrate this approach on a Unitree G1 through real-world tasks ranging from retrieving medicine for a person to continuously tidying a kitchen. Our experiments show that combining spatial and semantic context improves task completion and that our method generalizes more effectively to diverse, multi-step tasks than a vision-language-action baseline. Evaluating various VLMs also reveals a trade-off between task performance and inference cost. We open-source HomeBody so others can build on this platform to develop humanoids that explore unfamiliar environments and carry out open-ended tasks.",
-      "abstract_source": "https://arxiv.org/abs/2612.36163",
-      "arxiv_id": "2612.36163",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.36163",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 106,
-        "core": [
-          "humanoid",
-          "humanoids",
-          "unitree g1"
-        ],
-        "task": [],
-        "body": [],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.36163"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "Integration of Local Generative Language Models in Humanoid Robots: An Approach with the NAO Robot and DeepSeek-LLM",
       "authors": [
         "Vitor Amadeu Souza"
@@ -2853,75 +2631,6 @@
       "seen_on": "2026-12-23"
     },
     {
-      "title": "MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning",
-      "authors": [
-        "Zhouyingcheng Liao",
-        "Kaiyang Ji",
-        "Boran Wang",
-        "Jiting Liu",
-        "Zhen Yuan",
-        "Jun Ma",
-        "Yuyang Yang",
-        "Ruize Yang",
-        "Zijing Yang",
-        "Jianwei Feng",
-        "Yifan Wu",
-        "Huaijin Pi",
-        "Taku Komura",
-        "Wenjia Wang"
-      ],
-      "abstract": "Learning from human behavior is a scalable route toward dexterous, general-purpose embodied intelligence. However, turning human demonstrations into cross-embodiment robot policies requires capturing the full human-object-scene interaction in a unified metric frame and transferring it across morphologies, which remains challenging with a portable, marker-free setup. We present MiroHOI, a portable, low-cost human-to-robot system that closes this gap built from exocentric stereo cameras and one egocentric stereo camera. Our visual calibration ties the cameras into a single metric world frame without a checkerboard or marker rig, within which we reconstruct whole-body motion, object meshes and trajectories, and scene geometry. A retargeting algorithm then maps the reconstructed human interactions onto robots across embodiments. MiroHOI achieves significant improvement on targetless calibration, multi-view human motion reconstruction, and object tracking. We also show that MiroHOI-generated demonstrations transfer more effectively across humanoids, dexterous hands, and gripper-equipped arms than baselines, raising real-robot success for VLA learning.",
-      "abstract_source": "https://arxiv.org/abs/2612.32280",
-      "arxiv_id": "2612.32280",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.32280",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 106,
-        "core": [
-          "humanoids"
-        ],
-        "task": [
-          "whole body motion"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "retargeting",
-          "human motion",
-          "human demonstrations"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": [
-          "dexterous hands",
-          "gripper"
-        ]
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.32280"
-      ],
-      "carried_over_since": "2026-12-22",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder",
       "authors": [
         "Ali Ashary",
@@ -3069,64 +2778,6 @@
         "https://doi.org/10.22214/ijraset.2026.84976"
       ],
       "carried_over_since": "2026-10-05",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
-      "title": "REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation",
-      "authors": [
-        "Xinyuan Lv",
-        "Zhen Zhao",
-        "Bowei Zhang",
-        "Shuanghao Bai",
-        "Xinhua Wang",
-        "Shufang Zhang",
-        "Jian Tang",
-        "Lei Sun",
-        "Zhengping Che"
-      ],
-      "abstract": "World-action models (WAMs) generate robot actions from predictions of how a scene will evolve. Most WAMs condition on only a short window of recent frames, which is insufficient for long-horizon humanoid whole-body manipulation. As a humanoid turns its torso, task-relevant cues leave the head-camera view, and similar views recur at different task stages. Retaining the full history is impractical, as context length and latency grow with the episode, and conditioning on every predicted future frame is costly and largely redundant. Yet the next action usually depends on only a few past events and on the next key moment of the task. We therefore propose REARVIEW, a humanoid WAM that learns to construct a fixed-size context for action generation. For the past, a streaming memory with a fixed number of slots updates a slot only when new content is routed to it and a learned gate accepts the write, so early events persist at a constant memory size. For the future, REARVIEW selects one key moment from the world model's prediction and feeds its latent frame to the policy without decoding it. Both selections are learned from the action loss, without relevance annotations. Because the selected moment changes slowly within a task stage, the world model can run asynchronously at a lower rate without stalling control. Experiments on a suite of humanoid tasks show that REARVIEW improves the average stage-completion score by 24.3 points over the strongest baseline.",
-      "abstract_source": "https://arxiv.org/abs/2612.35153",
-      "arxiv_id": "2612.35153",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.35153",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "Project page: https://theia0001.github.io/rearview/",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 106,
-        "core": [
-          "humanoid"
-        ],
-        "task": [
-          "whole body manipulation"
-        ],
-        "body": [
-          "whole body",
-          "torso"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.35153"
-      ],
-      "carried_over_since": "2026-12-22",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -3916,6 +3567,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.35944"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -4760,6 +4412,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.36166"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -6452,55 +6105,6 @@
       "carried_over_since": "2026-09-03"
     },
     {
-      "title": "A Mentalistic Interface for Probing Folk-Psychological Attribution to Non-Humanoid Robots",
-      "authors": [
-        "Giulio Pisaneschi",
-        "Pierpaolo Serio",
-        "Estelle Gerbier",
-        "Andrea Dan Ryals",
-        "Lorenzo Pollini",
-        "Mario G. C. A. Cimino"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/eais69050.2026.11759729",
-      "paper_url": "https://ieeexplore.ieee.org/document/11759729/",
-      "venue": "2026 IEEE International Conference on Evolving and Adaptive Intelligent Systems (EAIS)",
-      "venue_hint": "2026 IEEE International Conference on Evolving and Adaptive Intelligent Systems (EAIS)",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "proceedings-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 104,
-        "core": [
-          "humanoid",
-          "humanoid robots"
-        ],
-        "task": [],
-        "body": [],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11759729/"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "A Multi-Level Multimodal Dialogue System for Humanoid Robots",
       "authors": [
         "Yifan Shen",
@@ -7717,6 +7321,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.37604"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -9023,57 +8628,6 @@
       "seen_on": "2026-12-23"
     },
     {
-      "title": "EM-Fall: Embodied mmWave Sensing for Day-and-Night Fall Detection on Humanoid Robots",
-      "authors": [
-        "Yanshuo Lu",
-        "Yuxuan Hu",
-        "Shenghai Yuan",
-        "Xinyu Zhou",
-        "Kuangji Zuo",
-        "Bofan Lyu",
-        "Xichen Yuan",
-        "Jianfei Yang"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/iros61738.2026.11777325",
-      "paper_url": "https://ieeexplore.ieee.org/document/11777325/",
-      "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "venue_hint": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "proceedings-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 104,
-        "core": [
-          "humanoid",
-          "humanoid robots"
-        ],
-        "task": [],
-        "body": [],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11777325/"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "Embodied AI Performance Topology: A Three-Substrate Triad (Human / Humanoid Robot / Agentic AI) Performance Measurement Framework (Priority Anchor)",
       "authors": [
         "Andreas Ehstand"
@@ -9969,55 +9523,6 @@
         "https://doi.org/10.1109/ro-man72286.2026.11714544"
       ],
       "carried_over_since": "2026-10-09",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
-      "title": "Humanoid-DART: <u>Humanoid</u> Loco-Manipulation Using <u>D</u> iffusion-Guided <u>A</u> ugmentation Through <u>R</u> elabeling and <u>T</u> racking",
-      "authors": [
-        "Kanish Thiagarajan",
-        "Pranav Debbad",
-        "Victor Dhédin",
-        "Shafeef Omar",
-        "Majid Khadiv"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/lra.2026.3752346",
-      "paper_url": "https://ieeexplore.ieee.org/document/11789711/",
-      "venue": "IEEE Robotics and Automation Letters",
-      "venue_hint": "IEEE Robotics and Automation Letters",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "journal-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 104,
-        "core": [
-          "humanoid"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11789711/"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -13184,56 +12689,6 @@
       "seen_on": "2026-12-23"
     },
     {
-      "title": "WaveSync: Constrained Wavefront Optimization for Synchronized Co-Speech Gestures in Humanoid Robots",
-      "authors": [
-        "Thang Tran Viet",
-        "Thanh Nguyen Canh",
-        "Gia Huy Uong",
-        "Phuc Van Dinh",
-        "Tan Viet Tuyen Nguyen",
-        "Xiem HoangVan",
-        "Nak Young Chong"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.23919/iccas71419.2026.11813687",
-      "paper_url": "https://ieeexplore.ieee.org/document/11813687/",
-      "venue": "2026 26th International Conference on Control, Automation and Systems (ICCAS)",
-      "venue_hint": "2026 26th International Conference on Control, Automation and Systems (ICCAS)",
-      "publication_status": "published",
-      "first_public_date": "2026-12",
-      "date_basis": "crossref-created",
-      "crossref_type": "proceedings-article",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 104,
-        "core": [
-          "humanoid",
-          "humanoid robots"
-        ],
-        "task": [],
-        "body": [],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11813687/"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "What questions can your data answer? Evidence-Grounded Question-Answer Datasets from Process Records",
       "authors": [
         "Ashraf Abdul-Muumin",
@@ -15217,58 +14672,6 @@
       "seen_on": "2026-12-23"
     },
     {
-      "title": "From Sign Language Generation to Humanoid Execution: Vision–Language Guided Retargeting with Collision Mitigation",
-      "authors": [
-        "Nabeela Khan",
-        "Bowen Wu",
-        "Runwu Shi",
-        "Benjamin Yen",
-        "Takeshi Ashizawa",
-        "Carlos Toshinori Ishi",
-        "Takashi Minato",
-        "Kazuhiro Nakadai"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/iros61738.2026.11776516",
-      "paper_url": "https://ieeexplore.ieee.org/document/11776516/",
-      "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "venue_hint": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "proceedings-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 103,
-        "core": [
-          "humanoid"
-        ],
-        "task": [],
-        "body": [],
-        "method": [
-          "retargeting"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11776516/"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "Gait Planning and Foot-Ground Impact Control for Low-Cost Biped Robots",
       "authors": [
         "Changwei Liu",
@@ -16733,6 +16136,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.29914"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -17352,56 +16756,6 @@
       "seen_on": "2026-12-23"
     },
     {
-      "title": "RAIWAY: A Large-Wheeled Bipedal Robot With Contact-Informed Blind Locomotion",
-      "authors": [
-        "Kyungmin Nam",
-        "Jiseong Lee",
-        "Donghyuk Choi",
-        "Jeongsoo Park",
-        "Woojin Kim",
-        "Jemin Hwangbo"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/lra.2026.3749518",
-      "paper_url": "https://ieeexplore.ieee.org/document/11769998/",
-      "venue": "IEEE Robotics and Automation Letters",
-      "venue_hint": "IEEE Robotics and Automation Letters",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "journal-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 103,
-        "core": [
-          "bipedal"
-        ],
-        "task": [],
-        "body": [
-          "locomotion"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11769998/"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "Real-Time Classification and Pose Estimation of Humans and Legged Humanoids",
       "authors": [
         "GyeongRim Kang",
@@ -18001,6 +17355,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.37182"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -21708,6 +21063,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.35975"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -24848,52 +24204,6 @@
       "seen_on": "2026-12-23"
     },
     {
-      "title": "Unified Perceptive Fall Safety for Humanoids",
-      "authors": [
-        "Osher Azulay",
-        "Zhengjie Xu",
-        "Andrew Scheffer",
-        "Stella X. Yu"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/lra.2026.3751978",
-      "paper_url": "https://ieeexplore.ieee.org/document/11782663/",
-      "venue": "IEEE Robotics and Automation Letters",
-      "venue_hint": "IEEE Robotics and Automation Letters",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "journal-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 102,
-        "core": [
-          "humanoids"
-        ],
-        "task": [],
-        "body": [],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11782663/"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy",
       "authors": [
         "Y. Isabel Liu",
@@ -25510,6 +24820,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.35882"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -25665,55 +24976,6 @@
         "https://doi.org/10.1016/j.conengprac.2026.107231"
       ],
       "carried_over_since": "2026-09-10",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
-      "title": "Multi-Rate Nonlinear Model Predictive Control for Wall-Supported Bipedal Locomotion of Quadrupedal Robots",
-      "authors": [
-        "Taizoon Chunawala",
-        "Jeeseop Kim",
-        "Kaveh Akbari Hamed"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/iros61738.2026.11777593",
-      "paper_url": "https://ieeexplore.ieee.org/document/11777593/",
-      "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "venue_hint": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "proceedings-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 101,
-        "core": [
-          "bipedal"
-        ],
-        "task": [],
-        "body": [
-          "locomotion"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [
-          "quadrupedal"
-        ],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11777593/"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -25920,6 +25182,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.36878"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -26192,6 +25455,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.36216"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -27156,6 +26420,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.36192"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -28257,56 +27522,6 @@
       "seen_on": "2026-12-23"
     },
     {
-      "title": "GeCCo - a Generalist Contact-Conditioned Policy for Loco-Manipulation Skills on Legged Robots",
-      "authors": [
-        "Vassil Atanassov",
-        "Wanming Yu",
-        "Siddhant Gangapurwala",
-        "James Wilson",
-        "Ioannis Havoutis"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/iros61738.2026.11776205",
-      "paper_url": "https://ieeexplore.ieee.org/document/11776205/",
-      "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "venue_hint": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "proceedings-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "task",
-        "why": "a task specific to a humanoid body",
-        "score": 84,
-        "core": [],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [
-          "legged",
-          "legged robots"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11776205/"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "HAAS: Holistic Attention-free Animation from Speech using Mamba",
       "authors": [
         "Laxmi Narayen Nagarajan Venkatesan",
@@ -29274,55 +28489,6 @@
         "https://arxiv.org/abs/2612.20106"
       ],
       "carried_over_since": "2026-12-15",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
-      "title": "ObjRetarget: An Object-Aware Motion Retargeting Framework with Anthropomorphic Arm Constraints and Polyhedral Hand Modeling",
-      "authors": [
-        "Yuanchuan Lai",
-        "Qing Gao",
-        "Ziyan Liang",
-        "Junjie Hu",
-        "Zhaojie Ju"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/iros61738.2026.11776928",
-      "paper_url": "https://ieeexplore.ieee.org/document/11776928/",
-      "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "venue_hint": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "proceedings-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "task",
-        "why": "a task specific to a humanoid body",
-        "score": 83,
-        "core": [],
-        "task": [
-          "motion retargeting"
-        ],
-        "body": [],
-        "method": [
-          "retargeting"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11776928/"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -31312,51 +30478,6 @@
         "https://arxiv.org/abs/2611.41001"
       ],
       "carried_over_since": "2026-12-03",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
-      "title": "MPPI-Based Informative Trajectory Planning for Search and Capture of Drifting Targets With ASVs",
-      "authors": [
-        "Sanjeev Ramkumar Sudha",
-        "Marija Popović",
-        "Erlend M. Coates"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/lra.2026.3752310",
-      "paper_url": "https://ieeexplore.ieee.org/document/11792585/",
-      "venue": "IEEE Robotics and Automation Letters",
-      "venue_hint": "IEEE Robotics and Automation Letters",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "journal-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "method",
-        "why": "sampling-based predictive control",
-        "score": 72,
-        "core": [],
-        "task": [],
-        "body": [],
-        "method": [],
-        "control": [
-          "mppi"
-        ],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11792585/"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -33514,61 +32635,6 @@
       "carried_over_since": "2026-09-03"
     },
     {
-      "title": "APEX: Action Priors Enable Efficient Exploration for Robust Motion Tracking on Legged Robots",
-      "authors": [
-        "Shivam Sood",
-        "Laukik Nakhwa",
-        "Sun Ge",
-        "Yuhong Cao",
-        "Jin Cheng",
-        "Fatemah Zargarbashi",
-        "Taerim Yoon",
-        "Sungjoon Choi",
-        "Stelian Coros",
-        "Guillaume Sartoretti"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/iros61738.2026.11776377",
-      "paper_url": "https://ieeexplore.ieee.org/document/11776377/",
-      "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "venue_hint": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "proceedings-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "axis-a+b",
-        "why": "a full body, and our method vocabulary",
-        "score": 53,
-        "core": [],
-        "task": [],
-        "body": [
-          "legged",
-          "legged robots"
-        ],
-        "method": [
-          "motion tracking"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11776377/"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-23"
-    },
-    {
       "title": "D-BRANN Custom OptiTrack+Xsens Motion Capture Dataset",
       "authors": [
         "Kevin Niño-Tejada",
@@ -34150,6 +33216,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.37522"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -36387,6 +35454,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.36765"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -37469,6 +36537,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.37544"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -49359,6 +48428,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.36391"
       ],
+      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-23"
@@ -52527,57 +51597,6 @@
       "carried_over_since": "2026-09-18",
       "dedupe": "similar",
       "dedupe_note": "looks like the listed 'Bionic Human-Motion Style Transfer for Physically Executable Whole-Body Control of Humanoid Robots'",
-      "seen_on": "2026-12-23"
-    },
-    {
-      "title": "Closing Sim-to-Real Gap for Heavy-loaded Humanoid Agile Motion Skills via Differentiable Simulation",
-      "authors": [
-        "Xingyi Wang",
-        "Chenyun Zhang",
-        "Weiji Xie",
-        "Chao Yu",
-        "Wei Song",
-        "Chenjia Bai",
-        "Shiqiang Zhu"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/iros61738.2026.11776388",
-      "paper_url": "https://ieeexplore.ieee.org/document/11776388/",
-      "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "venue_hint": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "publication_status": "published",
-      "first_public_date": "2026-11",
-      "date_basis": "crossref-created",
-      "crossref_type": "proceedings-article",
-      "window": "2026-11",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 103,
-        "core": [
-          "humanoid"
-        ],
-        "task": [],
-        "body": [],
-        "method": [
-          "sim to real"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11776388/"
-      ],
-      "dedupe": "similar",
-      "dedupe_note": "looks like the listed 'HALO:Closing Sim-to-Real Gap for Heavy-loaded Humanoid Agile Motion Skills via Differentiable Simulation'",
       "seen_on": "2026-12-23"
     },
     {

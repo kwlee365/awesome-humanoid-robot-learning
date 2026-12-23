@@ -28,6 +28,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ## Loco-Manipulation and Whole-Body-Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.37691), Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video, [website](https://hojjunekim.github.io/kit)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.36576), CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.36166), MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs, [website](https://dscho1234.github.io/MemSeek/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.36163), HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35514), Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots, [website](https://simon-agentic-humanoid.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35354), CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation, [website](https://colm-humanoid.github.io/)
