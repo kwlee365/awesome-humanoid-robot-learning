@@ -26,9 +26,13 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.37691), Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video, [website](https://hojjunekim.github.io/kit)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.36576), CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.36163), HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35514), Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots, [website](https://simon-agentic-humanoid.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35354), CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation, [website](https://colm-humanoid.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35238), From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
+- [arXiv 2026.12](https://arxiv.org/abs/2612.35138), A Cross-Embodiment Agent for Humanoid Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.34555), MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation, [website](https://yeelou.github.io/MirrorMan-web)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.33269), RITE: Reference Interrupts for Time-Critical Evasion in Humanoids
 - [arXiv 2026.12](https://arxiv.org/abs/2612.32859), Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation
@@ -624,6 +628,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.08](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/), VMP: Versatile Motion Priors for Robustly Tracking Motion on Physical Characters, [website](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/)
 - [2024.07](https://la.disneyresearch.com/publication/robot-motion-diffusion-model-motion-generation-for-robotic-characters/), Robot Motion Diffusion Model: Motion Generation for Robotic Characters
 ## Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.35153), REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.32280), MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning
 - [arXiv 2026.12](https://arxiv.org/abs/2612.19531), Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands
 - [arXiv 2026.12](https://arxiv.org/abs/2612.09076), PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations
 - [arXiv 2026.12](https://arxiv.org/abs/2612.05026), HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions, [website](https://scholarchoi-yjchoi.github.io/HuGEM/)

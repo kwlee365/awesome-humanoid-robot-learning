@@ -8170,6 +8170,89 @@
       "kind": "discovery-channel-failure",
       "reason": "2026-12-22 PM run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; coverage of the venue/long-tail half is incomplete for those months. arXiv and Crossref swept fully. Backfill paused (queue >400).",
       "detected_on": "2026-12-22"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "2026-12-23 AM run: read arXiv abstract; egocentric human full-body motion reconstruction; humanoid only as annotation skeleton, no robot learning.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33213",
+      "reason": "2026-12-23 AM run: read arXiv abstract; humanoid speech+motion generation model, no robot control/learning contribution, no real-robot evidence in abstract.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34182",
+      "reason": "2026-12-23 AM run: read arXiv abstract; wheeled bipedal robot (not humanoid) whole-body control; borderline, judged out of scope.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.12375",
+      "reason": "2026-12-23 AM run: read arXiv abstract; adversarial patches against VLA/WAM; not humanoid.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.18229",
+      "reason": "2026-12-23 AM run: read arXiv abstract; vision-language navigation on abstract agent; not humanoid.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24210",
+      "reason": "2026-12-23 AM run: read arXiv abstract; XR motion agents; human-motion/AI architecture.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33674",
+      "reason": "2026-12-23 AM run: read arXiv abstract; HRI user study (Wizard-of-Oz coaching).",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14487",
+      "reason": "2026-12-23 AM run: read arXiv abstract; HRI running-pacer system.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29852",
+      "reason": "2026-12-23 AM run: read arXiv abstract; literature/scenario review on humanoid elder care.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.08956",
+      "reason": "2026-12-23 AM run: read arXiv abstract; agentic VLN; not humanoid.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.08327",
+      "reason": "2026-12-23 AM run: read arXiv abstract; motion similarity metric for autism therapy; no humanoid learning.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.35051",
+      "reason": "2026-12-23 AM run: read arXiv abstract; construction-industry survey study.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.09558",
+      "reason": "2026-12-23 AM run: read arXiv abstract; generic SNN world-action model; not humanoid.",
+      "detected_on": "2026-12-23"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-23 run: OpenAlex returned HTTP 401 for 2026-12 and 2026-11; venue/long-tail coverage incomplete for those months. arXiv and Crossref swept fully. Backfill paused (queue >400).",
+      "detected_on": "2026-12-23"
     }
   ]
 }
