@@ -26,6 +26,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.39768), MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+- [arXiv 2026.12](https://arxiv.org/abs/2612.39159), LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.38709), ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers, [website](http://sorenshi.github.io/retone-project-page/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.37691), Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video, [website](https://hojjunekim.github.io/kit)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.36576), CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.36166), MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs, [website](https://dscho1234.github.io/MemSeek/)
@@ -34,7 +37,10 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35354), CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation, [website](https://colm-humanoid.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35238), From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35138), A Cross-Embodiment Agent for Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.34636), UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.34555), MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation, [website](https://yeelou.github.io/MirrorMan-web)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.34482), SemMimic: Language as the Reference for Humanoid Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.34182), Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots
 - [arXiv 2026.12](https://arxiv.org/abs/2612.33269), RITE: Reference Interrupts for Time-Critical Evasion in Humanoids
 - [arXiv 2026.12](https://arxiv.org/abs/2612.32859), Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.32725), WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control, [website](https://wbc-agent.github.io/)
@@ -819,6 +825,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12](https://arxiv.org/abs/2612.39146), Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives, [website](https://tohoku-neurobotics.github.io/aimp)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.23809), Learning to Walk from CAD: PPO-Based Locomotion Control for the PaiByTwo Biped
 - [arXiv 2026.12](https://arxiv.org/abs/2612.16671), BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion
 - [arXiv 2026.12](https://arxiv.org/abs/2612.14151), From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel, [website](https://aliarb.github.io/humanoid-ride/)
@@ -1224,6 +1231,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2019.01](https://arxiv.org/abs/1901.08652) / Science Robotics 2019, Learning Agile and Dynamic Motor Skills for Legged Robots
 
 ## Hardware Design
+- [arXiv 2026.12](https://arxiv.org/abs/2612.35944), Design and Control of an Open-Source Biped under Intrinsic Structural Compliance
 - [arXiv 2026.11](https://arxiv.org/abs/2611.29868), Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education, [website](https://arcadian-humanoid.github.io/)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.04334) / RA-L 2026, RAIPAL: A Powerful and Agile Humanoid Arm for Human Tasks
 - [arXiv 2026.10](https://arxiv.org/abs/2610.29030), PHD-Hand: A Printable Humanoid Dexterous Hand with Linkage-Driven 3-DOA Digits
