@@ -11,16 +11,16 @@
     "openalex"
   ],
   "counts": {
-    "raw": 3334,
-    "relevant": 612,
-    "merged": 1250,
-    "new": 1033,
+    "raw": 5729,
+    "relevant": 946,
+    "merged": 1512,
+    "new": 1023,
     "similar_to_listed": 4,
-    "already_listed": 213,
-    "carried_over": 1019
+    "already_listed": 485,
+    "carried_over": 1037
   },
   "per_channel_raw": {
-    "arxiv": 2310,
+    "arxiv": 4705,
     "crossref": 1024
   },
   "failures": [
@@ -28,11 +28,6 @@
       "channel": "openalex",
       "month": "2026-12",
       "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "channel": "arxiv",
-      "month": "2026-11",
-      "error": "export.arxiv.org rate-limited this run; backing off for good rather than retrying, which would only extend the block"
     },
     {
       "channel": "openalex",
@@ -384,64 +379,6 @@
       "seen_on": "2026-12-24"
     },
     {
-      "title": "Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots",
-      "authors": [
-        "Runze Zheng",
-        "Wei Zhu",
-        "Mitsuhiro Hayashibe"
-      ],
-      "abstract": "Wheeled bipedal robots enable more agile and efficient loco-manipulation than purely legged robots. However, due to their inherently unstable dynamics, arm-induced dynamic coupling readily degrades both locomotion tracking accuracy and body stability. We propose counterfactual residual learning (CRL), a hierarchical whole-body control framework that augments existing nominal locomotion and manipulation controllers instead of training a full control stack end to end. The learned residual policy compensates for arm-induced dynamic coupling solely through wheel-torque corrections, leaving prescribed arm and leg joint commands unchanged. Unlike conventional residual reinforcement learning driven by overall task-tracking errors, counterfactual training rewards the policy for aligning the closed-loop response of the arm-active robot with that of a matched arm-static reference replica under the same commands and nominal controller. This isolates arm-induced coupling from nominal tracking errors and reduces dependence on a specific nominal controller. Trained in the Genesis simulator and transferred zero-shot to an independent MuJoCo simulator, the policy reduces center-of-mass (CoM) velocity root-mean-square error (RMSE) by 85.3% and world-frame end-effector RMSE by 58.9% relative to a nominal model predictive controller across 36 test cases. Reused with six unseen nominal controllers",
-      "abstract_source": "https://arxiv.org/abs/2612.34182",
-      "arxiv_id": "2612.34182",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.34182",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 110,
-        "core": [
-          "bipedal"
-        ],
-        "task": [
-          "loco manipulation",
-          "whole body control"
-        ],
-        "body": [
-          "legged",
-          "legged robots",
-          "locomotion",
-          "whole body"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [
-          "mujoco",
-          "genesis"
-        ],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.34182"
-      ],
-      "carried_over_since": "2026-12-22",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-24"
-    },
-    {
       "title": "Growing a humanoid controller continuously: unified multi-skill control on top of a stable locomotion substrate",
       "authors": [
         "Zhen Xu",
@@ -544,65 +481,6 @@
         "https://doi.org/10.5281/zenodo.21982375"
       ],
       "carried_over_since": "2026-09-01",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-24"
-    },
-    {
-      "title": "LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control",
-      "authors": [
-        "Zeru Zhao",
-        "Junhao Li",
-        "Yujun Liang",
-        "Yuzhi Jiang",
-        "Aoyang Li",
-        "Han Ding",
-        "Lijun Zhu"
-      ],
-      "abstract": "Behavioral Foundation Models (BFMs) unify pose goals, motion tracking, and reward-driven humanoid control under one promptable policy. However, existing unsupervised RL BFMs largely rely on Forward-Backward (FB) representations, whose contrastive objective and strong orthonormality constraints can limit latent expressivity in high-DoF whole-body control. We propose LatentBFM, which replaces FB with TD-JEPA to jointly learn state and task representations by predicting future latent features, relaxing heavy orthonormality constraints for a physically richer latent space. Extending TD-JEPA online, however, introduces a new challenge: under loose orthonormality, the latent space is non-isotropic and continuously drifts as the policy evolves, mismatching online training prompts and test-time zero-shot inference. We resolve this with a shared reference metric $M_{\\mathrm{ref}}$ across training and inference to build a unified zero-shot interface with smoothly weighted reward readout. In 29-DoF Unitree G1 simulation, LatentBFM holds 270 of 300 pose goals versus 241 for UFO-192M and lowers joint tracking error from $8.85^\\circ$ to $8.02^\\circ$ despite training on fewer motions. Against UFO with its official WR10 readout, LatentBFM cuts velocity RMSE by $39.3\\%$, raises mean reward across 42 skills by $16.34\\%$, and achieves $2.17\\times$ the squat depth range. It retains lower RMSE under all eight dynamics perturbations. The same frozen policy runs at 50 Hz on a physical Unitree G1 across all three interfaces, with close sim-to-real agreement and no on-robot policy updates.",
-      "abstract_source": "https://arxiv.org/abs/2612.39159",
-      "arxiv_id": "2612.39159",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.39159",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "10 pages, 6 figures, 3 tables",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 110,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [
-          "whole body control"
-        ],
-        "body": [
-          "whole body",
-          "squat"
-        ],
-        "method": [
-          "motion tracking",
-          "sim to real"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.39159"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -771,6 +649,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.38400"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -1811,57 +1690,6 @@
         "https://doi.org/10.9734/jerr/2026/v28i81983"
       ],
       "carried_over_since": "2026-09-18",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-24"
-    },
-    {
-      "title": "Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives",
-      "authors": [
-        "Irfan Tito Kurniawan",
-        "Guanda Li",
-        "Wei Zhu",
-        "Mitsuhiro Hayashibe"
-      ],
-      "abstract": "Diverse locomotion styles help humanoid robots communicate intent and gain social acceptance. With deep reinforcement learning (DRL), making each style controllable and terrain-adaptive typically requires dedicated rewards, motion data across speeds and terrains, or extra networks and training stages. We present Adaptive Imitated Motion Primitives (AI-MP), a single-stage framework that trains one policy for 12 styles from one flat-ground, single-speed clip each (0.9-8.4 s). The policy adapts each clip to velocity commands and terrain by adjusting its playback rate and adding joint-angle residuals. In simulation, AI-MP reaches 1.89 times each style's nominal speed on average (vs. DeepMimic's 1.42) and 99.8% stair success, with lower imitation error in both cases. Without a reward prescribing the playback rate, the policy learns to raise it both to speed up and to take short, quick steps that fit stair treads. AI-MP shows humanlike energetics, with matched-speed cost of transport 42-50% (flat) and 18-33% (stairs) below end-to-end DRL. Deployed zero-shot on a Unitree G1, AI-MP completes 41 of 42 outdoor stair crossings across seven styles while keeping them distinct.",
-      "abstract_source": "https://arxiv.org/abs/2612.39146",
-      "arxiv_id": "2612.39146",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.39146",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "13 pages, 10 figures, 6 tables. Project website: https://tohoku-neurobotics.github.io/aimp",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 107,
-        "core": [
-          "humanoid",
-          "humanoid robots",
-          "unitree g1"
-        ],
-        "task": [],
-        "body": [
-          "locomotion"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.39146"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -3158,67 +2986,6 @@
       "seen_on": "2026-12-24"
     },
     {
-      "title": "UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation",
-      "authors": [
-        "Zehui Zhao",
-        "Jiajun Hu",
-        "Hongxi Wang",
-        "Yudong Fan",
-        "Zewei Zhang",
-        "Hongming Chen",
-        "Zhuoran Li",
-        "Liang Pan",
-        "Heming Wang",
-        "Jia Pan",
-        "Tingxiang Fan",
-        "Maiyue Chen"
-      ],
-      "abstract": "Humanoid loco-manipulation policy learning faces a dynamics alignment problem: recovering the commands from heterogeneous demonstrations, that make a behavior foundation model (BFM) physically reproduce paired vision-motion data is hard. Because a floating-base humanoid is governed by its BFM's closed-loop dynamics rather than kinematic targets, centimeter-scale drift breaks world-frame visual-contact consistency, and each BFM upgrade strands prior teleoperation commands. Existing methods invert BFM dynamics via costly per-demonstration simulator search, scaling poorly with dataset size and yielding inconsistent supervision. We propose Universal Dynamics Alignment (UDA), which amortizes this search into a feed-forward model mapping world-frame body trajectories to native BFM commands in a single simulated rollout. Requiring neither command-labeled demonstrations nor interface-specific assumptions, UDA resolves inverse-problem ill-posedness by training on dynamics-consistent references regularized toward a BFM-native motion prior. By decoupling demonstrations from the controller that executes them, UDA lets humanoid data accumulate across heterogeneous sources and persist across generations of BFMs.",
-      "abstract_source": "https://arxiv.org/abs/2612.34636",
-      "arxiv_id": "2612.34636",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.34636",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 106,
-        "core": [
-          "humanoid"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [],
-        "method": [
-          "motion prior",
-          "teleoperation"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.34636"
-      ],
-      "carried_over_since": "2026-12-22",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-24"
-    },
-    {
       "title": "Voice-to-JSON Pipeline for Unitree G1 Humanoid Motion Control",
       "authors": [
         "Alexander Arutiunian",
@@ -3688,59 +3455,6 @@
         "https://doi.org/10.1109/rcar70436.2026.11765374"
       ],
       "carried_over_since": "2026-11-16",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-24"
-    },
-    {
-      "title": "Design and Control of an Open-Source Biped under Intrinsic Structural Compliance",
-      "authors": [
-        "Elena Sorina Lupu",
-        "Patrick Spieler",
-        "Leo Zhang",
-        "Adrian B. Ghansah",
-        "Xichen Shi",
-        "Soon-Jo Chung"
-      ],
-      "abstract": "This paper presents the design, development, and control of an open-source bipedal robot for research. Built with low-cost fabrication and 3D-printed components, our robot has more compliant legs than comparable robots. We hypothesize that a single linear hip-spring model captures this compliance across three walking controllers, though model-based and learned approaches differ sharply in their sensitivity to model mismatch. As a baseline, a capture point controller corrects for leg deflection with a static deformation compensator. Two reinforcement learning (RL) policies, learned with Proximal Policy Optimization (PPO) and the Analytic Policy Gradient (APG), use domain randomization over the spring stiffness. In held-out simulations, RL policies learned on the compliant model walk over a wider range of stiffness and withstand stronger pushes than the capture point controller, whose compensator requires stiffness-specific tuning, while trading off delay tolerance relative to rigid-model policies under fixed-latency learning. On hardware, compensating with the spring model reduces kinematic stance-foot position error, and the capture point controller walks more steadily with compensation than without. Matched hardware tests across all three controllers are planned for the full paper.",
-      "abstract_source": "https://arxiv.org/abs/2612.35944",
-      "arxiv_id": "2612.35944",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.35944",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 105,
-        "core": [
-          "biped",
-          "bipedal"
-        ],
-        "task": [],
-        "body": [
-          "walking"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.35944"
-      ],
-      "carried_over_since": "2026-12-23",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -4518,58 +4232,6 @@
         "https://doi.org/10.1109/icra57385.2026.11697574"
       ],
       "carried_over_since": "2026-10-08",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-24"
-    },
-    {
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "authors": [
-        "Yen-Jen Wang",
-        "Shuying Deng",
-        "Haozhe Jiang",
-        "S. Shankar Sastry",
-        "Haozhi Qi",
-        "Pieter Abbeel"
-      ],
-      "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
-      "abstract_source": "https://arxiv.org/abs/2612.39768",
-      "arxiv_id": "2612.39768",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.39768",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "19 pages, 9 figures, 18 tables",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 105,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [],
-        "body": [],
-        "method": [
-          "motion tracking"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.39768"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -6273,13 +5935,14 @@
       "abstract_source": "https://arxiv.org/abs/2611.39407",
       "arxiv_id": "2611.39407",
       "doi": "10.1109/iros61738.2026.11776977",
-      "paper_url": "https://ieeexplore.ieee.org/document/11776977/",
+      "paper_url": "https://arxiv.org/abs/2611.39407",
       "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
       "venue_hint": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+      "arxiv_comment": "8 pages, 5 figures. Accepted for publication in the proceedings of the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
       "publication_status": "published",
       "first_public_date": "2026-11",
       "date_basis": "arxiv-v1",
-      "crossref_type": "proceedings-article",
+      "arxiv_category": "cs.RO",
       "window": "2026-11",
       "relevance": {
         "keep": true,
@@ -6299,16 +5962,16 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref",
         "arxiv",
+        "crossref",
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11776977/",
         "https://arxiv.org/abs/2611.39407",
+        "https://ieeexplore.ieee.org/document/11776977/",
         "https://doi.org/10.1109/iros61738.2026.11776977"
       ],
-      "arxiv_category": "cs.RO",
+      "crossref_type": "proceedings-article",
       "carried_over_since": "2026-11-24",
       "dedupe": "new",
       "dedupe_note": "",
@@ -9116,6 +8779,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.38820"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -9540,6 +9204,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11865170/"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -10763,11 +10428,13 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
         "https://ieeexplore.ieee.org/document/11837102/"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -11707,55 +11374,6 @@
       "carried_over_since": "2026-09-01"
     },
     {
-      "title": "ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers",
-      "authors": [
-        "Junyu Shi",
-        "Yong Sun",
-        "Yuyang Xu",
-        "Zhiyuan Zhang",
-        "Qiang Nie"
-      ],
-      "abstract": "Pretrained humanoid motion trackers run frozen on robots that drift from their training hardware, as when actuators weaken, gains are retuned, payloads change, or delay grows. A fixed gain table cannot serve them all, since weak joints and loads need a stiffer servo whereas delay requires a softer one. Held over each control period, a target or torque residual shifts only the torque offset and cannot restore the inner-loop stiffness and damping. Adapting the servo itself cannot simply restore nominal impedance: the adapter must choose each joint's desired impedance before commanding it through the changed hardware, since capping the command for delay leaves a weakened joint too soft. Moreover, exact compensation erases the kinematic evidence of the change from subsequent motion. We present ReTone, which separates impedance choice from hardware compensation without altering targets, using a tone layer to raise desired gains when a momentum residual rises. A recurrent restoration network then converts these desired gains into gain and feed-forward commands by imitating a privileged teacher that caps desired impedance before compensating hardware, using command-referenced signals and per-joint memory to persist once motion recovers. Across five trackers on BodyShift (15,238 scenarios each), ReTone averages 79.6% success, outperforms original gains (56.9%), tuned fixed gains (71.2%), and policy-rate residual adapters, and cuts jerk by 45.3% versus tuned gains. Experiments on a Unitree G1 and an AgiBot X2 Ultra demonstrate real-robot feasibility across payloads, lowered gains, delay, and emulated weakness. Project page: sorenshi.github.io/retone-project-page/.",
-      "abstract_source": "https://arxiv.org/abs/2612.38709",
-      "arxiv_id": "2612.38709",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.38709",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 104,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [],
-        "body": [],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.38709"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-24"
-    },
-    {
       "title": "Review on Humanoid Loco-Manipulation Control Under Contact Constraints",
       "authors": [
         "Zhenlin Wang",
@@ -12011,54 +11629,6 @@
       "dedupe_note": "",
       "seen_on": "2026-12-24",
       "carried_over_since": "2026-09-01"
-    },
-    {
-      "title": "SemMimic: Language as the Reference for Humanoid Control",
-      "authors": [
-        "Zejian Kang",
-        "Kai Zheng",
-        "Xiangru Huang"
-      ],
-      "abstract": "Natural language lets people direct a humanoid without having to demonstrate how each movement should be performed. Many systems first generate a reference motion from text, yet even an accurate reference can lose a requested detail when the robot tracks it. Since different movements can satisfy the same request, we use the instruction itself as the reference for learning control. We introduce SemMimic, a policy that maps language directly to continuous control codes. During training, we execute candidate codes from a tracking teacher in simulation and use the agreement between each resulting motion and the instruction to select targets for imitation. At inference, a feedback decoder combines the predicted codes with body observations to produce joint targets without generating or tracking a reference motion. We evaluate nine systems on the motions they execute with a simulated G1 humanoid on the combined official BONES-SEED test set. SemMimic achieves the highest retrieval accuracy at all three ranks and the lowest mean matching distance, with top-one accuracy reaching 72.02% compared with 65.96% for ECHO.",
-      "abstract_source": "https://arxiv.org/abs/2612.34482",
-      "arxiv_id": "2612.34482",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.34482",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "6 figures, 8 tables",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 104,
-        "core": [
-          "humanoid",
-          "g1 humanoid"
-        ],
-        "task": [],
-        "body": [],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.34482"
-      ],
-      "carried_over_since": "2026-12-22",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-24"
     },
     {
       "title": "Simulation and Control of Humanoid Robots for Box Handling in Logistics Environments",
@@ -17876,9 +17446,9 @@
         "Yuquan Wang",
         "Haodong Zhang"
       ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
+      "abstract": "Humanoid robots are entering the physical world at scale, yet are often criticized as oversized toys—good at dancing, but lacking the force-interaction capabilities for practical tasks. Reliable whole-body contact perception is difficult because floating-base dynamics make proprioceptive wrench recovery ambiguous, while model-based estimators require accurate dynamics and support-force inputs. We propose SixthSense, which uses conditional flow matching to model sparse spatiotemporal fields of link-wise contact gates and 6-D wrenches conditioned on proprioceptive and IMU histories. We train one estimator on pooled data from lying, standing, walking, and motion tracking. Across extensive simulation experiments, SixthSense outperforms learned and model-based baselines in overall contact estimation and remains robust to observation noise. We further establish a real-robot benchmark with our newly collected Unitree G1 dataset, where SixthSense achieves the strongest overall performance among learned estimators and requires approximately 50 ms per inference. Controlled ambiguity experiments show that its samples recover multiple dynamically plausible contact modes with improved local physical consistency. We finally deploy SixthSense for collision detection and contact-triggered physical human–robot interaction.",
+      "abstract_source": "https://arxiv.org/abs/2605.01427",
+      "arxiv_id": "2605.01427",
       "doi": "10.1109/lra.2026.3762858",
       "paper_url": "https://ieeexplore.ieee.org/document/11843924/",
       "venue": "IEEE Robotics and Automation Letters",
@@ -17907,10 +17477,12 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11843924/"
+        "https://ieeexplore.ieee.org/document/11843924/",
+        "https://arxiv.org/abs/2605.01427"
       ],
       "carried_over_since": "2026-12-16",
       "dedupe": "new",
@@ -19357,6 +18929,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.38728"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -24955,6 +24528,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.39744"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -27183,6 +26757,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.39232"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -28178,62 +27753,6 @@
       "seen_on": "2026-12-24"
     },
     {
-      "title": "Learning Panorama-Aware VLA for Mobile Manipulation With Whole-Body Teleoperation",
-      "authors": [
-        "Donglin Yang",
-        "Haoran Chen",
-        "Xingyu Chen",
-        "Lixing Liu",
-        "Manyi Li",
-        "Changhe Tu",
-        "Ke Xu",
-        "Xiaojian Ma",
-        "Si Liu"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/lra.2026.3761656",
-      "paper_url": "https://ieeexplore.ieee.org/document/11831631/",
-      "venue": "IEEE Robotics and Automation Letters",
-      "venue_hint": "IEEE Robotics and Automation Letters",
-      "publication_status": "published",
-      "first_public_date": "2026-12",
-      "date_basis": "crossref-created",
-      "crossref_type": "journal-article",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "task",
-        "why": "a task specific to a humanoid body",
-        "score": 84,
-        "core": [],
-        "task": [
-          "whole body teleoperation"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "teleoperation"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11831631/"
-      ],
-      "carried_over_since": "2026-12-08",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-24"
-    },
-    {
       "title": "Motion Retargeting with Interpenetration-Guided Refinement for 3D Gaussian Avatars",
       "authors": [
         "Yu-Yen Chang",
@@ -29087,6 +28606,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11865174/"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -29825,6 +29345,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.39182"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -30761,9 +30282,9 @@
         "Jiho Hong",
         "Sanghyun Kim"
       ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
+      "abstract": "Diffusion policies generate multimodal robot action sequences from demonstrations, but steering them toward deployment-time constraints typically relies on differentiable guidance costs. This excludes many practical safety constraints, such as binary collision checks, joint limits, and black-box rollout costs that are nondifferentiable. We propose Gradient-free Robot Action generation via Combined diffusion-MPPI posterior mean Estimation (GRACE), which guides a pretrained diffusion policy with Model Predictive Path Integral (MPPI) control using only forward cost evaluations. Building on the common score-ascent structure of diffusion and MPPI, GRACE constructs a cost-conditioned guidance posterior at each reverse step and estimates its mean with a single MPPI update centered at the diffusion reverse mean. For differentiable costs, GRACE recovers conventional gradient guidance under a first-order, matched-covariance approximation. GRACE attains higher success rates than diffusion-based and sampling-based baselines in simulation. On a real 7-DoF manipulator, GRACE achieves 43/45 successes without obstacle collisions, compared with 17/45 for the unguided prior.",
+      "abstract_source": "https://arxiv.org/abs/2607.21661",
+      "arxiv_id": "2607.21661",
       "doi": "10.1109/lra.2026.3761632",
       "paper_url": "https://ieeexplore.ieee.org/document/11831247/",
       "venue": "IEEE Robotics and Automation Letters",
@@ -30790,10 +30311,12 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11831247/"
+        "https://ieeexplore.ieee.org/document/11831247/",
+        "https://arxiv.org/abs/2607.21661"
       ],
       "carried_over_since": "2026-12-08",
       "dedupe": "new",
@@ -31123,53 +30646,6 @@
         "https://arxiv.org/abs/2612.22437"
       ],
       "carried_over_since": "2026-12-15",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-24"
-    },
-    {
-      "title": "Projection-Retraction MPPI: Exact Command-Space Constraint-Manifold Control for Manipulators",
-      "authors": [
-        "Seulchan Lee",
-        "Leesai Park",
-        "Minhyeong Kang",
-        "Sanghyun Kim"
-      ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
-      "doi": "10.1109/lra.2026.3761676",
-      "paper_url": "https://ieeexplore.ieee.org/document/11831264/",
-      "venue": "IEEE Robotics and Automation Letters",
-      "venue_hint": "IEEE Robotics and Automation Letters",
-      "publication_status": "published",
-      "first_public_date": "2026-12",
-      "date_basis": "crossref-created",
-      "crossref_type": "journal-article",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "method",
-        "why": "sampling-based predictive control",
-        "score": 72,
-        "core": [],
-        "task": [],
-        "body": [],
-        "method": [],
-        "control": [
-          "mppi"
-        ],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11831264/"
-      ],
-      "carried_over_since": "2026-12-08",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -34276,6 +33752,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.38439"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -34288,9 +33765,9 @@
         "Colleen Peyton",
         "R. James Cotton"
       ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
+      "abstract": "Early identification of motor impairment in infancy relies on expert visual assessment of spontaneous movement, motivating the development of automated, objective alternatives. One promising approach is using computer vision, which benefits from high quality pose estimation from video. In this study, we systematically evaluated three state-of-the-art pose estimation frameworks (MeTRAbs-ACAE, SAM 3D Body, and Sapiens) on 100 videos over 13 sessions of 8 infants recorded with a multi-view markerless motion capture system. We quantified keypoint detection accuracy using reprojection error, geometric consistency, and Procrustes-aligned 3D position error, and demonstrated proof-of-concept for fitting an inverse kinematic framework to infant data. While Sapiens achieved the lowest reprojection error and highest geometric consistency of the methods evaluated (22.8 pixels and 0.82, respectively), SAM 3D Body provided the most comprehensive 3D information for kinematic reconstruction with Procrustes-aligned position errors of 19 to 28 mm. We demonstrate in a case comparison example that biomechanical models fit to SAM 3D estimates distinguish representative movement patterns in infants related to motor development, as identified by a clinical expert. Together, these findings highlight both the promise and current limitations of 3D pose estimation for infant biomechanics and establish preliminary groundwork for scalable, video-based assessment of early motor development.",
+      "abstract_source": "https://arxiv.org/abs/2605.17120",
+      "arxiv_id": "2605.17120",
       "doi": "10.1109/embc60369.2026.11836578",
       "paper_url": "https://ieeexplore.ieee.org/document/11836578/",
       "venue": "2026 48th Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)",
@@ -34319,11 +33796,14 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11836578/"
+        "https://ieeexplore.ieee.org/document/11836578/",
+        "https://arxiv.org/abs/2605.17120"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -35359,6 +34839,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.39249"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -36055,6 +35536,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.39240"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -48885,6 +48367,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.38303"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
@@ -52068,6 +51551,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.38032"
       ],
+      "carried_over_since": "2026-12-24",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-24"
