@@ -29,6 +29,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2604.27583",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); infant motion retargeting for sensorimotor simulation; human-motion analysis, no section fits",
+      "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
       "detected_on": "2026-11-06",
       "arxiv_id": "2606.08133",
       "reason": "contact dynamics from human motion; no robot. Read abstract; rejected.",
@@ -531,6 +537,12 @@
       "detected_on": "2026-12-22"
     },
     {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.11601",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); text-to-motion authoring/retargeting workflow; human-motion generation tool, no learning/control contribution",
+      "detected_on": "2026-12-25"
+    },
+    {
       "kind": "real-robot-unverified",
       "detected_on": "2026-11-10",
       "arxiv_id": "2611.11665",
@@ -783,6 +795,13 @@
       "arxiv_id": "2611.37971",
       "reason": "2026-12-24: Shared-Policy Dual-Humanoid Object Carrying; arXiv id month 2611 but abs page says submitted 22 Sep 2026 - date inconsistency, not added.",
       "detected_on": "2026-12-24"
+    },
+    {
+      "kind": "candidate-held-for-review",
+      "arxiv_id": "2611.37971",
+      "title": "Shared-Policy Dual-Humanoid Object Carrying via an End-to-End Whole-Body Control Pipeline",
+      "reason": "In scope (Loco-Manipulation/WBC, G1, sim only) but arXiv id month 2611 conflicts with abs page date 2026/09/22; first-submission month cannot be settled, so not added.",
+      "detected_on": "2026-12-25"
     },
     {
       "kind": "out-of-scope",
@@ -1170,6 +1189,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.12375",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); adversarial patches against robot policies; no section fits",
+      "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 PM run: read abs page and abstract; calibration/domain-randomization for manipulation; humanoid only one platform.",
       "arxiv_id": "2612.12589",
       "detected_on": "2026-12-16"
@@ -1326,6 +1351,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.14487",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); HRI exercise pacer study; no section fits",
+      "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.14808",
       "reason": "2026-12-21 PM run: read arXiv abstract; XR tasking language; simulated G1 only as one of several robots.",
       "detected_on": "2026-12-21"
@@ -1404,6 +1435,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.18229",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); vision-language navigation for generic agents; not humanoid-specific",
+      "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 AM run: read abs page and abstract; ASLIP reduced-order model RL for planar biped stability; not humanoid robot learning.",
       "arxiv_id": "2612.18815",
       "detected_on": "2026-12-16"
@@ -1431,6 +1468,13 @@
       "reason": "2026-12-19 PM run: read arXiv abstract; RL on ASLIP reduced-order models only; no humanoid.",
       "arxiv_id": "2612.18815",
       "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "borderline-scope",
+      "arxiv_id": "2612.18815",
+      "title": "RL of Reduced-Order Models for Frontal-Plane Stability of Bipedal Systems",
+      "reason": "Locomotion RL but on ASLIP reduced models only, not a humanoid; held.",
+      "detected_on": "2026-12-25"
     },
     {
       "kind": "out-of-scope",
@@ -1541,6 +1585,12 @@
       "detected_on": "2026-12-23"
     },
     {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24210",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); XR motion agents; human-motion/graphics, no robot",
+      "detected_on": "2026-12-25"
+    },
+    {
       "kind": "borderline-scope",
       "arxiv_id": "2612.24612",
       "reason": "2026-12-21 PM run: CHIMERA, humanoid furniture assembly via VLA + model-based control; abstract does not state real-robot trials explicitly, not added until the paper body is read.",
@@ -1624,6 +1674,12 @@
       "reason": "2026-12-19 PM run: read arXiv abstract; real-to-sim digital-twin framework, humanoid incidental.",
       "arxiv_id": "2612.26114",
       "detected_on": "2026-12-19"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.26114",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); general real-to-sim framework (tabletop/bimanual focus); humanoid only incidental",
+      "detected_on": "2026-12-25"
     },
     {
       "kind": "borderline-scope",
@@ -1711,6 +1767,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.29852",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); risk/autonomy assessment for wheelchair pushing; no section fits",
+      "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.30343",
       "reason": "2026-12-21 PM run: read arXiv abstract; generic offline RL Q-chunking; no humanoid focus.",
       "detected_on": "2026-12-21"
@@ -1740,6 +1802,13 @@
       "detected_on": "2026-12-23"
     },
     {
+      "kind": "borderline-scope",
+      "arxiv_id": "2612.33213",
+      "title": "Movens-Live",
+      "reason": "humanoid speech+whole-body motion generation; no clear section, no real-robot evidence in abstract; held.",
+      "detected_on": "2026-12-25"
+    },
+    {
       "kind": "out-of-scope",
       "arxiv_id": "2612.33674",
       "reason": "2026-12-22 PM run: read arXiv abstract; HRI user study of humanoid coach.",
@@ -1756,6 +1825,18 @@
       "arxiv_id": "2612.33674",
       "reason": "2026-12-24 AM run: judged from title and discovery abstract listing (not a full read); HRI user study on humanoid coach, no learning method.",
       "detected_on": "2026-12-24"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33674",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); HRI user study on humanoid coaching; no learning/control contribution",
+      "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34084",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); biomechanics model of human walking (physics.bio-ph); no robot",
+      "detected_on": "2026-12-25"
     },
     {
       "kind": "out-of-scope",
@@ -1783,9 +1864,27 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.35051",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); construction practitioner survey; no section fits",
+      "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.35138",
       "reason": "2026-12-22 PM run: read arXiv abstract; simulation-only LLM agent benchmark study, no learned humanoid policy.",
       "detected_on": "2026-12-22"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.38400",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); motion diffusion for crowd steering; not a humanoid robot learning topic",
+      "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.39999",
+      "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); generic data-mixture allocation for policy hill climbing; not humanoid-specific",
+      "detected_on": "2026-12-25"
     },
     {
       "kind": "discovery-channel-failure",
@@ -10366,6 +10465,11 @@
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.00718), Toward Humanoid Robots in Construction: A Teleoperation Feasibility Study"
         }
       ],
+      "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-25 PM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete for those channels/months. Not searched by hand this run.",
       "detected_on": "2026-12-25"
     },
     {

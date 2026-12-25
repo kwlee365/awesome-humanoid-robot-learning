@@ -14,10 +14,10 @@
     "raw": 5840,
     "relevant": 964,
     "merged": 1530,
-    "new": 1041,
+    "new": 1035,
     "similar_to_listed": 4,
-    "already_listed": 485,
-    "carried_over": 1027
+    "already_listed": 491,
+    "carried_over": 1045
   },
   "per_channel_raw": {
     "arxiv": 4808,
@@ -92,152 +92,6 @@
       "seen_on": "2026-12-25"
     },
     {
-      "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
-      "authors": [
-        "Jinyi Sun",
-        "Zuxing Lu",
-        "Yangsong Zhang",
-        "Han Zhou",
-        "Kangjie Ye",
-        "Ivan Laptev",
-        "Xingxing Zuo"
-      ],
-      "abstract": "Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving instructions on the fly while concurrently coordinating independent actions across body parts. However, existing generator-tracker approaches still face two key limitations: kinematic motion generators struggle to jointly support streaming and multi-track composition directly in robot space without retargeting artifacts, while whole-body controllers often degrade on unfamiliar generated compositions and lack autonomous recovery from falls. We present Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller (SSPARC), a unified framework that translates online multi-track language timelines directly into physically executable whole-body humanoid motion. Our generator operates natively in humanoid motion space via a part-aware causal autoencoder and an interval-aware rectified-flow denoiser, refined with root-smoothness fine-tuning to suppress token-boundary discontinuities. To close the distribution gap between generated references and physical control, we augment the controller's motion library with streams from the frozen generator and train a single unified whole-body policy through a differentiable world model, integrating hidden-reference fall recovery with a fall-state curriculum. On HumanML3D-G1, our generator approaches ground-truth text alignment (R@3 of 0.866 vs. 0.876) and reduces FID by over $40\\times$ relative to the strongest robot-native baseline (0.015 vs. 0.621). In physics simulation, SSPARC achieves 97.1% and 95.2% execution success on HumanML3D-G1 and BABEL-G1 with the lowest root-relative MPJPE (16.8 and 18.0 mm), and transfers zero-shot to a physical Unitree G1 for live streaming multi-track control, autonomous fall recovery, and motion resumption.",
-      "abstract_source": "https://arxiv.org/abs/2612.39819",
-      "arxiv_id": "2612.39819",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.39819",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "23 pages, 8 figures, 17 tables. Project page: https://rcl-robotics.github.io/ssparc-project/",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 116,
-        "core": [
-          "humanoid",
-          "humanoid robot",
-          "humanoid robots",
-          "unitree g1"
-        ],
-        "task": [
-          "whole body policy",
-          "whole body humanoid",
-          "fall recovery"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "retargeting"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.39819"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-25"
-    },
-    {
-      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
-      "authors": [
-        "Haoyin Fan",
-        "Yifan Zhang",
-        "Xu Yang",
-        "Zilong Huang",
-        "Xianyu Shu",
-        "Longtao Zeng",
-        "Hao Chen",
-        "Mengjun Chao",
-        "Boren Jiang",
-        "Ke Tang",
-        "Yucheng Zhang",
-        "Shuiqi Cheng",
-        "Jiarong Feng",
-        "Kai Wang",
-        "Zilong Zhang",
-        "Yi Liu",
-        "Jian Yin",
-        "Tianyuan Wei",
-        "Chujie Qin",
-        "Jingbo Gong",
-        "Qibin Hou",
-        "Han Qi",
-        "Shengsheng Qian",
-        "Li Zhang",
-        "Peng Lu",
-        "Chao Yu",
-        "Daquan Zhou",
-        "Liyun Li",
-        "Xuanyi Li"
-      ],
-      "abstract": "Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates obscure and reflect how policies compare on real robots. We introduce AWKN-Mark, the first diagnostic simulation benchmark for whole-body loco-manipulation on the EngineAI T800 Pro. It comprises 18 tasks, 62 scored stages, and 1,800 teleoperated demonstrations. The evaluator automatically advances to the next instruction when the robot meets the physical criteria for stage completion, enabling fine-grained evaluation without interrupting task execution. We evaluated six methods in 4,320 simulation trials. In 48 of 61 pairwise comparisons with identical whole-task success rates, mean stage scores revealed differences in how far the methods progressed. Under shifted initial conditions, all six methods showed larger drops in completion rates for grasp adjustment and object placement than for approach and alignment. We calibrated the simulator against real-world measurements and conducted a zero-shot real-to-sim evaluation of Awaken-HI and GR00T N1.7. Simulation preserved their real-world ranking on all four tasks. For Awaken-HI, simulated scores were within 10 percentage points of real-world scores on every task. AWKN-Mark enables researchers to evaluate humanoid loco-manipulation at scale, identify which skills need improvement, and screen policies for real-world deployment.",
-      "abstract_source": "https://arxiv.org/abs/2612.41209",
-      "arxiv_id": "2612.41209",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.41209",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "Project page: https://engineai-robotics.github.io/Awaken/",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 115,
-        "core": [
-          "humanoid",
-          "humanoids",
-          "engineai"
-        ],
-        "task": [
-          "loco manipulation",
-          "whole body loco",
-          "whole body humanoid"
-        ],
-        "body": [
-          "locomotion",
-          "whole body"
-        ],
-        "method": [
-          "teleoperated"
-        ],
-        "control": [],
-        "sim": [
-          "simulation benchmark"
-        ],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.41209"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-25"
-    },
-    {
       "title": "Feasibility-aware whole-body control for terrain-adaptive humanoid locomotion",
       "authors": [
         "hongtao zhang",
@@ -288,71 +142,6 @@
         "https://doi.org/10.1007/s10514-026-10263-6"
       ],
       "carried_over_since": "2026-10-05",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-25"
-    },
-    {
-      "title": "SteerWBC: Precise and Steerable Whole-Body Control for Humanoids",
-      "authors": [
-        "Jingze Zhang",
-        "Ziyu Meng",
-        "Dianyi Yang",
-        "Min Yang",
-        "Haoyu Shao",
-        "Xianhao Wang",
-        "Zimeng Yuan",
-        "Song-Chun Zhu",
-        "Baoxiong Jia",
-        "Siyuan Huang"
-      ],
-      "abstract": "Humanoid manipulation data remains scarce, while demonstrations from human hands, hand-held grippers, and other robots are far more abundant. Reusing these sources for humanoids requires a whole-body controller that executes sparse 6D keypoint trajectories with millimeter-level precision and coordinated body support. Existing imitation-based whole-body trackers, often lacking global position feedback, drift by several centimeters, whereas decoupled controllers recover end-effector precision at the cost of whole-body coordination. We present SteerWBC, a whole-body controller built to execute sparse keypoint trajectories steerably and precisely. We train a single masked Transformer directly with RL on a curated, physics-verified loco-manipulation corpus to track any of eight subsets of six keypoints spanning the pelvis, head, wrists, and ankles. Rather than imitating full-body reference motions, SteerWBC uses command-dependent supervision to focus precision on commanded keypoints while letting the supporting body coordinate and uncommanded arms balance, and feeds explicit heading-frame pose errors to suppress global drift. Across 1,383 unseen loco-manipulation test motions (9.8 h), SteerWBC achieves 7.0-7.2 mm wrist error (nearly $3\\times$ lower than Anchor 1 and $7\\times$ lower than ScaleBFM) and holds millimeter-level error on gripper and humanoid trajectories. Experiments in simulation and on a real Unitree G1 show that SteerWBC can directly replay demonstrations from other embodiments and serve as the execution layer for closed-loop visuomotor policies.",
-      "abstract_source": "https://arxiv.org/abs/2612.40660",
-      "arxiv_id": "2612.40660",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.40660",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "8 pages, 7 figures, 8 tables",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 114,
-        "core": [
-          "humanoid",
-          "humanoids",
-          "unitree g1"
-        ],
-        "task": [
-          "loco manipulation",
-          "whole body control",
-          "whole body controller"
-        ],
-        "body": [
-          "whole body",
-          "full body",
-          "pelvis"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": [
-          "gripper"
-        ]
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.40660"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -415,72 +204,6 @@
       "seen_on": "2026-12-25"
     },
     {
-      "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
-      "authors": [
-        "Ming Yang",
-        "Lulu Tang",
-        "Zhaowei Lu",
-        "Xin Deng",
-        "Hao Ji",
-        "Jingming Wu",
-        "Siyu Chen",
-        "Xinrun Xu",
-        "Yibo Peng",
-        "Ziluo Ding",
-        "Zhiyuan Xu",
-        "Jian Tang",
-        "Tiejun Huang"
-      ],
-      "abstract": "Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. While internet data offer a scalable alternative, effective transfer requires both visual and motion alignment with target tasks. We propose Hi-H2H, a framework that introduces task-oriented human data as an intermediate training stage between policy pretraining and real-robot post-training. We build a wearable system to synchronously capture egocentric video, whole-body motion, and hand motion during task execution, without requiring a physical robot. We further investigate three motion-supervision interfaces: human-space poses, robot-space joint targets, and simulation-based controller tracking. Our results show that robot-space joint supervision improves motion prediction over human-space poses. Across two policy backbones and five long-horizon tasks, Hi-H2H achieves success rates of \\textbf{84\\%} with GR00T and 76\\% with FasterWAM, matching robot-only training while reducing real-robot demonstration time by up to 66.7\\%.",
-      "abstract_source": "https://arxiv.org/abs/2612.40758",
-      "arxiv_id": "2612.40758",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.40758",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 112,
-        "core": [
-          "humanoid"
-        ],
-        "task": [
-          "loco manipulation",
-          "whole body loco",
-          "whole body motion"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "human motion",
-          "egocentric video",
-          "teleoperation"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.40758"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-25"
-    },
-    {
       "title": "Learning to walk up and down stairs with the Unitree G1 humanoid robot",
       "authors": [
         "Ηλια Δημητρης",
@@ -533,64 +256,6 @@
         "https://doi.org/10.26233/heallink.tuc.105948"
       ],
       "carried_over_since": "2026-10-10",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-25"
-    },
-    {
-      "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
-      "authors": [
-        "Wenxuan Ma",
-        "Jens Beißwenger",
-        "Anna Manasyan",
-        "Georg Martius",
-        "Wieland Brendel"
-      ],
-      "abstract": "Physics-based retargeting of human motions provides dynamically feasible trajectories as high quality training data for general robot control, but retargeting whole-body motions that involve human-object interaction is difficult. Trajectory optimization, the main approach to this problem, has so far worked mostly on hand-only manipulation clips or full-body motions without objects. We present Policy-Prior-Anchored Trajectory Optimization (PPATO), which extends this success to whole-body manipulation by introducing a general locomotion-tracking policy into the optimization loop. This surprisingly simple addition provides a strong prior for whole-body optimization that shrinks the effective search space. It allows the solver to concentrate more on handling the objects rather than keeping balance and refining body posture. With PPATO, the retargeted motions achieve an 87.2% success rate on OMOMO and halves the object tracking error of the strongest baseline. It is also 1.4x faster because it needs only half as many samples per iteration. Using these higher-quality retargeted motions, we train a multi-clip box-carrying policy that achieves an 89.1% success rate in simulation. Together, these results establish PPATO as a scalable source of physically consistent whole-body interaction data, a key step towards general-purpose humanoid loco-manipulation policies.",
-      "abstract_source": "https://arxiv.org/abs/2612.41247",
-      "arxiv_id": "2612.41247",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.41247",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 111,
-        "core": [
-          "humanoid"
-        ],
-        "task": [
-          "loco manipulation",
-          "whole body manipulation"
-        ],
-        "body": [
-          "locomotion",
-          "whole body",
-          "full body"
-        ],
-        "method": [
-          "retargeting",
-          "retargeted"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.41247"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -3412,69 +3077,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.39999"
       ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-25"
-    },
-    {
-      "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
-      "authors": [
-        "Minghua Liu",
-        "Bingqing Zhao",
-        "Han Yu",
-        "Yuchen Huang",
-        "Yifan Wang",
-        "LingTak Chung",
-        "Jintao Xu",
-        "Xinzhou Wang"
-      ],
-      "abstract": "YanLing turns language requests and human demonstrations into whole-body humanoid skills. It represents each interaction through contacts between the robot and moving surfaces. These contacts guide dexterous retargeting, let a single demonstration support multiple approaches and layouts, and provide targets for object-conditioned control. Across 47 object types in GRAB, YanLing completes 84.5% of guided tabletop replays (153 of 181). On 400 layout requests, contact-aware search and trajectory refinement produce 325 motor demonstrations that pass independent free-base replay, 6.5 times the yield of direct command transfer. In 204 paired trials with a pedal bin displaced by 4 cm, the controller opens the lid beyond one radian in 98.0% of trials with object feedback and 21.6% without it. On a physical Unitree G1, we demonstrate coordinated reaching, grasping and stepping in refrigerator opening, can retrieval and paper disposal.",
-      "abstract_source": "https://arxiv.org/abs/2612.41243",
-      "arxiv_id": "2612.41243",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.41243",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "32 pages. Project page https://forgeai-robotics.github.io/YanLing/ . Code https://github.com/ForgeAI-Robotics/YanLing",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 106,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [
-          "whole body humanoid"
-        ],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "retargeting",
-          "human demonstrations"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [
-          "tabletop"
-        ],
-        "soft_negative": [
-          "grasping"
-        ]
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.41243"
-      ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -4255,6 +3858,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.40954"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -6816,6 +6420,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.40767"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -8246,6 +7851,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.39824"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -9792,7 +9398,8 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
         "https://ieeexplore.ieee.org/document/11865170/"
@@ -10991,8 +10598,8 @@
         "Diego F. Carvajal-Flores",
         "Maria Fernanda Cabrera-Umpierrez"
       ],
-      "abstract": null,
-      "abstract_source": null,
+      "abstract": "The rapid aging of the global population necessitates innovative solutions to preserve the mobility and autonomy of older adults. Conventional physical therapy often faces challenges such as limited specialized personnel and low patient adherence. This paper presents “NAOFit”, a humanoid robot-assisted system designed to autonomously guide and supervise upper-limb rehabilitation exercises. The proposed architecture integrates a NAO V6 robot for exercise demonstration and social interaction with Google MediaPipe for markerless, real-time human pose estimation. A custom algorithm calculates the Euclidean distance between the robot's joint kinematic model and the user's detected landmarks to generate immediate performance feedback. The system was validated in a study with 10 participants, including a group of older adults (N=5). Experimental results demonstrate that the system accurately tracks user movements, achieving a pose similarity score exceeding 85% across seven prescribed exercises. Furthermore, qualitative evaluation using Godspeed Questionnaire reveals high user acceptance, with participants perceiving the robot as safe and competent. These findings suggest that NAOFit is a viable, cost-effective solution for promoting physical activity in residential geriatric care.",
+      "abstract_source": "https://doi.org/10.1109/embc60369.2026.11837102",
       "arxiv_id": null,
       "doi": "10.1109/embc60369.2026.11837102",
       "paper_url": "https://ieeexplore.ieee.org/document/11837102/",
@@ -11025,7 +10632,8 @@
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11837102/"
+        "https://ieeexplore.ieee.org/document/11837102/",
+        "https://doi.org/10.1109/embc60369.2026.11837102"
       ],
       "carried_over_since": "2026-12-24",
       "dedupe": "new",
@@ -21870,6 +21478,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.40603"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -29248,7 +28857,8 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
         "https://ieeexplore.ieee.org/document/11865174/"
@@ -29570,6 +29180,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.40194"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -29906,6 +29517,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.39895"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -30501,6 +30113,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.40082"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -35451,6 +35064,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.40699"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -36047,6 +35661,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.41192"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -42956,6 +42571,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.41052"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
@@ -50217,6 +49833,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.40964"
       ],
+      "carried_over_since": "2026-12-25",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-25"
