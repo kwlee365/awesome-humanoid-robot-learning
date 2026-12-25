@@ -8381,6 +8381,11 @@
       "kind": "verification-limit",
       "reason": "WebFetch paraphrases abstracts and cannot supply them verbatim, so no candidate was added this run.",
       "detected_on": "2026-12-24"
+    },
+    {
+      "kind": "discovery-gap",
+      "reason": "OpenAlex returned HTTP 401 for 2026-12 and 2026-11; coverage of venue-published work for those months is incomplete. arXiv and Crossref were swept (arXiv windows were split because >2000 results). Abstracts for added papers come from arXiv API text carried in the candidate record; WebFetch only confirmed title, v1 date, links and real-robot use.",
+      "detected_on": "2026-12-25"
     }
   ]
 }
