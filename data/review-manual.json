@@ -8490,6 +8490,23 @@
       "kind": "discovery-channel-failure",
       "reason": "2026-12-25 PM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete for those channels/months. Not searched by hand this run.",
       "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.40954",
+      "reason": "2026-12-26 AM run: read arXiv abstract via API; embodied-AI compute profiling benchmark, not humanoid-specific",
+      "detected_on": "2026-12-26"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-26 AM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete. Not searched by hand this run.",
+      "detected_on": "2026-12-26"
+    },
+    {
+      "kind": "candidate-held-for-review",
+      "arxiv_id": "2612.33213",
+      "reason": "2026-12-26 AM: Movens-Live (humanoid full-duplex speech+motion) read abstract only; real-robot, code and section fit unverified, not added",
+      "detected_on": "2026-12-26"
     }
   ]
 }
