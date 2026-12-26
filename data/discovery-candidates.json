@@ -17,7 +17,7 @@
     "new": 1038,
     "similar_to_listed": 4,
     "already_listed": 491,
-    "carried_over": 1039
+    "carried_over": 1042
   },
   "per_channel_raw": {
     "arxiv": 4808,
@@ -5151,11 +5151,13 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
         "https://ieeexplore.ieee.org/document/11847435/"
       ],
+      "carried_over_since": "2026-12-26",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-26"
@@ -19416,11 +19418,13 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
         "https://ieeexplore.ieee.org/document/11839374/"
       ],
+      "carried_over_since": "2026-12-26",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-26"
@@ -23322,11 +23326,13 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref"
+        "crossref",
+        "s2"
       ],
       "urls": [
         "https://ieeexplore.ieee.org/document/11840559/"
       ],
+      "carried_over_since": "2026-12-26",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-26"

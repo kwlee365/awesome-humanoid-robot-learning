@@ -804,6 +804,12 @@
       "detected_on": "2026-12-25"
     },
     {
+      "kind": "candidate-held-for-review",
+      "arxiv_id": "2611.37971",
+      "reason": "2026-12-26: Shared-Policy Dual-Humanoid Object Carrying (G1 WBC, Loco-Manipulation fit) - abs page date 2026/09 conflicts with 2611 id; real-robot/code unverified, not added",
+      "detected_on": "2026-12-26"
+    },
+    {
       "kind": "out-of-scope",
       "reason": "2026-12-13 AM run: read abstract from discovery record; dialogue system for social humanoid, no control/learning.",
       "arxiv_id": "2611.39407",
@@ -1891,6 +1897,12 @@
       "arxiv_id": "2612.39999",
       "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); generic data-mixture allocation for policy hill climbing; not humanoid-specific",
       "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.40767",
+      "reason": "2026-12-26 run: acceptance survey of service robots; social science",
+      "detected_on": "2026-12-26"
     },
     {
       "kind": "out-of-scope",
@@ -10492,6 +10504,11 @@
     {
       "kind": "discovery-channel-failure",
       "reason": "2026-12-26 AM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete. Not searched by hand this run.",
+      "detected_on": "2026-12-26"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-26 PM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete. Not searched by hand this run.",
       "detected_on": "2026-12-26"
     },
     {
