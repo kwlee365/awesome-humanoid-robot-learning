@@ -8524,6 +8524,101 @@
       "kind": "discovery-channel-failure",
       "reason": "2026-12-26 PM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete. Not searched by hand this run.",
       "detected_on": "2026-12-26"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "2026-12-27 AM: human egocentric motion reconstruction (abs page read: wearable sensors, humanoid skeleton annotation only) (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.38400",
+      "reason": "2026-12-27 AM: crowd motion diffusion, not humanoid robot learning (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.12375",
+      "reason": "2026-12-27 AM: adversarial patches for visual policies (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.18229",
+      "reason": "2026-12-27 AM: topological VLN navigation, no humanoid contribution (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24210",
+      "reason": "2026-12-27 AM: XR motion agents (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33674",
+      "reason": "2026-12-27 AM: HRI user study (humanoid coach) (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14487",
+      "reason": "2026-12-27 AM: HRI heart-rate pacer study (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29852",
+      "reason": "2026-12-27 AM: risk/autonomy assessment, wheelchair pushing (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.08956",
+      "reason": "2026-12-27 AM: agentic VLN harness (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.08327",
+      "reason": "2026-12-27 AM: HRI autism imitation assessment (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.35051",
+      "reason": "2026-12-27 AM: construction-site integration discussion paper (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.09558",
+      "reason": "2026-12-27 AM: spike-based world action model, not humanoid-specific (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.40954",
+      "reason": "2026-12-27 AM: embodied AI systems characterization (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29267",
+      "reason": "2026-12-27 AM: generic MARL differentiable world models (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.26712",
+      "reason": "2026-12-27 AM: 2D animation performance system (judged from candidate record title/abstract)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-27 AM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete. Not searched by hand. No paper verified with a readable verbatim abstract this run; 0 added.",
+      "detected_on": "2026-12-27"
     }
   ]
 }
