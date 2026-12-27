@@ -8619,6 +8619,101 @@
       "kind": "discovery-channel-failure",
       "reason": "2026-12-27 AM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete. Not searched by hand. No paper verified with a readable verbatim abstract this run; 0 added.",
       "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "2026-12-27 PM: egocentric human motion reconstruction, no robot (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.38400",
+      "reason": "2026-12-27 PM: crowd motion diffusion, not humanoid robot learning (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.12375",
+      "reason": "2026-12-27 PM: adversarial patches on generic robot policies (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.18229",
+      "reason": "2026-12-27 PM: VLN topological navigation, not humanoid-specific (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33213",
+      "reason": "2026-12-27 PM: humanoid speech+motion interaction model, HRI/generation without robot control; borderline (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24210",
+      "reason": "2026-12-27 PM: XR motion agents, no robot (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33674",
+      "reason": "2026-12-27 PM: HRI user study (coach) (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14487",
+      "reason": "2026-12-27 PM: HRI pacer study (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29852",
+      "reason": "2026-12-27 PM: assistive robot risk assessment (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.11601",
+      "reason": "2026-12-27 PM: text-to-motion workflow tool, no learned control (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.08956",
+      "reason": "2026-12-27 PM: VLN harness, not humanoid-specific (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.08327",
+      "reason": "2026-12-27 PM: autism child-robot study (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34084",
+      "reason": "2026-12-27 PM: human walking biomechanics model, no robot (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2604.27583",
+      "reason": "2026-12-27 PM: infant motion retargeting to iCub/dev. sims; developmental science, borderline (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.18815",
+      "reason": "2026-12-27 PM: ASLIP reduced-order model RL, simulation-only template model; borderline (judged from arXiv abstract in candidate record)",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-27 PM: OpenAlex HTTP 401 for 2026-11 and 2026-12; arXiv twin resolution hit HTTP 429; coverage incomplete, not searched by hand.",
+      "detected_on": "2026-12-27"
     }
   ]
 }

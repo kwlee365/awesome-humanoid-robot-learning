@@ -150,6 +150,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.11](https://arxiv.org/abs/2611.39194), ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video
 - [arXiv 2026.11](https://arxiv.org/abs/2611.38651), ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment
 - [arXiv 2026.11](https://arxiv.org/abs/2611.38630), FMP: Flow-Matching Motion Prior for Humanoid Control
+- [arXiv 2026.11](https://arxiv.org/abs/2611.37971), Shared-Policy Dual-Humanoid Object Carrying via an End-to-End Whole-Body Control Pipeline
 - [arXiv 2026.11](https://arxiv.org/abs/2611.37854), ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision
 - [arXiv 2026.11](https://arxiv.org/abs/2611.37025), Predicting Body-Part Engagement for Humanoid Loco-Manipulation
 - [arXiv 2026.11](https://arxiv.org/abs/2611.36906), PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces
@@ -765,6 +766,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [1999](https://www.cell.com/trends/cognitive-sciences/abstract/S1364-6613(99)01327-3), Is imitation learning the route to humanoid robots?
 
 ## Teleoperation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.37182), RGBMimic: Direct Humanoid Control from Monocular RGB Video
 - [arXiv 2026.12](https://arxiv.org/abs/2612.21978), SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
 - [arXiv 2026.12](https://arxiv.org/abs/2612.21807), PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
 - [arXiv 2026.12](https://arxiv.org/abs/2612.17873), HumarGen: Human-Like Arm Posture Generation for Long-Horizon Wrist Tracking in Humanoids
@@ -1188,6 +1190,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [Science Robotics 2026](https://doi.org/10.1126/scirobotics.aec7205), Convergent binocular stereo: Depth perception for humanoid robot vision
 - [arXiv 2026.06](https://arxiv.org/abs/2606.19512) / T-MECH 2026, Proprioceptive Invariant State Estimation for Humanoid Robots on Non-Inertial Ground
 - [arXiv 2026.05](https://arxiv.org/abs/2605.17681) / RSS 2026, PRIME: Physically-consistent Robotic Inertial and Motion Estimation for Legged and Humanoid Robots
+- [arXiv 2026.05](https://arxiv.org/abs/2605.01427) / RA-L 2026, SixthSense: Proprioception-Only Whole-Body Wrench Estimation for Humanoids
 - [arXiv 2025.11](https://arxiv.org/abs/2511.18857), AutoOdom: Learning Auto-regressive Proprioceptive Odometry for Legged Locomotion
 - [arXiv 2025.11](https://arxiv.org/abs/2511.16306), InEKFormer: A Hybrid State Estimator for Humanoid Robots
 - [arXiv 2025.07](https://arxiv.org/abs/2507.10105) / RA-L 2025, Physics-Informed Neural Networks with Unscented Kalman Filter for Sensorless Joint Torque Estimation
