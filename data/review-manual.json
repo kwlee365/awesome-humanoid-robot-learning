@@ -8714,6 +8714,286 @@
       "kind": "discovery-channel-failure",
       "reason": "2026-12-27 PM: OpenAlex HTTP 401 for 2026-11 and 2026-12; arXiv twin resolution hit HTTP 429; coverage incomplete, not searched by hand.",
       "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.37604",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.31680",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.39824",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.38820",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33284",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34237",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29914",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.38728",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34405",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34907",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.39655",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.35975",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.40603",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.17758",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.41634",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.17166",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.31531",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33612",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.35284",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.39744",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.35882",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.36878",
+      "reason": "2026-12-28 AM: Franka-only proprioceptive contact estimation, no humanoid experiments",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.35085",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14348",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.36216",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.21354",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14156",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.06259",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.17195",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34892",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24500",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.36192",
+      "reason": "2026-12-28 AM: human locomotion dataset (pure human motion; section removed)",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.19929",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.09437",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.39232",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.01350",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14932",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.39566",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.20783",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14562",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.26668",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33991",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.20106",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2608.07005",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.07347",
+      "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-28 AM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete, not searched by hand. Backfill paused (queue >400).",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-28 AM: Semantic Scholar batch HTTP 429 during --refresh; 400 listed records not checked for a venue promotion. 0 promotions applied (80 left for a human).",
+      "detected_on": "2026-12-28"
     }
   ]
 }
