@@ -11,17 +11,17 @@
     "openalex"
   ],
   "counts": {
-    "raw": 5851,
-    "relevant": 967,
-    "merged": 1533,
-    "new": 1035,
+    "raw": 5859,
+    "relevant": 968,
+    "merged": 1534,
+    "new": 1036,
     "similar_to_listed": 4,
     "already_listed": 494,
-    "carried_over": 1057
+    "carried_over": 1039
   },
   "per_channel_raw": {
     "arxiv": 4808,
-    "crossref": 1043
+    "crossref": 1051
   },
   "failures": [
     {
@@ -24414,6 +24414,51 @@
         "https://doi.org/10.1117/12.3134277"
       ],
       "carried_over_since": "2026-10-13",
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-28"
+    },
+    {
+      "title": "Video2G1: A Full-Chain Monocular-Video-to-Humanoid Pipeline with Grounding and Contact-Aware Motion Bridging",
+      "authors": [
+        "Xiaoyangke Jin",
+        "Mian Zhou",
+        "Xihan Bian"
+      ],
+      "abstract": null,
+      "abstract_source": null,
+      "arxiv_id": null,
+      "doi": "10.1109/araeml70970.2026.11855775",
+      "paper_url": "https://ieeexplore.ieee.org/document/11855775/",
+      "venue": "2026 3rd International Conference on Advanced Robotics, Automation Engineering and Machine Learning (ARAEML)",
+      "venue_hint": "2026 3rd International Conference on Advanced Robotics, Automation Engineering and Machine Learning (ARAEML)",
+      "publication_status": "published",
+      "first_public_date": "2026-12",
+      "date_basis": "crossref-created",
+      "crossref_type": "proceedings-article",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 102,
+        "core": [
+          "humanoid"
+        ],
+        "task": [],
+        "body": [],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "crossref"
+      ],
+      "urls": [
+        "https://ieeexplore.ieee.org/document/11855775/"
+      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-28"

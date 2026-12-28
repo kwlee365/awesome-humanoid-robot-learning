@@ -561,6 +561,12 @@
       "detected_on": "2026-12-27"
     },
     {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.11601",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
       "kind": "real-robot-unverified",
       "detected_on": "2026-11-10",
       "arxiv_id": "2611.11665",
@@ -859,6 +865,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2611.39407",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2611.39566",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -1057,6 +1069,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.08327",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-09 AM run: read abs page. Data-privacy analysis of retargeted humanoid datasets (operator re-identification); no robot learning/control method.",
       "arxiv_id": "2612.08583",
       "detected_on": "2026-12-09"
@@ -1126,6 +1144,12 @@
       "arxiv_id": "2612.08956",
       "reason": "2026-12-27 PM: VLN harness, not humanoid-specific (judged from arXiv abstract in candidate record)",
       "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.08956",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
     },
     {
       "kind": "out-of-scope",
@@ -1204,6 +1228,12 @@
       "arxiv_id": "2612.09558",
       "reason": "2026-12-27 AM: spike-based world action model, not humanoid-specific (judged from candidate record title/abstract)",
       "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.09558",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
     },
     {
       "kind": "out-of-scope",
@@ -1300,6 +1330,12 @@
       "arxiv_id": "2612.12375",
       "reason": "2026-12-27 PM: adversarial patches on generic robot policies (judged from arXiv abstract in candidate record)",
       "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.12375",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
     },
     {
       "kind": "out-of-scope",
@@ -1489,6 +1525,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.14487",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.14562",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -1615,6 +1657,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.18229",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 AM run: read abs page and abstract; ASLIP reduced-order model RL for planar biped stability; not humanoid robot learning.",
       "arxiv_id": "2612.18815",
       "detected_on": "2026-12-16"
@@ -1658,6 +1706,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.18815",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 AM run: read abs page and abstract; visual-inertial 3D reconstruction; no humanoid.",
       "arxiv_id": "2612.19402",
       "detected_on": "2026-12-16"
@@ -1685,6 +1739,12 @@
       "arxiv_id": "2612.19402",
       "reason": "2026-12-24 AM run: judged from title and discovery abstract listing (not a full read); visual-inertial reconstruction, not humanoid.",
       "detected_on": "2026-12-24"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.19402",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
     },
     {
       "kind": "out-of-scope",
@@ -1808,6 +1868,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.24210",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.24500",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -1905,6 +1971,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-19 PM run: read arXiv abstract; real-to-sim digital-twin framework, humanoid incidental.",
       "arxiv_id": "2612.26114",
       "detected_on": "2026-12-19"
@@ -1959,6 +2031,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.26712",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.28180",
       "reason": "2026-12-21 PM run: read arXiv abstract; XR motion-agent architecture proposal, no experiments.",
       "detected_on": "2026-12-21"
@@ -1992,6 +2070,12 @@
       "arxiv_id": "2612.29267",
       "reason": "2026-12-27 AM: generic MARL differentiable world models (judged from candidate record title/abstract)",
       "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29267",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
     },
     {
       "kind": "out-of-scope",
@@ -2037,6 +2121,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.29852",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.29914",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -2073,6 +2163,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.31958",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.33213",
       "reason": "2026-12-22 PM run: read arXiv abstract; speech/motion interaction, human-robot interaction rather than learning-control scope.",
       "detected_on": "2026-12-22"
@@ -2101,6 +2197,12 @@
       "arxiv_id": "2612.33213",
       "reason": "2026-12-27 PM: humanoid speech+motion interaction model, HRI/generation without robot control; borderline (judged from arXiv abstract in candidate record)",
       "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33213",
+      "reason": "2026-12-28 PM: humanoid speech+whole-body-motion generation for dialogue; no real-robot control or listed-section fit; judged from arXiv abstract",
+      "detected_on": "2026-12-28"
     },
     {
       "kind": "out-of-scope",
@@ -2152,6 +2254,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.33674",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.33991",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -2167,6 +2275,12 @@
       "arxiv_id": "2612.34084",
       "reason": "2026-12-27 PM: human walking biomechanics model, no robot (judged from arXiv abstract in candidate record)",
       "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34084",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
     },
     {
       "kind": "out-of-scope",
@@ -2227,6 +2341,12 @@
       "arxiv_id": "2612.35051",
       "reason": "2026-12-27 AM: construction-site integration discussion paper (judged from candidate record title/abstract)",
       "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.35051",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
     },
     {
       "kind": "out-of-scope",
@@ -2302,6 +2422,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.38400",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.38728",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -2338,6 +2464,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.39999",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.40603",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -2350,6 +2482,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.40767",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.40954",
       "reason": "2026-12-26 AM run: read arXiv abstract via API; embodied-AI compute profiling benchmark, not humanoid-specific",
       "detected_on": "2026-12-26"
@@ -2359,6 +2497,12 @@
       "arxiv_id": "2612.40954",
       "reason": "2026-12-27 AM: embodied AI systems characterization (judged from candidate record title/abstract)",
       "detected_on": "2026-12-27"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.40954",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
     },
     {
       "kind": "discovery-channel-failure",
@@ -10979,6 +11123,11 @@
     {
       "kind": "discovery-channel-failure",
       "reason": "2026-12-28 AM: Semantic Scholar batch HTTP 429 during --refresh; 400 listed records not checked for a venue promotion. 0 promotions applied (80 left for a human).",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-28 PM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete, not searched by hand. Backfill paused (queue >400). 24 candidates read: 1 added, 23 rejected.",
       "detected_on": "2026-12-28"
     },
     {

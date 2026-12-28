@@ -35,6 +35,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.12](https://arxiv.org/abs/2612.39159), LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.38709), ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers, [website](http://sorenshi.github.io/retone-project-page/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.37691), Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video, [website](https://hojjunekim.github.io/kit)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.37604), Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 - [arXiv 2026.12](https://arxiv.org/abs/2612.36576), CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.36166), MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs, [website](https://dscho1234.github.io/MemSeek/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.36163), HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own

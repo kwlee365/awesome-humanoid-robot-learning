@@ -573,12 +573,12 @@
         },
         {
           "doi": "10.5281/zenodo.21964663",
-          "title": "FWL-ThinkingLM v4.1: A Complete Axiom System Unifying Robot Underlying Logic — FWL Manifold Principle",
+          "title": "FWL-ThinkingLM v4.1: A Complete Axiom System Unifying Robot Underlying Logic \u2014 FWL Manifold Principle",
           "note": "Self-uploaded Zenodo record (since removed by the author) using invented pseudo-axiomatic terminology with no genuine methodology or experiments."
         },
         {
           "doi": "10.5281/zenodo.21272840",
-          "title": "HCRGD‑Robotics: II — A Geometric‑Energy Coupling Framework for Locomotion Dynamics Control of Humanoid Robots",
+          "title": "HCRGD\u2011Robotics: II \u2014 A Geometric\u2011Energy Coupling Framework for Locomotion Dynamics Control of Humanoid Robots",
           "note": "Self-published pseudo-physics manifesto by a single author, explicitly stating no simulation or hardware testing has been done."
         },
         {
@@ -715,7 +715,7 @@
       "items": [
         {
           "doi": "10.1002/advs.76736",
-          "title": "Leading the Pack: Next‐Generation Batteries for Humanoid Robotics",
+          "title": "Leading the Pack: Next\u2010Generation Batteries for Humanoid Robotics",
           "note": "Advanced Science review article on battery energy/power-density requirements for humanoid deployment; no original robot, control, or learning contribution."
         },
         {
@@ -943,12 +943,12 @@
         },
         {
           "doi": "10.5281/zenodo.21964663",
-          "title": "FWL-ThinkingLM v4.1: A Complete Axiom System Unifying Robot Underlying Logic — FWL Manifold Principle",
+          "title": "FWL-ThinkingLM v4.1: A Complete Axiom System Unifying Robot Underlying Logic \u2014 FWL Manifold Principle",
           "note": "Self-published theoretical 'axiom system' manifesto on Zenodo with no experiments or robot learning content."
         },
         {
           "doi": "10.5281/zenodo.21272840",
-          "title": "HCRGD‑Robotics: II — A Geometric‑Energy Coupling Framework for Locomotion Dynamics Control of Humanoid Robots",
+          "title": "HCRGD\u2011Robotics: II \u2014 A Geometric\u2011Energy Coupling Framework for Locomotion Dynamics Control of Humanoid Robots",
           "note": "Self-published theoretical framework deposit on Zenodo, no experiments, matches manifesto-type exclusion."
         },
         {
@@ -1162,7 +1162,7 @@
         {
           "doi": "10.1109/lra.2026.3732845",
           "title": "LNP: Liquid Network Policy for Humanoid Whole-Body Motion Tracking",
-          "note": "Primary source blocked (IEEE Xplore 202 bot-check), no arXiv twin found via search. Note for future runs: title/authors suggest this is likely an in-scope RL whole-body-tracking paper published in IEEE RA-L — worth rechecking once an accessible copy (arXiv twin or open-access PDF) appears."
+          "note": "Primary source blocked (IEEE Xplore 202 bot-check), no arXiv twin found via search. Note for future runs: title/authors suggest this is likely an in-scope RL whole-body-tracking paper published in IEEE RA-L \u2014 worth rechecking once an accessible copy (arXiv twin or open-access PDF) appears."
         },
         {
           "doi": "10.1109/iscer70245.2026.11681325",
@@ -1192,7 +1192,7 @@
         {
           "doi": "10.1109/ur69537.2026.11626674",
           "title": "Reinforcement Learning-based Impact Forces-Optimized Gait Control for Humanoid Locomotion: Toward Smooth and Quiet Walking",
-          "note": "Primary source blocked (IEEE Xplore 202 bot-check), no arXiv twin found via search. Note for future runs: title/authors suggest this is likely an in-scope RL gait paper validated on a G1 humanoid — worth rechecking once an accessible copy appears."
+          "note": "Primary source blocked (IEEE Xplore 202 bot-check), no arXiv twin found via search. Note for future runs: title/authors suggest this is likely an in-scope RL gait paper validated on a G1 humanoid \u2014 worth rechecking once an accessible copy appears."
         }
       ]
     },
@@ -1339,12 +1339,12 @@
       "items": [
         {
           "doi": "10.5281/zenodo.21964663",
-          "title": "FWL-ThinkingLM v4.1: A Complete Axiom System Unifying Robot Underlying Logic — FWL Manifold Principle",
+          "title": "FWL-ThinkingLM v4.1: A Complete Axiom System Unifying Robot Underlying Logic \u2014 FWL Manifold Principle",
           "note": "Zenodo record now returns HTTP 410 Gone (removed by Zenodo). No verifiable content; title pattern matches self-published pseudo-scientific 'axiom system' content, not a robotics paper."
         },
         {
           "doi": "10.5281/zenodo.21272840",
-          "title": "HCRGD‑Robotics: II — A Geometric‑Energy Coupling Framework for Locomotion Dynamics Control of Humanoid Robots",
+          "title": "HCRGD\u2011Robotics: II \u2014 A Geometric\u2011Energy Coupling Framework for Locomotion Dynamics Control of Humanoid Robots",
           "note": "Self-published Zenodo preprint by a single author, explicitly a theory-only 'Part II' with numerical simulation and hardware testing still pending; no institutional affiliation, no peer review, no learning component. Same self-published-theory-mill pattern as the FWL-ThinkingLM entry above."
         },
         {
@@ -4437,7 +4437,7 @@
         },
         {
           "arxiv_id": "2609.38395",
-          "title": "Unified Optimality Conditions for Stochastic Optimal Control in the Rough Path and Itô Frameworks",
+          "title": "Unified Optimality Conditions for Stochastic Optimal Control in the Rough Path and It\u00f4 Frameworks",
           "note": "pure control theory; no robot"
         },
         {
@@ -6700,17 +6700,17 @@
         },
         {
           "doi": "10.5281/zenodo.22643324",
-          "title": "基于太极势能场与策略调制的搏斗机器人全身控制(V5迭代修正版) Title: Whole‑Body Control of Fighting Robots Based on Taiji Potential Field and Strategy Modulation (V5 Iterative Revised Edition)",
+          "title": "\u57fa\u4e8e\u592a\u6781\u52bf\u80fd\u573a\u4e0e\u7b56\u7565\u8c03\u5236\u7684\u640f\u6597\u673a\u5668\u4eba\u5168\u8eab\u63a7\u5236(V5\u8fed\u4ee3\u4fee\u6b63\u7248) Title: Whole\u2011Body Control of Fighting Robots Based on Taiji Potential Field and Strategy Modulation (V5 Iterative Revised Edition)",
           "note": "unreviewed Zenodo upload, fighting-robot theory; no verifiable robot experiments"
         },
         {
           "doi": "10.5281/zenodo.21964663",
-          "title": "FWL-ThinkingLM v4.1: A Complete Axiom System Unifying Robot Underlying Logic — FWL Manifold Principle",
+          "title": "FWL-ThinkingLM v4.1: A Complete Axiom System Unifying Robot Underlying Logic \u2014 FWL Manifold Principle",
           "note": "unreviewed Zenodo upload, axiom-system theory; no robot experiments"
         },
         {
           "doi": "10.5281/zenodo.21272840",
-          "title": "HCRGD‑Robotics: II — A Geometric‑Energy Coupling Framework for Locomotion Dynamics Control of Humanoid Robots",
+          "title": "HCRGD\u2011Robotics: II \u2014 A Geometric\u2011Energy Coupling Framework for Locomotion Dynamics Control of Humanoid Robots",
           "note": "unreviewed Zenodo upload, theoretical framework"
         },
         {
@@ -8993,6 +8993,155 @@
     {
       "kind": "discovery-channel-failure",
       "reason": "2026-12-28 AM: Semantic Scholar batch HTTP 429 during --refresh; 400 listed records not checked for a venue promotion. 0 promotions applied (80 left for a human).",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.38400",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.12375",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.18229",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.24210",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33674",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14487",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29852",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.11601",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.08956",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.08327",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.35051",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.09558",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34084",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.39999",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.40954",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29267",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.18815",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.26712",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.19402",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.31958",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.39407",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.40767",
+      "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33213",
+      "reason": "2026-12-28 PM: humanoid speech+whole-body-motion generation for dialogue; no real-robot control or listed-section fit; judged from arXiv abstract",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-28 PM: OpenAlex HTTP 401 for 2026-11 and 2026-12; coverage incomplete, not searched by hand. Backfill paused (queue >400). 24 candidates read: 1 added, 23 rejected.",
       "detected_on": "2026-12-28"
     }
   ]
