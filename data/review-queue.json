@@ -919,6 +919,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.00657",
+      "reason": "2026-12-29 PM: generic world-action pretraining, not humanoid-specific; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.00757",
       "reason": "2026-12-21 PM run: read arXiv abstract; generic trajectory optimizer; humanoid one of three test platforms.",
       "detected_on": "2026-12-21"
@@ -1736,6 +1742,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.18815",
+      "reason": "2026-12-29 PM: reduced-order ASLIP model frontal-plane RL, not humanoid; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 AM run: read abs page and abstract; visual-inertial 3D reconstruction; no humanoid.",
       "arxiv_id": "2612.19402",
       "detected_on": "2026-12-16"
@@ -2013,6 +2025,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "2026-12-29 PM: egocentric human full-body motion reconstruction, no robot; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-19 PM run: read arXiv abstract; real-to-sim digital-twin framework, humanoid incidental.",
       "arxiv_id": "2612.26114",
       "detected_on": "2026-12-19"
@@ -2022,6 +2040,12 @@
       "arxiv_id": "2612.26114",
       "reason": "2026-12-25 PM run: read arXiv abstract (via discovery text); general real-to-sim framework (tabletop/bimanual focus); humanoid only incidental",
       "detected_on": "2026-12-25"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.26114",
+      "reason": "2026-12-29 PM: general real-to-sim framework, not humanoid-specific; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
     },
     {
       "kind": "borderline-scope",
@@ -2248,9 +2272,21 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.33213",
+      "reason": "2026-12-29 PM: humanoid speech+motion interaction generation, no listed-section fit; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.33284",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.33284",
+      "reason": "2026-12-29 PM: GPU simulator compilation layer, not humanoid-specific; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
     },
     {
       "kind": "out-of-scope",
@@ -2329,6 +2365,12 @@
       "arxiv_id": "2612.34084",
       "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34084",
+      "reason": "2026-12-29 PM: human-walking biomechanics model, no robot; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
     },
     {
       "kind": "out-of-scope",
@@ -2557,6 +2599,30 @@
       "arxiv_id": "2612.40954",
       "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.43292",
+      "reason": "2026-12-29 PM: sim-only motion editing of hand trajectories during turns; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.43538",
+      "reason": "2026-12-29 PM: actuator sizing workflow, simulation only; borderline Hardware Design, no real hardware; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.44148",
+      "reason": "2026-12-29 PM: egocentric tactile data-collection interface, tabletop dexterous hand; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.44714",
+      "reason": "2026-12-29 PM: retargeting survey/perspective, no listed-section fit; judged from arXiv abstract",
+      "detected_on": "2026-12-29"
     },
     {
       "kind": "discovery-channel-failure",
@@ -11190,8 +11256,23 @@
       "detected_on": "2026-12-29"
     },
     {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-29 PM: OpenAlex HTTP 401 for 2026-12 and 2026-11; coverage incomplete for venue-only work, months left unmarked; arXiv and Crossref swept",
+      "detected_on": "2026-12-29"
+    },
+    {
       "kind": "refresh-skipped",
       "reason": "2026-12-29 AM: discover.py --refresh aborted, export.arxiv.org rate-limited; promotions/enrichment not run this time",
+      "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "refresh-skipped",
+      "reason": "2026-12-29 PM: discover.py --refresh produced no output within 100s (arXiv API slow/rate-limited); promotions/enrichment not run",
+      "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "verification-limit",
+      "reason": "2026-12-29 PM: real_robot left null for 2612.43096 (abstract does not say whether the LocoManiLab tasks ran on hardware); no code verified for 2612.45000 (project page links amazon-far/RPL, a different project)",
       "detected_on": "2026-12-29"
     },
     {

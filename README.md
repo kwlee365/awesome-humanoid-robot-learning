@@ -26,8 +26,12 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.45358), MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes, [website](https://mimicduo.github.io) / [code](https://github.com/mimicduo/MimicDuo)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.44993), PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition, [website](https://yoontaecho.github.io/pact/)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.44790), HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.44425), Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.44265), Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.43096), Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots
 - [arXiv 2026.12](https://arxiv.org/abs/2612.42774), POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation, [website](https://xiaodao-chen.github.io/poinsot/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.42238), AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms
 - [arXiv 2026.12](https://arxiv.org/abs/2612.41247), PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction
@@ -837,6 +841,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12](https://arxiv.org/abs/2612.45000), Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion, [website](https://biham2027.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.41686), Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids
 - [arXiv 2026.12](https://arxiv.org/abs/2612.39146), Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives, [website](https://tohoku-neurobotics.github.io/aimp)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.23809), Learning to Walk from CAD: PPO-Based Locomotion Control for the PaiByTwo Biped
