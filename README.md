@@ -26,6 +26,10 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.44425), Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.44265), Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.42774), POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation, [website](https://xiaodao-chen.github.io/poinsot/)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.42238), AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms
 - [arXiv 2026.12](https://arxiv.org/abs/2612.41247), PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.41243), YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations, [website](https://forgeai-robotics.github.io/YanLing/) / [code](https://github.com/ForgeAI-Robotics/YanLing)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.40758), Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
@@ -833,6 +837,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12](https://arxiv.org/abs/2612.41686), Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids
 - [arXiv 2026.12](https://arxiv.org/abs/2612.39146), Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives, [website](https://tohoku-neurobotics.github.io/aimp)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.23809), Learning to Walk from CAD: PPO-Based Locomotion Control for the PaiByTwo Biped
 - [arXiv 2026.12](https://arxiv.org/abs/2612.16671), BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion
@@ -1126,6 +1131,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2022.12](https://arxiv.org/abs/2212.00541), Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo
 
 ## Navigation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.44446), Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.21739), STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds, [website](https://tianyuzhang503.github.io/STREAM-Nav/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.20769), Learning Contact-Guided Blind Navigation for Humanoid Robots
 - [arXiv 2026.12](https://arxiv.org/abs/2612.15247), LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze
@@ -1303,6 +1309,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [TRO 2017](https://ieeexplore.ieee.org/document/7827048), Proprioceptive actuator design in the MIT Cheetah: Impact mitigation and high‑bandwidth physical interaction for dynamic legged robots
 
 ## Simulation Benchmark
+- [arXiv 2026.12](https://arxiv.org/abs/2612.44088), BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence, [website](http://behavior-humanoid.stanford.edu/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.41209), AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation, [website](https://engineai-robotics.github.io/Awaken/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.14423), NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics
 - [arXiv 2026.12](https://arxiv.org/abs/2612.11989), HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks
