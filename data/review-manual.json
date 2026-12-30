@@ -9288,6 +9288,16 @@
       "kind": "refresh-skipped",
       "reason": "2026-12-29 PM: discover.py --refresh produced no output within 100s (arXiv API slow/rate-limited); promotions/enrichment not run",
       "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-30 AM: arXiv 2026-12 and 2026-11 rate-limited; OpenAlex 2026-12 and 2026-11 HTTP 401. Coverage incomplete; months left unmarked for re-sweep. Candidates 2612.43292 (TurnMimic) and 2612.43538 (actuator sizing) were read on their abs pages but the fetch tool could not return the abstract verbatim, so neither was added.",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "refresh-skipped",
+      "reason": "2026-12-30 AM: discover.py --refresh not run because the arXiv API was rate-limited in the same run; promotions/enrichment not run",
+      "detected_on": "2026-12-30"
     }
   ]
 }
