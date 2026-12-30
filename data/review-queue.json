@@ -1249,6 +1249,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.09558",
+      "reason": "2026-12-30 PM: read abstract; SNN world action model, humanoid only simulated demo",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-13 AM run: read abstract from discovery record; LLM temporal-reasoning QA benchmark, no robot.",
       "arxiv_id": "2612.10029",
       "detected_on": "2026-12-13"
@@ -1354,6 +1360,12 @@
       "arxiv_id": "2612.12375",
       "reason": "2026-12-29 AM: adversarial patches against VLA; not humanoid-specific; judged from arXiv abstract",
       "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.12375",
+      "reason": "2026-12-30 PM: read abstract; adversarial patch attack on VLA policies, not a humanoid-learning method",
+      "detected_on": "2026-12-30"
     },
     {
       "kind": "out-of-scope",
@@ -1555,6 +1567,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.14487",
+      "reason": "2026-12-30 PM: read abstract; HRI pacing user study",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.14562",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -1748,6 +1766,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.18815",
+      "reason": "2026-12-30 PM: read abstract; reduced-order biped models, simulation only",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-16 AM run: read abs page and abstract; visual-inertial 3D reconstruction; no humanoid.",
       "arxiv_id": "2612.19402",
       "detected_on": "2026-12-16"
@@ -1781,6 +1805,12 @@
       "arxiv_id": "2612.19402",
       "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.19402",
+      "reason": "2026-12-30 PM: read abstract; visual-inertial reconstruction, not humanoid-specific",
+      "detected_on": "2026-12-30"
     },
     {
       "kind": "out-of-scope",
@@ -1916,6 +1946,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.24210",
+      "reason": "2026-12-30 PM: read abstract; XR motion agent, human motion",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.24500",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -2031,6 +2067,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "2026-12-30 PM: read abstract; human egocentric motion reconstruction, no robot",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-19 PM run: read arXiv abstract; real-to-sim digital-twin framework, humanoid incidental.",
       "arxiv_id": "2612.26114",
       "detected_on": "2026-12-19"
@@ -2136,6 +2178,12 @@
       "arxiv_id": "2612.29267",
       "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.29267",
+      "reason": "2026-12-30 PM: read abstract; multi-agent RL with humanoid agents in sim, no robot focus",
+      "detected_on": "2026-12-30"
     },
     {
       "kind": "out-of-scope",
@@ -2374,6 +2422,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.34084",
+      "reason": "2026-12-30 PM: read abstract; biomechanics model of VPP",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.34182",
       "reason": "2026-12-22 PM run: read arXiv abstract; wheeled-bipedal residual control, not humanoid; abstract truncated on abs page.",
       "detected_on": "2026-12-22"
@@ -2524,6 +2578,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.38400",
+      "reason": "2026-12-30 PM: read abstract; human-crowd motion diffusion, no robot",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.38728",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -2602,6 +2662,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.40954",
+      "reason": "2026-12-30 PM: read abstract; systems benchmark of inference efficiency",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.43292",
       "reason": "2026-12-29 PM: sim-only motion editing of hand trajectories during turns; judged from arXiv abstract",
       "detected_on": "2026-12-29"
@@ -2623,6 +2689,18 @@
       "arxiv_id": "2612.44714",
       "reason": "2026-12-29 PM: retargeting survey/perspective, no listed-section fit; judged from arXiv abstract",
       "detected_on": "2026-12-29"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.44714",
+      "reason": "2026-12-30 PM: read abstract; survey of motion retargeting",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.45594",
+      "reason": "2026-12-30 PM: read abstract; low-cost Open Duck Mini biped, not humanoid; borderline",
+      "detected_on": "2026-12-30"
     },
     {
       "kind": "discovery-channel-failure",
@@ -11278,6 +11356,11 @@
     {
       "kind": "discovery-channel-failure",
       "reason": "2026-12-30 AM: arXiv 2026-12 and 2026-11 rate-limited; OpenAlex 2026-12 and 2026-11 HTTP 401. Coverage incomplete; months left unmarked for re-sweep. Candidates 2612.43292 (TurnMimic) and 2612.43538 (actuator sizing) were read on their abs pages but the fetch tool could not return the abstract verbatim, so neither was added.",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-30 PM: OpenAlex 401 for 2026-12 and 2026-11; coverage incomplete, months left unmarked. Backfill paused (1062 queued).",
       "detected_on": "2026-12-30"
     },
     {

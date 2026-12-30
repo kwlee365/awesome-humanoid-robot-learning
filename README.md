@@ -26,11 +26,16 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.46645), OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree
+- [arXiv 2026.12](https://arxiv.org/abs/2612.46631), ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization
+- [arXiv 2026.12](https://arxiv.org/abs/2612.45721), Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing
+- [arXiv 2026.12](https://arxiv.org/abs/2612.45543), FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL, [website](https://flashmimic.github.io)
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.45358), MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes, [website](https://mimicduo.github.io) / [code](https://github.com/mimicduo/MimicDuo)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.44993), PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition, [website](https://yoontaecho.github.io/pact/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.44790), HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.44425), Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.44265), Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.43292), TurnMimic: Preserving Hand Trajectories During Humanoid Turns
 - [arXiv 2026.12](https://arxiv.org/abs/2612.43096), Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots
 - [arXiv 2026.12](https://arxiv.org/abs/2612.42774), POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation, [website](https://xiaodao-chen.github.io/poinsot/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.42238), AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms
@@ -650,6 +655,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.08](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/), VMP: Versatile Motion Priors for Robustly Tracking Motion on Physical Characters, [website](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/)
 - [2024.07](https://la.disneyresearch.com/publication/robot-motion-diffusion-model-motion-generation-for-robotic-characters/), Robot Motion Diffusion Model: Motion Generation for Robotic Characters
 ## Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.39999), What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35153), REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.32280), MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning
 - [arXiv 2026.12](https://arxiv.org/abs/2612.19531), Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands
@@ -1139,6 +1145,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.12](https://arxiv.org/abs/2612.44446), Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.21739), STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds, [website](https://tianyuzhang503.github.io/STREAM-Nav/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.20769), Learning Contact-Guided Blind Navigation for Humanoid Robots
+- [arXiv 2026.12](https://arxiv.org/abs/2612.18229), RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.15247), LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze
 - [arXiv 2026.12](https://arxiv.org/abs/2612.12609), HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning
 - [arXiv 2026.12](https://arxiv.org/abs/2612.06297), RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos
@@ -1251,6 +1258,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2019.01](https://arxiv.org/abs/1901.08652) / Science Robotics 2019, Learning Agile and Dynamic Motor Skills for Legged Robots
 
 ## Hardware Design
+- [arXiv 2026.12](https://arxiv.org/abs/2612.43538), Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35944), Design and Control of an Open-Source Biped under Intrinsic Structural Compliance
 - [arXiv 2026.11](https://arxiv.org/abs/2611.29868), Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education, [website](https://arcadian-humanoid.github.io/)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.04334) / RA-L 2026, RAIPAL: A Powerful and Agile Humanoid Arm for Human Tasks

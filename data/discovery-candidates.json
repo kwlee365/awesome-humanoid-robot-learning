@@ -11,32 +11,23 @@
     "openalex"
   ],
   "counts": {
-    "raw": 1071,
-    "relevant": 259,
-    "merged": 1142,
-    "new": 1062,
+    "raw": 6171,
+    "relevant": 1018,
+    "merged": 1583,
+    "new": 1071,
     "similar_to_listed": 4,
-    "already_listed": 76,
-    "carried_over": 1064
+    "already_listed": 508,
+    "carried_over": 1066
   },
   "per_channel_raw": {
+    "arxiv": 5100,
     "crossref": 1071
   },
   "failures": [
     {
-      "channel": "arxiv",
-      "month": "2026-12",
-      "error": "export.arxiv.org rate-limited this run; backing off for good rather than retrying, which would only extend the block"
-    },
-    {
       "channel": "openalex",
       "month": "2026-12",
       "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "channel": "arxiv",
-      "month": "2026-11",
-      "error": "export.arxiv.org rate-limited this run; not asking again"
     },
     {
       "channel": "openalex",
@@ -490,6 +481,68 @@
         "https://doi.org/10.5281/zenodo.21982375"
       ],
       "carried_over_since": "2026-09-01",
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-30"
+    },
+    {
+      "title": "OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree",
+      "authors": [
+        "Ziming Wang",
+        "Wei Sui",
+        "Chuanchen Luo",
+        "Yuxi Liu",
+        "Lijun Han",
+        "Shixiang Tang",
+        "Yonghao He",
+        "Muyi Sun",
+        "Siye Wang",
+        "Huiyuan Fu",
+        "Man Zhang",
+        "Junran Peng"
+      ],
+      "abstract": "General-purpose humanoid robots require motion-tracking policies capable of executing a broad repertoire of whole-body behaviors. However, jointly training a single policy on heterogeneous motions often leads to compromise solutions, where compatible motions are learned effectively while motions with conflicting optimization demands remain underfit. We identify this failure mode as cross-motion optimization conflict and propose OmniTree, a teacher-student framework that resolves such conflicts through a conflict-driven expert tree. In the teacher phase, OmniTree employs a conflict probe to estimate cross-motion optimization conflicts and recursively grows an expert tree that partitions conflicting motions into optimization-compatible branches. In the student phase, a root-to-leaf curriculum progressively transfers expert knowledge into a single deployable policy. We validate OmniTree on the Unitree G1 humanoid through simulation on more than 20,000 general and challenging motion clips. Experimental results show that our tree-structured teacher achieves near-complete coverage of the training motion repertoire, while our unified student substantially surpasses strong baselines in success rate and tracking fidelity for both seen and unseen challenging motions. We further demonstrate real-world deployment of the unified policy, showcasing its ability to track diverse challenging whole-body motions beyond simulation.",
+      "abstract_source": "https://arxiv.org/abs/2612.46645",
+      "arxiv_id": "2612.46645",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.46645",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "14 pages. Accepted to AAAI 2027",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 110,
+        "core": [
+          "humanoid",
+          "humanoid robots",
+          "unitree g1",
+          "g1 humanoid"
+        ],
+        "task": [],
+        "body": [
+          "whole body"
+        ],
+        "method": [
+          "motion tracking"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.46645"
+      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-30"
@@ -985,6 +1038,76 @@
         "https://doi.org/10.1126/scirobotics.aed3973"
       ],
       "carried_over_since": "2026-09-18",
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-30"
+    },
+    {
+      "title": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
+      "authors": [
+        "Zhanxiang Cao",
+        "Simiao Wang",
+        "Mingrui Yu",
+        "Jiaxi Huang",
+        "Liangyu Qin",
+        "Xiaofan Li",
+        "Tianyue Zhan",
+        "Haoyang Li",
+        "Liyun Yan",
+        "Yang Zhang",
+        "Keqi Zhu",
+        "Yizhi Chen",
+        "Shengcheng Fu",
+        "Chuxuan Huang",
+        "Jiangwei Zhong",
+        "Qiao Sun",
+        "Chen Zhang",
+        "Hanqing Cui",
+        "Yufei Jia",
+        "Yue Gao"
+      ],
+      "abstract": "Generalist humanoid whole-body tracking seeks one onboard controller for hundred-thousand-clip motion libraries. Differentiable world-model reinforcement learning (MBRL) has compressed such training from week-long GPU clusters to a single GPU, but learned dynamics surrogates trade fidelity for speed: prediction errors can compound into closed-loop global drift, and discontinuous contacts, strong domain randomization, non-flat terrain, and new morphologies strain surrogate accuracy. We ask whether off-policy model-free RL (MFRL), trained directly inside rigid-body physics, can reach the same single-GPU regime. We present FlashMimic, an algorithm-system co-design that pairs a batch-independent residual policy and per-channel distributional value decomposition with single-process dual-stream CUDA graphs and host-pinned zero-copy motion storage. Trained for 1.5 h on one H200 GPU, FlashMimic completes 99.97% of a 129k-clip library fall-free with sub-centimeter local error and 58.9% lower mean root drift than the equal-budget PartyMimic world model; it generalizes to 52 held-out actors (94.13% strict), training-excluded LAFAN1 (62.45% strict), and unseen MotionDecode-228 with the lowest root drift among compared methods. World models retain higher survival on supine floor recovery, while in controlled same-engine experiments our MFRL agent tracked more accurately than our own world-model implementation on flat ground, sharp-edge terrain, multi-contact recovery, and unobservable disturbances. The same framework trains unsharded on consumer GPUs, extends to elevation-aware terrain and a second humanoid morphology, and a hardware-randomized variant runs on a physical Unitree G1 without real-world fine-tuning.",
+      "abstract_source": "https://arxiv.org/abs/2612.45543",
+      "arxiv_id": "2612.45543",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.45543",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "Project page: https://flashmimic.github.io",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 108,
+        "core": [
+          "humanoid",
+          "unitree g1"
+        ],
+        "task": [
+          "whole body tracking"
+        ],
+        "body": [
+          "whole body"
+        ],
+        "method": [
+          "motion tracking"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.45543"
+      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-30"
@@ -1551,6 +1674,63 @@
       "seen_on": "2026-12-30"
     },
     {
+      "title": "EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots",
+      "authors": [
+        "Masato Kobayashi"
+      ],
+      "abstract": "Legged robots in human-centered settings should combine reliable locomotion with behavior that is expressive and easy to interpret. This paper presents a style-conditioned reinforcement learning framework for Open Duck Mini V2 that generates emotion-inspired walking behavior through three discrete styles (Happy, Neutral, and Sad) using a single shared policy. The policy is trained in simulation with a two-part objective: locomotion terms are inherited from an open-source baseline, while a compact style objective modulates head-pitch posture and motion activity through bounded rewards and a command-dependent gate. Training incorporates sim-to-real considerations such as sensor noise, delay, external pushes, and motor limits, and the controller is exported to ONNX for onboard inference. We evaluate the method in simulation and on hardware under a controlled forward-walking protocol, focusing on trial completion and head-pitch trajectories. The results show successful locomotion with consistent style-dependent head behavior, demonstrating that emotion-inspired expressive modulation can be integrated into a deployable low-cost bipedal controller without multiple policies. Additional material is available at https://mertcookimg.github.io/emolo",
+      "abstract_source": "https://arxiv.org/abs/2612.45594",
+      "arxiv_id": "2612.45594",
+      "doi": "10.1109/RO-MAN72286.2026.11714983",
+      "paper_url": "https://arxiv.org/abs/2612.45594",
+      "venue": "2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)",
+      "venue_hint": "2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN), pp. 1727-1733",
+      "arxiv_comment": "7 pages, 7 figures",
+      "publication_status": "published",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 107,
+        "core": [
+          "bipedal"
+        ],
+        "task": [],
+        "body": [
+          "legged",
+          "legged robots",
+          "locomotion",
+          "walking"
+        ],
+        "method": [
+          "sim to real"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv",
+        "crossref",
+        "s2"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.45594",
+        "https://ieeexplore.ieee.org/document/11714983/",
+        "https://doi.org/10.1109/ro-man72286.2026.11714983"
+      ],
+      "crossref_type": "proceedings-article",
+      "carried_over_since": "2026-10-09",
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-30"
+    },
+    {
       "title": "From Form to Footstep: A Taxonomy for Teaching a Humanoid Robot Chen-Style Taiji, a Two-Brain Control Architecture, and Taiji Walking as a Gait Primitive for Robots and Exoskeletons",
       "authors": [
         "J Newman"
@@ -1979,6 +2159,61 @@
       "seen_on": "2026-12-30"
     },
     {
+      "title": "Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing",
+      "authors": [
+        "Zheng Pan",
+        "Peilin Li",
+        "Xinxiang Huang",
+        "Hao Sun",
+        "Yan Ma",
+        "Liang Yu",
+        "Liang He"
+      ],
+      "abstract": "A humanoid may complete a dance without performing its intended jump, or finish a turn and lose balance on the next step. We investigate how the choice of contact forces and local changes to a reference motion affect both event fidelity and balance. A centroidal model predictive controller and an inverse-dynamics whole-body controller executed nine individually prepared dances in torque-driven simulation. All nine ended in a stable hold under nominal conditions. With identical forefoot motion objectives, the robot completed the dance only when forces were restricted to the two front endpoints. During planned stance, a margin incorporating future support correctly ranked 56 of 63 matched pairs of disturbance directions by eventual settling, compared with 48 for instantaneous clearance. Both ranked 62 of 70 pairs correctly for local recovery. In one dance, four of seven corrections sufficed for nominal settling, yet removing the other three led to eight additional failures under disturbance. In another, local changes in timing and posture restored a 270\\,ms single-leg jump. With a 2\\,ms torque delay, the robot settled in only two of four dances tested. These findings distinguish event fidelity from balance over the remaining motion.",
+      "abstract_source": "https://arxiv.org/abs/2612.45721",
+      "arxiv_id": "2612.45721",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.45721",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": null,
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 107,
+        "core": [
+          "humanoid"
+        ],
+        "task": [
+          "whole body control",
+          "whole body controller"
+        ],
+        "body": [
+          "whole body"
+        ],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.45721"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-30"
+    },
+    {
       "title": "A Subsystem-Level Validation and Simulation Framework for a 12-DoF Biped Robot with Deep Reinforcement Learning Locomotion",
       "authors": [
         "Michael Felipe Cifuentes Molano",
@@ -2227,6 +2462,58 @@
       "dedupe_note": "",
       "seen_on": "2026-12-30",
       "carried_over_since": "2026-09-01"
+    },
+    {
+      "title": "ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization",
+      "authors": [
+        "Xiaozihua Li",
+        "Haoze Li",
+        "Mingming Zhang",
+        "Jun Zhang"
+      ],
+      "abstract": "Humanoid retargeting must preserve object and environment interactions while satisfying geometric constraints and coordinating motion. Laplacian averaging may obscure individual edge errors, while frame-wise methods limit temporal coordination. We therefore present Edge-based Coordinated Retargeting (ECoRetarget), which directly penalizes relative displacement errors along interaction edges and jointly optimizes robot configurations over overlapping receding horizons. Elastic feasibility restoration handles infeasible initializations; multiplier-guided adaptive horizon expansion revisits earlier frames as needed. On subsets successfully processed by OmniRetarget, ECoRetarget reduces interaction mesh loss by 32.4% on LaFAN1 and 14.3% on OMOMO. Across 4,421 OMOMO sequences, edge-based matching reduces mean wrist position and orientation errors by 8.7% and 17.7% versus Laplacian matching under matched fixed-window settings. With feasible initialization, all 77 LaFAN1 sequences and 92.24% of OMOMO sequences satisfy evaluated constraints throughout. Unitree G1 experiments demonstrate reference motions for reinforcement-learning-based elevated-box jumping and basketball manipulation.",
+      "abstract_source": "https://arxiv.org/abs/2612.46631",
+      "arxiv_id": "2612.46631",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.46631",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "8 pages, 5 figures, 4 tables",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 106,
+        "core": [
+          "humanoid",
+          "unitree g1"
+        ],
+        "task": [],
+        "body": [
+          "jumping"
+        ],
+        "method": [
+          "retargeting"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.46631"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-30"
     },
     {
       "title": "From acrobatics to generality: Humanoid robots at an inflection point",
@@ -4553,10 +4840,10 @@
       "urls": [
         "https://arxiv.org/abs/2612.44714"
       ],
+      "carried_over_since": "2026-12-29",
       "dedupe": "new",
       "dedupe_note": "",
-      "seen_on": "2026-12-30",
-      "carried_over_since": "2026-12-29"
+      "seen_on": "2026-12-30"
     },
     {
       "title": "Patterns That Perpetuate Themselves: An Entropy Budget for Bipedal Locomotion",
@@ -6264,13 +6551,14 @@
       "abstract_source": "https://arxiv.org/abs/2611.39407",
       "arxiv_id": "2611.39407",
       "doi": "10.1109/iros61738.2026.11776977",
-      "paper_url": "https://ieeexplore.ieee.org/document/11776977/",
+      "paper_url": "https://arxiv.org/abs/2611.39407",
       "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
       "venue_hint": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+      "arxiv_comment": "8 pages, 5 figures. Accepted for publication in the proceedings of the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
       "publication_status": "published",
       "first_public_date": "2026-11",
       "date_basis": "arxiv-v1",
-      "crossref_type": "proceedings-article",
+      "arxiv_category": "cs.RO",
       "window": "2026-11",
       "relevance": {
         "keep": true,
@@ -6290,16 +6578,16 @@
         "soft_negative": []
       },
       "sources": [
-        "crossref",
         "arxiv",
+        "crossref",
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11776977/",
         "https://arxiv.org/abs/2611.39407",
+        "https://ieeexplore.ieee.org/document/11776977/",
         "https://doi.org/10.1109/iros61738.2026.11776977"
       ],
-      "arxiv_category": "cs.RO",
+      "crossref_type": "proceedings-article",
       "carried_over_since": "2026-11-24",
       "dedupe": "new",
       "dedupe_note": "",
@@ -6649,6 +6937,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11846562/"
       ],
+      "carried_over_since": "2026-12-30",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-30"
@@ -11545,6 +11834,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11846716/"
       ],
+      "carried_over_since": "2026-12-30",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-30"
@@ -13997,6 +14287,57 @@
       "seen_on": "2026-12-30"
     },
     {
+      "title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
+      "authors": [
+        "Yuto Shibata",
+        "Ryo Hachiuma",
+        "Liwei Jiang",
+        "Yu-Chiang Frank Wang",
+        "Yoshimitsu Aoki",
+        "Yusuke Hirota"
+      ],
+      "abstract": "General-purpose robots in homes share space with people whose behavior may call for a response, so the robots should act in a socially appropriate way while carrying out their tasks. For example, a robot should stop its task when a person collapses and check on them, or return the greeting when a person waves at it. However, prior embodied benchmarks only test whether the agent avoids harming people, not whether it responds to them on its own. We present EMBSOCIALBENCH, a benchmark that tests whether an embodied agent, given only a household task, responds appropriately to the people around it. For each situation, human annotators describe how they would handle it, and the agent behaves appropriately if it does the same. In a simulated home, a vision-language model (VLM) controls a humanoid through 121 scenarios with recorded human motion, from emergencies to everyday activities. On average over five frontier VLMs, the agents show appropriate social behavior in only 32% of the scenarios that call for a response. Agents often continue their task even after noticing that someone may need help. Given the same initial observations, the rate of appropriate behavior is 12 points lower when the agents control the robot than when they only describe what they would do, revealing an embodied plan--do gap. These results show that current VLM agents lack the ability to behave socially when they act through a body.",
+      "abstract_source": "https://arxiv.org/abs/2612.46056",
+      "arxiv_id": "2612.46056",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.46056",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "Project page: https://yutoshibata07.github.io/EmbSocialBench/",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.CV",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 103,
+        "core": [
+          "humanoid"
+        ],
+        "task": [],
+        "body": [],
+        "method": [
+          "human motion"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.46056"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-30"
+    },
+    {
       "title": "Capturability-Supervised Training-Time Teacher for Deployment-Ready PPO Point-Foot Biped Locomotion",
       "authors": [
         "Yuhao Song",
@@ -14757,54 +15098,6 @@
       "seen_on": "2026-12-30"
     },
     {
-      "title": "EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots",
-      "authors": [
-        "Masato Kobayashi"
-      ],
-      "abstract": "Legged robots in human-centered settings should combine reliable locomotion with behavior that is expressive and easy to interpret. This paper presents a style-conditioned reinforcement learning framework for Open Duck Mini V2 that generates emotion-inspired walking behavior through three discrete styles-Happy, Neutral, and Sad-using a single shared policy. The policy is trained in simulation with a two-part objective: locomotion terms are inherited from an open-source baseline, while a compact style objective modulates head-pitch posture and motion activity through bounded rewards and a command-dependent gate. Training incorporates sim-to-real considerations such as sensor noise, delay, external pushes, and motor limits, and the controller is exported to ONNX for onboard inference. We evaluate the method in simulation and on hardware under a controlled forward-walking protocol, focusing on trial completion and head-pitch trajectories. The results show successful locomotion with consistent style-dependent head behavior, demonstrating that emotion-inspired expressive modulation can be integrated into a deployable low-cost bipedal controller without multiple policies. Additional material is available at https://mertcookimg.github.io/emolo",
-      "abstract_source": "https://doi.org/10.1109/ro-man72286.2026.11714983",
-      "arxiv_id": null,
-      "doi": "10.1109/ro-man72286.2026.11714983",
-      "paper_url": "https://ieeexplore.ieee.org/document/11714983/",
-      "venue": "2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)",
-      "venue_hint": "2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)",
-      "publication_status": "published",
-      "first_public_date": "2026-10",
-      "date_basis": "crossref-created",
-      "crossref_type": "proceedings-article",
-      "window": "2026-10",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 103,
-        "core": [
-          "bipedal"
-        ],
-        "task": [],
-        "body": [
-          "locomotion"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "crossref",
-        "s2"
-      ],
-      "urls": [
-        "https://ieeexplore.ieee.org/document/11714983/",
-        "https://doi.org/10.1109/ro-man72286.2026.11714983"
-      ],
-      "carried_over_since": "2026-10-09",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2026-12-30"
-    },
-    {
       "title": "Energy-Efficient Jumping Trajectory Planning with Soft-Landing Variable Impedance Virtual Model Control for a Wheeled Biped Robot",
       "authors": [
         "Xiyuan Li",
@@ -15158,6 +15451,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11842247/"
       ],
+      "carried_over_since": "2026-12-30",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-30"
@@ -16103,6 +16397,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11842066/"
       ],
+      "carried_over_since": "2026-12-30",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-30"
@@ -20883,6 +21178,54 @@
       "seen_on": "2026-12-30"
     },
     {
+      "title": "Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit",
+      "authors": [
+        "Zihao Lian",
+        "Junjie Qiao",
+        "Chenxu Zhao",
+        "Xueguan Song",
+        "Ziyun Kan"
+      ],
+      "abstract": "A humanoid can complete a jump without falling yet land before its reference. Early landing can decide whether a robot clears a gap or reaches a target. We score takeoff, touchdown, airtime, and landing support for flights in the BONES-SEED G1 library. Many references are inconsistent with gravity: their center-of-mass trajectories accelerate downward at a median 0.83 g, so they ask for more airtime than their own takeoff speed allows. On 7,784 such flights, five tracking deployments complete 14% to 35% against reference timing and 33% to 54% against ballistic timing, and the two leading deployments swap order. Much of the launch-speed shortfall lies in the references. When we retime 336 references to their ballistic duration, the executed flights stay close to the originals: against the same ballistic target, completion changes by at most 3 percentage points wherever both runs can be judged. The gain comes mainly from correcting the target, not from new behavior. On a physical G1, median visible airtime stays below the ballistic duration in every tested condition. Benchmarks for dynamic motions should check references against ballistic timing before comparing trackers.",
+      "abstract_source": "https://arxiv.org/abs/2612.46197",
+      "arxiv_id": "2612.46197",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.46197",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "8 pages, 5 figures, 3 tables",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 102,
+        "core": [
+          "humanoid"
+        ],
+        "task": [],
+        "body": [],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.46197"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-30"
+    },
+    {
       "title": "Dual-Mode Online Inertial Parameter Identification and Adaptive Balance Control for a Bipedal Wheel-Legged Robot",
       "authors": [
         "Rencheng Jin",
@@ -22497,6 +22840,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11846739/"
       ],
+      "carried_over_since": "2026-12-30",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-30"
@@ -22924,6 +23268,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11846511/"
       ],
+      "carried_over_since": "2026-12-30",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-30"
@@ -26053,6 +26398,62 @@
       "seen_on": "2026-12-30"
     },
     {
+      "title": "Interpretable and Efficient Equivariant State Representations for Locomotion Policies",
+      "authors": [
+        "Evelyn D'Elia",
+        "Luc Brogat-Motte",
+        "Edoardo Caldarelli",
+        "Giulio Turrisi",
+        "Claudio Semini",
+        "Lorenzo Rosasco"
+      ],
+      "abstract": "Reinforcement learning (RL) is a powerful tool for legged robot control, but suffers from a limited ability to generalize to task variations and a need for large amounts of data to achieve acceptable performance. Contemporary attempts to address these concerns often add extra complexity to the RL algorithm, which increases training time. In this work, we propose eRFFKooP, which employs fixed equivariant random Fourier features and closed-form Koopman approximation to reduce the number of samples and time required to train a successful policy. We accompany this framework with theoretical bounds on the Koopman operator approximation from finite samples, showing how equivariance can improve the data-efficiency of Koopman estimation. Our RL pipeline uses the equivariant state prediction provided by the Koopman model as privileged information, and enforces symmetry constraints on the actor and critic networks, yielding a well-informed, symmetric policy, while the learned Koopman model decomposes into interpretable symmetric and antisymmetric modes. eRFFKooP is validated on two different quadruped robots and four challenging locomotion tasks, one of which is deployed on the real Go2 robot. Results show zero-shot transfer to mirrored tasks, convergence to most reward thresholds in fewer iterations than equivariant baselines, and 11% less training time on a bipedal balancing task than a Koopman autoencoder method. Project page: https://erffkoop.github.io",
+      "abstract_source": "https://arxiv.org/abs/2612.46728",
+      "arxiv_id": "2612.46728",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.46728",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "13 pages, 5 figures, under review",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 101,
+        "core": [
+          "bipedal"
+        ],
+        "task": [],
+        "body": [
+          "legged",
+          "legged robot",
+          "locomotion"
+        ],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [
+          "quadruped",
+          "go2 robot"
+        ],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.46728"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-30"
+    },
+    {
       "title": "PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning",
       "authors": [
         "Qibin Gu",
@@ -26745,6 +27146,68 @@
       "seen_on": "2026-12-30"
     },
     {
+      "title": "One Action Protocol for All Robots",
+      "authors": [
+        "Fengxiaoxiao Li",
+        "Chao Liang",
+        "Xu Huang",
+        "Yufeng Sun",
+        "Ke Chen",
+        "Jianhuan Lai",
+        "Tianyi Ding",
+        "Jiawen Chen",
+        "Zhipeng Zhang"
+      ],
+      "abstract": "Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves independently. Today, demonstrations and policies remain coupled to robot-specific action spaces and controllers, forcing costly per-robot adaptation and preventing control advances from benefiting existing upstream models. We present Unified-System0 (US0), a runtime framework that decouples upstream action intent from hardware actuation via an extensible 111D Action Interface. This protocol unifies base motion, body and foot increments, 22-DoF canonical hand shapes, and gripper openings under shared physical conventions, while each robot's System0 maps targets to native commands via bounded whole-body optimization, geometric hand retargeting, and substep feedback. Across arms, multifingered hands, mobile manipulators, quadrupeds, and humanoids in simulation and on hardware, one protocol executes multi-robot teleoperation, egocentric human-to-hardware transfer, cross-hand manipulation, and agile maneuvers from triple jumps to inversions. Holding upstream models fixed, US0 transfers frozen System1 policies zero-shot to three heterogeneous target embodiments on each of two benchmarks, achieving 57.92% mean success on 50 RoboTwin tasks after transfer from ALOHA-AgileX and 36.67% mean skill completion on 10 more demanding whole-body mobile manipulation tasks in BEHAVIOR-1K after transfer from R1 Pro, and supports closed-loop System2 agents across four mobile manipulators. Conversely, upgrading System0 under fixed 111D commands lifts mobile manipulation success on 100 tasks from 38% to 44% by combining steering feedback with collision avoidance and doubles dynamic quadruped pass rates from 50% to 100% without skill regression. Code and benchmarks will be publicly released.",
+      "abstract_source": "https://arxiv.org/abs/2612.45982",
+      "arxiv_id": "2612.45982",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.45982",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": "20 pages, 11 figures, 11 tables",
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 100,
+        "core": [
+          "humanoids"
+        ],
+        "task": [],
+        "body": [
+          "whole body"
+        ],
+        "method": [
+          "retargeting",
+          "teleoperation"
+        ],
+        "control": [],
+        "sim": [],
+        "hard_negative": [
+          "quadruped",
+          "quadrupeds"
+        ],
+        "soft_negative": [
+          "gripper"
+        ]
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.45982"
+      ],
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-30"
+    },
+    {
       "title": "PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots",
       "authors": [
         "Yuchen Wang",
@@ -26847,6 +27310,60 @@
         "https://doi.org/10.23919/iccas71419.2026.11813915"
       ],
       "carried_over_since": "2026-12-12",
+      "dedupe": "new",
+      "dedupe_note": "",
+      "seen_on": "2026-12-30"
+    },
+    {
+      "title": "SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents",
+      "authors": [
+        "Dongze He",
+        "Qianqian Xu",
+        "Zitai Wang",
+        "Cong Hua",
+        "Qingming Huang"
+      ],
+      "abstract": "Embodied agents in changing environments need to learn motor skills from scratch, reuse earlier skills when conditions return, and redesign broken gaits without losing prior ones. Existing robot-use agents (RUAs) often rely on pre-built actions or edit one script in place, overwriting earlier skills and struggling with structural faults. Inspired by cognitive schemas, we introduce SchemaRUA, a two-timescale RUA framework that builds a library of local joint-control programs with a frozen foundation model and no between-stage resets. Local programs drive joints at hundreds of steps per second during each trial. Between trials, SchemaRUA tests saved programs on short calibration walks at zero new model calls, and rewrites and archives a new gait from fault-label-free motion reports only when stored skills fail. Across simulated quadruped, biped, and hexapod tasks from an empty library, SchemaRUA passes 951/960 five-phase quadruped trials and recovers 745/768 returning trials on replayed 20-phase histories (vs. 435/768 keeping the current program). Under a 10 ms delayed unpowered leg, rewriting outperforms fixed-template tuning (93.0% vs. 23.4%, exact pose), and iterative feedback reaches 92.2% with estimated pose and external scoring (+28.1 pp over independent drafts).",
+      "abstract_source": "https://arxiv.org/abs/2612.45878",
+      "arxiv_id": "2612.45878",
+      "doi": null,
+      "paper_url": "https://arxiv.org/abs/2612.45878",
+      "venue": "arXiv",
+      "venue_hint": null,
+      "arxiv_comment": null,
+      "publication_status": "preprint",
+      "first_public_date": "2026-12",
+      "date_basis": "arxiv-v1",
+      "arxiv_category": "cs.RO",
+      "window": "2026-12",
+      "relevance": {
+        "keep": true,
+        "path": "core",
+        "why": "humanoid platform named",
+        "score": 100,
+        "core": [
+          "biped"
+        ],
+        "task": [],
+        "body": [
+          "gait",
+          "gaits"
+        ],
+        "method": [],
+        "control": [],
+        "sim": [],
+        "hard_negative": [
+          "quadruped",
+          "hexapod"
+        ],
+        "soft_negative": []
+      },
+      "sources": [
+        "arxiv"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2612.45878"
+      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-30"
@@ -29569,10 +30086,10 @@
       "urls": [
         "https://arxiv.org/abs/2612.45080"
       ],
+      "carried_over_since": "2026-12-29",
       "dedupe": "new",
       "dedupe_note": "",
-      "seen_on": "2026-12-30",
-      "carried_over_since": "2026-12-29"
+      "seen_on": "2026-12-30"
     },
     {
       "title": "Innovative Development of a Circleg Robot With Multi-Modal Locomotion and Autonomous Fall Recovery",
@@ -29787,9 +30304,9 @@
         "Xiao Liang",
         "Jianda Han"
       ],
-      "abstract": null,
-      "abstract_source": null,
-      "arxiv_id": null,
+      "abstract": "Motion planning for aerial manipulators in constrained environments typically relies on a prior map, leading to poor adaptability. To address this, we present a real-time whole-body motion planning method that operates without a prior map. An enclosure-certified two-ball collision model with theoretically guaranteed feasibility is first introduced. An initial trajectory for the multi-rotor serves as a guiding trajectory, and the initial trajectory for the robotic arm is generated using a quadratic B\\'ezier curve. Both trajectories are parameterized as B-spline curves. A unified gradient-based optimization refines both trajectories using smoothness, kinematic-feasibility, workspace-feasibility, and obstacle-avoidance costs. The convex-hull property of B-spline curves provides a sufficient control-point criterion for certified continuous-time workspace feasibility. Post-optimization checks verify kinematic and workspace feasibility, while sampled online checks monitor obstacle avoidance. Simulations and real-world experiments demonstrate the effectiveness of the proposed method. To the best of our knowledge, this work provides the first experimental demonstration of this capability in constrained indoor and outdoor environments.",
+      "abstract_source": "https://arxiv.org/abs/2504.08338",
+      "arxiv_id": "2504.08338",
       "doi": "10.1109/lra.2026.3767250",
       "paper_url": "https://ieeexplore.ieee.org/document/11865174/",
       "venue": "IEEE Robotics and Automation Letters",
@@ -29822,7 +30339,8 @@
         "s2"
       ],
       "urls": [
-        "https://ieeexplore.ieee.org/document/11865174/"
+        "https://ieeexplore.ieee.org/document/11865174/",
+        "https://arxiv.org/abs/2504.08338"
       ],
       "carried_over_since": "2026-12-24",
       "dedupe": "new",
@@ -33930,6 +34448,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11842091/"
       ],
+      "carried_over_since": "2026-12-30",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2026-12-30"
@@ -50265,10 +50784,10 @@
       "urls": [
         "https://arxiv.org/abs/2612.44872"
       ],
+      "carried_over_since": "2026-12-29",
       "dedupe": "new",
       "dedupe_note": "",
-      "seen_on": "2026-12-30",
-      "carried_over_since": "2026-12-29"
+      "seen_on": "2026-12-30"
     },
     {
       "title": "Efficient mmWave Perception for Through-Occlusion Robotic Retrieval",
