@@ -26,6 +26,11 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.49157), AnthroVLA: Towards Human-Like Whole-Body Intelligence, [website](https://galaxygeneralrobotics.github.io/anthrovla/)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.49114), QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning
+- [arXiv 2026.12](https://arxiv.org/abs/2612.47680), Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations
+- [arXiv 2026.12](https://arxiv.org/abs/2612.47654), Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.47406), One Trajectory, Whole-Body Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.46645), OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree
 - [arXiv 2026.12](https://arxiv.org/abs/2612.46631), ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization
 - [arXiv 2026.12](https://arxiv.org/abs/2612.45721), Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing
@@ -847,6 +852,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.47947), OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers, [code](https://github.com/Philip-Niu/OpenMotion)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.45000), Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion, [website](https://biham2027.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.41686), Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids
 - [arXiv 2026.12](https://arxiv.org/abs/2612.39146), Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives, [website](https://tohoku-neurobotics.github.io/aimp)
