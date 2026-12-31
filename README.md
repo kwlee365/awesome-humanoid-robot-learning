@@ -66,6 +66,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.12](https://arxiv.org/abs/2612.34482), SemMimic: Language as the Reference for Humanoid Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.34182), Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots
 - [arXiv 2026.12](https://arxiv.org/abs/2612.33269), RITE: Reference Interrupts for Time-Critical Evasion in Humanoids
+- [arXiv 2026.12](https://arxiv.org/abs/2612.33213), Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion
 - [arXiv 2026.12](https://arxiv.org/abs/2612.32859), Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.32725), WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control, [website](https://wbc-agent.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.32191), PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries
@@ -1138,6 +1139,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2019.09](https://arxiv.org/abs/1909.09233) / RA-L 2020, Robust Humanoid Contact Planning with Learned Zero- and One-Step Capturability Prediction
 
 ## Sampling-based MPC
+- [arXiv 2026.12](https://arxiv.org/abs/2612.47591), Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients, [website](https://ai4ce.github.io/signal_mpc/)
 - [arXiv 2026.11](https://arxiv.org/abs/2611.05754), GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting, [website](https://computationalrobotics.seas.harvard.edu/GRASP/)
 - 🌟 [arXiv 2026.10](https://arxiv.org/abs/2610.07772), Model-Based Geometry-Aware Generative Optimization for Constrained Locomotion Planning, [code](https://github.com/hhhhzl/genedynamics)
 - [arXiv 2026.08](https://arxiv.org/abs/2608.19443), Hybrid Feedback Sampling for Sample-Efficient Model Predictive Control

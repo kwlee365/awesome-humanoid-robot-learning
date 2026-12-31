@@ -9463,6 +9463,17 @@
       "kind": "verification-limit",
       "reason": "2026-12-31 AM: Dobot Robotics 2612.47654 evaluates only in HumanoidDojo simulation; real_robot=false. Signal-MPC 2612.47591, 2612.48252, 2612.47391, 2612.48653 read but held (humanoid scope unclear).",
       "detected_on": "2026-12-31"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.25656",
+      "reason": "2026-12-31 PM: Comet: pure human egocentric motion reconstruction, no robot method",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2026-12-31 PM: OpenAlex 401 for 2026-12 and 2026-11; arXiv windows split at 2000 cap. Coverage incomplete, months left unmarked. Backfill paused (1080 queued). Only 3 of top-30 arXiv candidates read this run (Comet rejected; Movens-Live and Signal-MPC added); EmoLo 2612.45594 (Open Duck Mini, RO-MAN 2026) held as humanoid scope unclear.",
+      "detected_on": "2026-12-31"
     }
   ]
 }
