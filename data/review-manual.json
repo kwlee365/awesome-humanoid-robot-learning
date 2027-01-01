@@ -9474,6 +9474,11 @@
       "kind": "discovery-channel-failure",
       "reason": "2026-12-31 PM: OpenAlex 401 for 2026-12 and 2026-11; arXiv windows split at 2000 cap. Coverage incomplete, months left unmarked. Backfill paused (1080 queued). Only 3 of top-30 arXiv candidates read this run (Comet rejected; Movens-Live and Signal-MPC added); EmoLo 2612.45594 (Open Duck Mini, RO-MAN 2026) held as humanoid scope unclear.",
       "detected_on": "2026-12-31"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "OpenAlex 2026-12 sweep returned HTTP 401; that window is incomplete for openalex (arXiv and Crossref covered). Backfill paused (1080+ candidates queued). Only 4 of the top candidates were verified this run (2612.51062, 2612.50194, 2612.49972, 2612.50214); the 15-candidate target was not met. DOTS real_robot=false is taken from the abstract, which reports simulation only.",
+      "detected_on": "2027-01-01"
     }
   ]
 }

@@ -26,6 +26,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12](https://arxiv.org/abs/2612.51062), CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.50194), EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers
+- [arXiv 2026.12](https://arxiv.org/abs/2612.49972), DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions, [website](https://dots-humanoid.pages.dev/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.49157), AnthroVLA: Towards Human-Like Whole-Body Intelligence, [website](https://galaxygeneralrobotics.github.io/anthrovla/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.49114), QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning
 - [arXiv 2026.12](https://arxiv.org/abs/2612.47680), Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations
@@ -853,6 +856,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12](https://arxiv.org/abs/2612.50214), Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.47947), OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers, [code](https://github.com/Philip-Niu/OpenMotion)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.45000), Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion, [website](https://biham2027.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.41686), Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids
