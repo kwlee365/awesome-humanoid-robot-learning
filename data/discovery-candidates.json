@@ -14,10 +14,10 @@
     "raw": 3527,
     "relevant": 571,
     "merged": 1312,
-    "new": 1098,
+    "new": 1094,
     "similar_to_listed": 4,
-    "already_listed": 210,
-    "carried_over": 1084
+    "already_listed": 214,
+    "carried_over": 1102
   },
   "per_channel_raw": {
     "arxiv": 2914,
@@ -143,60 +143,6 @@
       "seen_on": "2027-01-01"
     },
     {
-      "title": "CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation",
-      "authors": [
-        "Ruturaj S. Sambhus",
-        "Dohyeon Kim",
-        "Kaveh Akbari Hamed"
-      ],
-      "abstract": "This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. The robots and payload are modeled as a networked kinematic system with rigid grasp constraints, which the proposed discrete-time model preserves exactly. Using only a payload reference, a centralized NMPC coordinates the pelvis and hand motions of both robots, while CBFs promote obstacle avoidance for the payload, hands, and bases, as well as feasible arm postures. Local reinforcement learning-based whole-body controllers track the resulting commands. Experiments on two Unitree G1 humanoids demonstrate undisturbed payload tracking with mean horizontal errors below 2.5 cm, recovery from strong pushes, and transportation over, under, and around obstacles without a path planner. The NMPC achieves a success rate of 75% over 20 random obstacle layouts in simulation, compared with 10% for a one-step CBF-based quadratic program, with an 89% reduction in average RMS payload position error. Simulation ablation studies show the role of the main CBF types and demonstrate robustness to unmodeled payloads of up to 8 kg and command delays of up to 200 ms. The formulation also extends to three humanoids in simulation.",
-      "abstract_source": "https://arxiv.org/abs/2612.51062",
-      "arxiv_id": "2612.51062",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.51062",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 112,
-        "core": [
-          "humanoid",
-          "humanoids",
-          "humanoid robots",
-          "unitree g1"
-        ],
-        "task": [
-          "loco manipulation"
-        ],
-        "body": [
-          "whole body",
-          "pelvis"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.51062"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2027-01-01"
-    },
-    {
       "title": "Dual‐View Representation Learning for Deployable Humanoid Whole‐Body Control",
       "authors": [
         "Haolin Song",
@@ -306,65 +252,6 @@
         "https://doi.org/10.26233/heallink.tuc.105948"
       ],
       "carried_over_since": "2026-10-10",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2027-01-01"
-    },
-    {
-      "title": "EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers",
-      "authors": [
-        "Siyuan Fan",
-        "Weijie Dong",
-        "Lijuan Ma",
-        "Xuefeng Lu",
-        "Fei Shi",
-        "Ling Liu",
-        "He Wang"
-      ],
-      "abstract": "Pairing a kinematic motion planner trained on human motion data with a pre-trained whole-body tracking controller, or tracker, gives humanoids natural gaits, but the tracker does not execute the plan exactly. Their tracking errors accumulate into drift and differ between trackers. Existing remedies fine-tune the planner or the tracker with reinforcement learning (RL) in simulation for every new tracker, or rely on external localization. We present EchoLoco, which adapts a single planner to a given tracker without modifying either network. The planner is conditioned on the remaining heading and a bounded pose error and is trained on kinematic data alone, enabling natural pivot turns to a target angle and drift recovery at the commanded speed. For each tracker, an execution model learned from short simulation rollouts predicts the realized planar displacement from the queued reference and joint-state feedback. It serves as proprioceptive odometry at deployment and supplies gradients to train a command correction policy that rescales the planner's input command. Across three trackers in simulation, EchoLoco reduces translational drift by 54% to 76% relative to odometry from the planned kinematic reference and attains the lowest translational drift among all compared methods, including RL fine-tuning of the planner or the tracker, without new simulation rollouts. On the tracker with the strongest yaw under-tracking, it reduces turn heading error by 42% relative to ground-truth pose feedback. Onboard a Unitree G1, it runs in real time and reduces drift relative to open-loop and inertial odometry baselines.",
-      "abstract_source": "https://arxiv.org/abs/2612.50194",
-      "arxiv_id": "2612.50194",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.50194",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "8 pages, 3 figures, 5 tables",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 111,
-        "core": [
-          "humanoid",
-          "humanoids",
-          "unitree g1"
-        ],
-        "task": [
-          "whole body tracking"
-        ],
-        "body": [
-          "gaits",
-          "whole body"
-        ],
-        "method": [
-          "human motion"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.50194"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -764,62 +651,6 @@
       "seen_on": "2027-01-01"
     },
     {
-      "title": "DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions",
-      "authors": [
-        "Haecheol Park",
-        "Hyunho Noh",
-        "Jaehong Kim",
-        "Kamin Lee",
-        "Hyoeun Kim",
-        "Beomjoon Kim"
-      ],
-      "abstract": "Humanoid robots need to adapt and connect whole-body movements to traverse a sequence of obstacles in environments designed for humans. To learn these movements, existing methods use reinforcement learning to track human reference motions. However, the demonstrated movements may no longer be appropriate when obstacle geometries or arrangements change. In such cases, tracking-based methods often require additional motion data that are difficult to generate or labor-intensive to collect. We present DOTS, which learns to adapt and connect whole-body movements from a small set of human motion clips without additional data collection or augmentation. The clips demonstrate each maneuver at a single obstacle geometry and contain no examples of transitions between obstacles. To learn these transitions and adapt each maneuver to new geometries, DOTS trains a single policy via off-policy reinforcement learning, using the clips to guide exploration and encourage humanlike motion without requiring the policy to track a fixed trajectory. We compare DOTS with three state-of-the-art baselines, all using the same five human motion clips retargeted to the Unitree G1 as source data. On simulated ten-obstacle courses with geometries and arrangements not covered by these clips, DOTS achieves a success rate of 91.57%, compared with near-zero success rates for the baselines. This result shows that DOTS can reliably adapt maneuvers to new geometries and connect them in sequence even when each maneuver is demonstrated separately.",
-      "abstract_source": "https://arxiv.org/abs/2612.49972",
-      "arxiv_id": "2612.49972",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.49972",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": "8 pages, 6 figures, 5 tables. Haecheol Park and Hyunho Noh contributed equally. Project page: https://dots-humanoid.pages.dev/",
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 109,
-        "core": [
-          "humanoid",
-          "humanoid robots",
-          "unitree g1"
-        ],
-        "task": [],
-        "body": [
-          "whole body"
-        ],
-        "method": [
-          "retargeted",
-          "human motion"
-        ],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.49972"
-      ],
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2027-01-01"
-    },
-    {
       "title": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots",
       "authors": [
         "Yuzhe Gu",
@@ -870,6 +701,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.50307"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -1085,56 +917,6 @@
         "https://doi.org/10.5281/zenodo.22643325"
       ],
       "carried_over_since": "2026-10-07",
-      "dedupe": "new",
-      "dedupe_note": "",
-      "seen_on": "2027-01-01"
-    },
-    {
-      "title": "Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion",
-      "authors": [
-        "Xiaoyu Xu"
-      ],
-      "abstract": "Humanoid locomotion on mountain trails remains challenging because a swing that clears one step can leave the robot unable to reach the next foothold. We present a learning-based framework for all-terrain humanoid locomotion that selects motions according to their predicted effects on successive supports. A conditional feasible motion family captures which closed-loop trajectories complete a route for a given body state, terrain geometry, and command. Coordinate-conditioned supervision preserves distinct swings during policy transfer. Trained on paired executions, our selectors use depth and proprioceptive histories to predict which swing or expert will sustain walking beyond the obstacle. In simulation, changing the approach velocity can reverse which swing succeeds on the same terrain. Lateral foot placement also recovers routes missed by varying swing amplitude alone. In outdoor trials with online swing selection and scheduled expert handoff, a Unitree G1 climbed and descended stairways on Mount Tai, negotiated uneven stone steps, and traversed paved slopes. These results highlight the importance of anticipating stability after touchdown when selecting a motion for uneven terrain.",
-      "abstract_source": "https://arxiv.org/abs/2612.50214",
-      "arxiv_id": "2612.50214",
-      "doi": null,
-      "paper_url": "https://arxiv.org/abs/2612.50214",
-      "venue": "arXiv",
-      "venue_hint": null,
-      "arxiv_comment": null,
-      "publication_status": "preprint",
-      "first_public_date": "2026-12",
-      "date_basis": "arxiv-v1",
-      "arxiv_category": "cs.RO",
-      "window": "2026-12",
-      "relevance": {
-        "keep": true,
-        "path": "core",
-        "why": "humanoid platform named",
-        "score": 108,
-        "core": [
-          "humanoid",
-          "unitree g1"
-        ],
-        "task": [],
-        "body": [
-          "locomotion",
-          "walking",
-          "foothold",
-          "uneven terrain"
-        ],
-        "method": [],
-        "control": [],
-        "sim": [],
-        "hard_negative": [],
-        "soft_negative": []
-      },
-      "sources": [
-        "arxiv"
-      ],
-      "urls": [
-        "https://arxiv.org/abs/2612.50214"
-      ],
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -3248,6 +3030,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.50021"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -3496,6 +3279,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.50477"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -4225,6 +4009,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.51061"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -5370,6 +5155,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.50642"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -10089,6 +9875,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11871922/"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -22388,6 +22175,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.49688"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -26248,6 +26036,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.50263"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -26928,6 +26717,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.50029"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -29693,6 +29483,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.50881"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -31130,6 +30921,7 @@
       "urls": [
         "https://ieeexplore.ieee.org/document/11871562/"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -32075,6 +31867,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.50302"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -44219,6 +44012,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.42551"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -47555,6 +47349,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.49355"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -49093,6 +48888,7 @@
       "urls": [
         "https://arxiv.org/abs/2612.49850"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"
@@ -53985,6 +53781,7 @@
       "urls": [
         "https://doi.org/10.32604/cmc.2026.091562"
       ],
+      "carried_over_since": "2027-01-01",
       "dedupe": "new",
       "dedupe_note": "",
       "seen_on": "2027-01-01"

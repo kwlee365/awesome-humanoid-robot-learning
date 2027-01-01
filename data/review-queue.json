@@ -573,6 +573,12 @@
       "detected_on": "2026-12-29"
     },
     {
+      "kind": "out-of-scope",
+      "arxiv_id": "2611.11601",
+      "reason": "2027-01-01 PM: read arXiv abs page; text-to-motion authoring workflow; human-motion tooling",
+      "detected_on": "2027-01-01"
+    },
+    {
       "kind": "real-robot-unverified",
       "detected_on": "2026-11-10",
       "arxiv_id": "2611.11665",
@@ -1087,6 +1093,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.08327",
+      "reason": "2027-01-01 PM: read arXiv abs page; motion similarity assessment for ASD therapy",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "kind": "out-of-scope",
       "reason": "2026-12-09 AM run: read abs page. Data-privacy analysis of retargeted humanoid datasets (operator re-identification); no robot learning/control method.",
       "arxiv_id": "2612.08583",
       "detected_on": "2026-12-09"
@@ -1162,6 +1174,12 @@
       "arxiv_id": "2612.08956",
       "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.08956",
+      "reason": "2027-01-01 PM: read arXiv abs page; agentic VLN, not humanoid",
+      "detected_on": "2027-01-01"
     },
     {
       "kind": "out-of-scope",
@@ -1252,6 +1270,12 @@
       "arxiv_id": "2612.09558",
       "reason": "2026-12-30 PM: read abstract; SNN world action model, humanoid only simulated demo",
       "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.09558",
+      "reason": "2027-01-01 PM: read arXiv abs page; SNN world action model, not humanoid-specific",
+      "detected_on": "2027-01-01"
     },
     {
       "kind": "out-of-scope",
@@ -1366,6 +1390,12 @@
       "arxiv_id": "2612.12375",
       "reason": "2026-12-30 PM: read abstract; adversarial patch attack on VLA policies, not a humanoid-learning method",
       "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.12375",
+      "reason": "2027-01-01 PM: read arXiv abs page; adversarial patches against VLA/WAM, not humanoid",
+      "detected_on": "2027-01-01"
     },
     {
       "kind": "out-of-scope",
@@ -1570,6 +1600,12 @@
       "arxiv_id": "2612.14487",
       "reason": "2026-12-30 PM: read abstract; HRI pacing user study",
       "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.14487",
+      "reason": "2027-01-01 PM: read arXiv abs page; HRI pacing study, not robot learning",
+      "detected_on": "2027-01-01"
     },
     {
       "kind": "out-of-scope",
@@ -1952,6 +1988,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.24210",
+      "reason": "2027-01-01 PM: read arXiv abs page; XR motion agents, no robot",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.24500",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -2253,6 +2295,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.29852",
+      "reason": "2027-01-01 PM: read arXiv abs page; literature/risk review of assistive humanoids",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.29914",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -2404,6 +2452,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.33674",
+      "reason": "2027-01-01 PM: read arXiv abs page; HRI user study, Wizard-of-Oz",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.33991",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -2437,6 +2491,12 @@
       "arxiv_id": "2612.34084",
       "reason": "2026-12-30 PM: read abstract; biomechanics model of VPP",
       "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.34084",
+      "reason": "2027-01-01 PM: read arXiv abs page; biomechanics model of walking, no robot learning",
+      "detected_on": "2027-01-01"
     },
     {
       "kind": "out-of-scope",
@@ -2503,6 +2563,12 @@
       "arxiv_id": "2612.35051",
       "reason": "2026-12-28 PM: topic outside the 12 sections (human-motion-only, HRI/social, VLN, survey/user study, non-humanoid or generic RL/VLA); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.35051",
+      "reason": "2027-01-01 PM: read arXiv abs page; construction-industry survey study",
+      "detected_on": "2027-01-01"
     },
     {
       "kind": "out-of-scope",
@@ -2596,6 +2662,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.38400",
+      "reason": "2027-01-01 PM: read arXiv abs page; human motion diffusion in crowds; no robot method",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.38728",
       "reason": "2026-12-28 AM: topic outside the 12 sections (humanoid only as keyword hit, or non-humanoid manipulation/navigation/animation/dynamics/other); judged from arXiv abstract in candidate record",
       "detected_on": "2026-12-28"
@@ -2686,6 +2758,12 @@
     },
     {
       "kind": "out-of-scope",
+      "arxiv_id": "2612.43528",
+      "reason": "2027-01-01 PM: read arXiv abs page; LLM etiquette benchmark, not robot learning",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "kind": "out-of-scope",
       "arxiv_id": "2612.43538",
       "reason": "2026-12-29 PM: actuator sizing workflow, simulation only; borderline Hardware Design, no real hardware; judged from arXiv abstract",
       "detected_on": "2026-12-29"
@@ -2713,6 +2791,12 @@
       "arxiv_id": "2612.45594",
       "reason": "2026-12-30 PM: read abstract; low-cost Open Duck Mini biped, not humanoid; borderline",
       "detected_on": "2026-12-30"
+    },
+    {
+      "kind": "enrichment-note",
+      "arxiv_id": "2612.45594",
+      "reason": "EmoLo added as arXiv 2026.12. Crossref DOI 10.1109/RO-MAN72286.2026.11714983 indicates RO-MAN 2026, but the list has no RO-MAN short name yet; a human should decide the venue string.",
+      "detected_on": "2027-01-01"
     },
     {
       "kind": "out-of-scope",
@@ -2779,6 +2863,18 @@
       "arxiv_id": "2612.49133",
       "reason": "2026-12-31 AM: read abstract; agentic VLN, no humanoid",
       "detected_on": "2026-12-31"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.49133",
+      "reason": "2027-01-01 PM: read arXiv abs page; agentic VLN on generic agents, not humanoid",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "kind": "out-of-scope",
+      "arxiv_id": "2612.50477",
+      "reason": "2027-01-01 PM: read arXiv abs page; tactile grasp of occluded parts, not humanoid",
+      "detected_on": "2027-01-01"
     },
     {
       "kind": "discovery-channel-failure",
@@ -11459,6 +11555,11 @@
           "line": "- [arXiv 2026.09](https://arxiv.org/abs/2610.00718), Toward Humanoid Robots in Construction: A Teleoperation Feasibility Study"
         }
       ],
+      "detected_on": "2027-01-01"
+    },
+    {
+      "kind": "discovery-channel-failure",
+      "reason": "2027-01-01 PM: OpenAlex 2026-12 returned HTTP 401, so that window is incomplete for openalex. Backfill paused (queue >400). Cleared 18 candidates (3 added, 15 rejected); 2612.25656 was already rejected.",
       "detected_on": "2027-01-01"
     },
     {

@@ -28,6 +28,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ## Loco-Manipulation and Whole-Body-Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.51062), CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.50194), EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers
+- [arXiv 2026.12](https://arxiv.org/abs/2612.50021), StickRUA: From Mind to Humanoid Motion with Stick Figures, [website](https://stickrua.github.io)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.49972), DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions, [website](https://dots-humanoid.pages.dev/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.49157), AnthroVLA: Towards Human-Like Whole-Body Intelligence, [website](https://galaxygeneralrobotics.github.io/anthrovla/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.49114), QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning
@@ -858,6 +859,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ## Locomotion
 - [arXiv 2026.12](https://arxiv.org/abs/2612.50214), Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.47947), OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers, [code](https://github.com/Philip-Niu/OpenMotion)
+- [arXiv 2026.12](https://arxiv.org/abs/2612.45594), EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots, [website](https://mertcookimg.github.io/emolo)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.45000), Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion, [website](https://biham2027.github.io/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.41686), Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids
 - [arXiv 2026.12](https://arxiv.org/abs/2612.39146), Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives, [website](https://tohoku-neurobotics.github.io/aimp)
@@ -1334,6 +1336,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [TRO 2017](https://ieeexplore.ieee.org/document/7827048), Proprioceptive actuator design in the MIT Cheetah: Impact mitigation and high‑bandwidth physical interaction for dynamic legged robots
 
 ## Simulation Benchmark
+- [arXiv 2026.12](https://arxiv.org/abs/2612.50307), Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots
 - [arXiv 2026.12](https://arxiv.org/abs/2612.44088), BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence, [website](http://behavior-humanoid.stanford.edu/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.41209), AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation, [website](https://engineai-robotics.github.io/Awaken/)
 - [arXiv 2026.12](https://arxiv.org/abs/2612.14423), NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics
