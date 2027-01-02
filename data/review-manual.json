@@ -9580,6 +9580,137 @@
    "kind": "discovery-channel-failure",
    "reason": "2027-01-01 PM: OpenAlex 2026-12 returned HTTP 401, so that window is incomplete for openalex. Backfill paused (queue >400). Cleared 18 candidates (3 added, 15 rejected); 2612.25656 was already rejected.",
    "detected_on": "2027-01-01"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.28140",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; single-legged hopper, not humanoid",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.42070",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; quadruped-arm (B2Z1) loco-manipulation, not humanoid",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.41737",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; warehouse digital twin; humanoid only motivational, sim-only results",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.44714",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; survey of motion retargeting, no humanoid learning method",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.14294",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; human interaction data capture, not humanoid learning",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.36878",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; contact estimation for tree-structure robots, not humanoid-specific",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.37522",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; mobile manipulation survey",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.35051",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; construction-industry practitioner survey",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.44148",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; egocentric tactile data collection for hands",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.18815",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; ASLIP reduced-order bipedal models, not humanoid robot learning",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.46728",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; legged (quadruped) locomotion representation",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.38400",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; human motion generation among crowds, no robot",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.49133",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; agentic VLN, not humanoid",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.12375",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; adversarial patches for robot policies, not humanoid",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.33674",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; HRI study of humanoid coach",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.14487",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; HRI heart-rate pacer",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.29852",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; care-robot risk assessment, HRI",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.08956",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; agentic VLN",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.08327",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; motion similarity for autism therapy HRI",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.09558",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; spiking world action model, not humanoid",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "out-of-scope",
+   "arxiv_id": "2612.34084",
+   "reason": "2027-01-02 AM: read arXiv abs/candidate abstract; human-walking VPP biomechanics",
+   "detected_on": "2027-01-02"
+  },
+  {
+   "kind": "discovery-channel-failure",
+   "reason": "2027-01-02 AM: OpenAlex 2026-12 returned HTTP 401, window incomplete for openalex; backfill paused (queue >400). Cleared 23 candidates (2 added, 21 rejected).",
+   "detected_on": "2027-01-02"
   }
  ]
 }

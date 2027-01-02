@@ -37,6 +37,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.12](https://arxiv.org/abs/2612.47406), One Trajectory, Whole-Body Control
 - [arXiv 2026.12](https://arxiv.org/abs/2612.46645), OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree
 - [arXiv 2026.12](https://arxiv.org/abs/2612.46631), ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization
+- [arXiv 2026.12](https://arxiv.org/abs/2612.46197), Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit
 - [arXiv 2026.12](https://arxiv.org/abs/2612.45721), Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing
 - [arXiv 2026.12](https://arxiv.org/abs/2612.45543), FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL, [website](https://flashmimic.github.io)
 - 🌟 [arXiv 2026.12](https://arxiv.org/abs/2612.45358), MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes, [website](https://mimicduo.github.io) / [code](https://github.com/mimicduo/MimicDuo)
@@ -665,6 +666,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.08](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/), VMP: Versatile Motion Priors for Robustly Tracking Motion on Physical Characters, [website](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/)
 - [2024.07](https://la.disneyresearch.com/publication/robot-motion-diffusion-model-motion-generation-for-robotic-characters/), Robot Motion Diffusion Model: Motion Generation for Robotic Characters
 ## Manipulation
+- [arXiv 2026.12](https://arxiv.org/abs/2612.44350), XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.39999), What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
 - [arXiv 2026.12](https://arxiv.org/abs/2612.35153), REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation
 - [arXiv 2026.12](https://arxiv.org/abs/2612.32280), MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning
